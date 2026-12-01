@@ -71,3 +71,19 @@ test('fills missing summary and image_url on duplicate article insert', async ()
     await service.close();
   }
 });
+
+test('reopens after close and keeps the data', async () => {
+  const dir = await mkdtemp(path.join(os.tmpdir(), 'rss-duckdb-'));
+  const service = new DuckDBService(path.join(dir, 'rss.duckdb'));
+
+  try {
+    await service.insertArticles([makeRow('https://example.com/a')]);
+    await service.close();
+    const again = await service.insertArticles([makeRow('https://example.com/a'), makeRow('https://example.com/b')]);
+
+    assert.equal(again.inserted, 1);
+    assert.equal(await service.countArticles(), 2);
+  } finally {
+    await service.close();
+  }
+});

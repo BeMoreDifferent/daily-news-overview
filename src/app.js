@@ -196,6 +196,9 @@ export async function runOnce() {
 
     // Checkpoint WAL into the main DB file so the WAL stays small between runs.
     await duckDBService.checkpoint();
+    // Close between runs; the next query reopens it. Each run's primary-key probes load more of the
+    // index into memory DuckDB cannot evict (~9 MB/run), which hit the 1 GB limit every ~3.5 days.
+    await duckDBService.close();
 
     const failed = results.filter(result => !result.success);
     const transientFailed = failed.filter(r => TRANSIENT_CODES.has(r.error?.code));
@@ -358,7 +361,7 @@ process.on('unhandledRejection', (reason) => {
   exitWithLogs(1, `Unhandled rejection: ${reason instanceof Error ? reason.message : reason}`);
 });
 
-// Open DB once at startup; it stays open for the process lifetime.
+// Open DB at startup so a lock or schema error fails fast; each run closes it at the end.
 await duckDBService.open();
 
 const interval = setInterval(runOnce, DEFAULT_RUN_INTERVAL_MINUTES * 60 * 1000);

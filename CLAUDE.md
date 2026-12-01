@@ -50,7 +50,7 @@ Node.js RSS feed fetcher that crawls 2400+ feeds, deduplicates via DuckDB primar
 ### Core Components
 
 **Entry Point**: `src/app.js`
-- Opens DuckDB once at startup; keeps it open for the process lifetime.
+- Opens DuckDB at startup and closes it after every run (the next query reopens it): primary-key probes pin index memory DuckDB never evicts, ~9 MB/run, which hit the 1 GB `memory_limit` every ~3.5 days.
 - `setInterval` triggers `runOnce()` every 60 min; launchd `KeepAlive: true` restarts on crash.
 - `isRunning` guard prevents overlapping runs. Graceful shutdown on SIGINT/SIGTERM/SIGQUIT.
 - Fatal DuckDB errors (OOM, aborted transaction) exit the process so launchd starts a fresh instance.
