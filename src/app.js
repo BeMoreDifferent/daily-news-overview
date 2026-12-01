@@ -5,7 +5,7 @@ import { processFeed } from './services/feedProcessor.js';
 import { feedCache } from './services/feedCacheService.js';
 import { duckDBService } from './services/duckdbService.js';
 import { detectTopicsForDate } from './services/topicDetectionService.js';
-import { exportNewsForDate } from './services/newsExportService.js';
+import { exportNewsForDate, writeNewsIndex } from './services/newsExportService.js';
 import { publishNews } from './services/newsPublisher.js';
 
 // Write timestamped logs directly to file with size-based rotation (5 MB → .1), checked at startup
@@ -333,6 +333,9 @@ async function mapConcurrent(items, concurrency, mapper) {
 
 async function publishNewsSafely() {
   try {
+    // Rebuilt every run (one readdir; unchanged content makes no commit): an export that wrote its
+    // day file but failed before the index left the site stuck on an older day (2026-11-29..12-01).
+    await writeNewsIndex();
     const result = await publishNews();
     if (result.skipped) console.warn(`News publish skipped: ${result.skipped}`);
     else if (result.pushed) console.log(`News publish: ${result.committed ? 'committed and ' : ''}pushed news/`);
