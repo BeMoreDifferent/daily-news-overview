@@ -8,11 +8,11 @@
   <key>ProgramArguments</key>
   <array>
     <string>/opt/homebrew/bin/node</string>
-    <string>/Users/daniel/Documents/rss_feed_fetcher/src/app.js</string>
+    <string>/Users/daniel/Services/rss_feed_fetcher/src/app.js</string>
   </array>
 
   <key>WorkingDirectory</key>
-  <string>/Users/daniel/Documents/rss_feed_fetcher</string>
+  <string>/Users/daniel/Services/rss_feed_fetcher</string>
 
   <key>EnvironmentVariables</key>
   <dict>
@@ -47,7 +47,7 @@
   <true/>
 
   <!-- App writes logs/rss_fetch.log itself; launchd captures anything emitted before/after that
-       (e.g. startup failures) outside ~/Documents so it is always writable -->
+       (e.g. startup failures) outside the project dir so it is always writable -->
   <key>StandardOutPath</key>
   <string>/Users/daniel/Library/Logs/rss-fetcher.launchd.log</string>
   <key>StandardErrorPath</key>

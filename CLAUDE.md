@@ -124,7 +124,7 @@ launchctl bootout gui/$UID ~/Library/LaunchAgents/com.daniel.rss-fetcher.plist  
 
 `KeepAlive: true` + `ThrottleInterval: 300` means launchd respawns within 5 min of any exit. Runs as `ProcessType=Background`, `Nice=10`, `LowPriorityIO`. The app writes `logs/rss_fetch.log`; launchd stdout/stderr (startup failures) go to `~/Library/Logs/rss-fetcher.launchd.log`.
 
-Because the repo lives in `~/Documents` (TCC-protected), `/opt/homebrew/bin/node` needs **Full Disk Access** (System Settings → Privacy & Security). Without it the agent crash-loops with `EPERM: operation not permitted` in the launchd log; re-check after macOS upgrades or Homebrew node upgrades.
+The repo lives in `~/Services/rss_feed_fetcher` (symlinked from `~/Documents`), outside TCC-protected folders. Don't move it back: in `~/Documents` every Homebrew node upgrade drops the privacy grant and the export/publish fails with `EPERM: operation not permitted` (as on 2026-11-29).
 
 
 ### MCP server (`mcp/`, Cloudflare Worker)
