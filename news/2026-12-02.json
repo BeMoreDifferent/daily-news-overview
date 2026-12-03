@@ -1,0 +1,1216 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-03T00:02:38.532Z",
+  "overview": {
+    "points": [
+      {
+        "text": "Warren Buffett, the billionaire investor who led Berkshire Hathaway, has died at age 96.",
+        "stories": [
+          4
+        ]
+      },
+      {
+        "text": "Russian drone attacks in Ukraine killed civilians and damaged the German embassy in Kyiv, while Marco Rubio warned the war could spread beyond Ukraine.",
+        "stories": [
+          6,
+          10
+        ]
+      },
+      {
+        "text": "The Pentagon says China recently tested a space-based weapons system in orbit, raising concerns about militarization of space.",
+        "stories": [
+          1
+        ]
+      },
+      {
+        "text": "Congress passed a bill requiring the release of additional Jeffrey Epstein files and sent it to President Donald Trump for a decision.",
+        "stories": [
+          5
+        ]
+      },
+      {
+        "text": "Lebanon’s government stepped up efforts to rein in Hezbollah, as protests and clashes in Beirut left a soldier dead.",
+        "stories": [
+          11
+        ]
+      }
+    ]
+  },
+  "topics": [
+    {
+      "id": "topic_8328331f21622fb5",
+      "title": "Pentagon Says China Tested a Space-Based Weapon",
+      "headline": "Pentagon says China tested a space weapon",
+      "label": [
+        "weapon",
+        "tested",
+        "china",
+        "space",
+        "pentagon",
+        "orbit"
+      ],
+      "category": "new",
+      "section": "world",
+      "theme": "theme_5bd71ab280fccece",
+      "entities": [
+        "Pentagon",
+        "China",
+        "October",
+        "Sources",
+        "Reuters"
+      ],
+      "article_count": 23,
+      "source_count": 23,
+      "articles": [
+        {
+          "title": "Pentagon says China tested a space weapon",
+          "url": "https://www.dw.com/en/pentagon-says-china-tested-a-space-weapon/a-80116497",
+          "source": "Deutsche Welle",
+          "published_at": "2026-12-02T12:13:00.000Z",
+          "description": "China says it has always been committed to the peaceful use of outer space, but US President Trump has reacted by saying the US \"also tests weapons in space.\""
+        },
+        {
+          "title": "China tested a space weapon, Pentagon says",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/02/china-tested-a-space-weapon-pentagon-says_6793756_4.html",
+          "source": "World : Latest news on Le Monde.fr.",
+          "published_at": "2026-12-02T11:11:45.000Z",
+          "description": "Beijing insisted it opposes the weaponization of space, months after the US Space Force confirmed it had deployed weapons into orbit for the first time."
+        },
+        {
+          "title": "China tested new space weapon in orbit in October",
+          "url": "https://www.japantimes.co.jp/news/2026/12/02/asia-pacific/china-space-weapons",
+          "source": "Latest articles - The Japan Times",
+          "published_at": "2026-12-02T08:07:00.000Z",
+          "description": "The test in low-Earth orbit involved a kinetic weapon system capable of attacking another satellite with a missile or physical projectile."
+        },
+        {
+          "title": "Pentagon confirms China tested a space weapon",
+          "url": "https://www.perthnow.com.au/news/world/pentagon-confirms-china-tested-a-space-weapon-c-23242073",
+          "source": "PerthNow",
+          "published_at": "2026-12-02T02:37:46.000Z",
+          "image": "https://images.perthnow.com.au/publication/C-23242073/afa3220a156cece1e86752a9c0b4ffaf547ddbac-16x9-x0y0w1280h720.jpg",
+          "description": "The Pentagon has confirmed a recent Chinese test of a space-based weapons system."
+        },
+        {
+          "title": "China tested new space weapon in orbit in October, sources say",
+          "url": "https://tribune.com.pk/story/2643550/china-tested-new-space-weapon-in-orbit-in-october-sources-say",
+          "source": "express tribune",
+          "published_at": "2026-12-02T10:56:35.000Z",
+          "description": "Adds to concerns about militarisation of space as US, China, Russia develop weapons capable of destroying satellites"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Trump says US is LEADING in space as weapon testing heats up with China",
+          "url": "https://www.youtube.com/watch?v=S_6dSeJjHAs",
+          "video_id": "S_6dSeJjHAs",
+          "channel": "Fox Business",
+          "published_at": "2026-12-02T18:45:39.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/S_6dSeJjHAs/hqdefault.jpg"
+        },
+        {
+          "title": "China Tests Space Weapon | Gravitas",
+          "url": "https://www.youtube.com/watch?v=zP0-0DIapVQ",
+          "video_id": "zP0-0DIapVQ",
+          "channel": "WION",
+          "published_at": "2026-12-02T15:28:51.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/zP0-0DIapVQ/hqdefault.jpg"
+        },
+        {
+          "title": "China tests space weapon",
+          "url": "https://www.youtube.com/watch?v=3OzDAoUYH0U",
+          "video_id": "3OzDAoUYH0U",
+          "channel": "ABC News",
+          "published_at": "2026-12-02T14:20:21.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/3OzDAoUYH0U/hqdefault.jpg"
+        }
+      ],
+      "summary": "The Pentagon says China recently tested a space-based weapons system in orbit. Beijing says it opposes the weaponization of space, while the test has added to concerns about militarization."
+    },
+    {
+      "id": "topic_abe46fa26d069585",
+      "title": "Spotify Wrapped 2026 Is Available to Users",
+      "headline": "Spotify Wrapped 2026 is here. Here's how to view yours.",
+      "label": [
+        "wrapped",
+        "spotify",
+        "features",
+        "find",
+        "artists",
+        "view"
+      ],
+      "category": "new",
+      "section": "culture",
+      "theme": "theme_60d13d7c00091fe1",
+      "entities": [
+        "Spotify Wrapped",
+        "Has Arrived",
+        "Find Yours",
+        "The New Features You",
+        "Need"
+      ],
+      "article_count": 21,
+      "source_count": 21,
+      "articles": [
+        {
+          "title": "Spotify Wrapped 2026 is here. Here's how to view yours.",
+          "url": "https://www.businessinsider.com/spotify-wrapped-2026-how-to-view-yours-2026-12",
+          "source": "All Content from Business Insider",
+          "published_at": "2026-12-02T13:00:01.000Z",
+          "image": "https://i.insider.com/6b0f37f573f126f9eccbc53f?format=jpeg",
+          "description": "For Spotify users, a brand new Wrapped has landed in the app. Spotify Spotify Wrapped 2026 has arrived. To access the year-end recap, go to the Home screen of the Spotify mobile app. This year includes new \"sound status\" and \"audio twin\" features — and the return of listening ages. It's that time o…"
+        },
+        {
+          "title": "How to see your Spotify Wrapped 2026",
+          "url": "https://www.howtogeek.com/how-to-see-spotify-wrapped-2026",
+          "source": "How-To Geek",
+          "published_at": "2026-12-02T13:33:30.000Z",
+          "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/2026/11/spotify-wrapped-2026.jpg",
+          "description": "It's time to look back and share your stats."
+        },
+        {
+          "title": "Spotify Wrapped 2026 Has Arrived: Here’s How to Find Yours",
+          "url": "https://www.billboard.com/music/music-news/spotify-wrapped-2026-how-to-find-it-1236392922",
+          "source": "Billboard",
+          "published_at": "2026-12-02T15:50:38.000Z",
+          "description": "Bad Bunny, Drake and Taylor Swift were the platform's top artists this year."
+        },
+        {
+          "title": "Spotify Wrapped 2026: how to find it and my 5 favorite new features",
+          "url": "https://www.techradar.com/audio/spotify/spotify-wrapped-2026-is-live-heres-how-to-find-it-and-my-5-favorite-new-features",
+          "source": "Latest from TechRadar",
+          "published_at": "2026-12-02T13:00:00.000Z",
+          "image": "https://cdn.mos.cms.futurecdn.net/TdCLwWkepvudMpMuAnF8Jj-1920-80.jpg",
+          "description": "Spotify users, you now have the opportunity to look back on the year that was, and remember what you listened to."
+        },
+        {
+          "title": "Spotify Wrapped 2026: The New Features You Need to Know About",
+          "url": "https://www.cnet.com/tech/services-and-software/spotify-wrapped-2026-the-new-features-you-need-to-know-about",
+          "source": "News – CNET",
+          "published_at": "2026-12-02T13:00:00.000Z",
+          "image": "https://www.cnet.com/wp-content/uploads/sites/2/1.Reverb-G.jpg"
+        }
+      ],
+      "videos": [
+        {
+          "title": "What's on CBS News reporters' Spotify Wrapped this year?",
+          "url": "https://www.youtube.com/watch?v=4_bPo4yzGi0",
+          "video_id": "4_bPo4yzGi0",
+          "channel": "CBS News",
+          "published_at": "2026-12-02T23:03:32.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/4_bPo4yzGi0/hqdefault.jpg"
+        }
+      ],
+      "summary": "Spotify has released its 2026 Wrapped year-end listening recap. Users can find it in the mobile app and review and share their listening statistics."
+    },
+    {
+      "id": "topic_834c32838ee2aed5",
+      "title": "Parents Sue Google to Remove Gemini AI From Schools",
+      "headline": "US parents sue Google to ‘eliminate’ Gemini AI technology from schools",
+      "label": [
+        "parents",
+        "sue",
+        "google",
+        "gemini",
+        "schools",
+        "ai"
+      ],
+      "category": "new",
+      "section": "technology",
+      "theme": "theme_6016dfe95b8a5794",
+      "entities": [
+        "US",
+        "Google",
+        "Gemini AI",
+        "The Guardian",
+        "Parents Sue Google To"
+      ],
+      "article_count": 11,
+      "source_count": 11,
+      "articles": [
+        {
+          "title": "US parents sue Google to ‘eliminate’ Gemini AI technology from schools",
+          "url": "https://www.theguardian.com/us-news/2026/dec/01/parents-sue-google-ai-schools",
+          "source": "The Guardian",
+          "published_at": "2026-12-02T02:38:36.000Z",
+          "image": "https://i.guim.co.uk/img/media/43b416aaef7cf351570f1128d7dc7e44a61edb82/643_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=14160f7047c46ef6de088803d0bbca34",
+          "description": "Federal, class-action suit from parents across eight states seeks no financial damages and calls for an investigation Google is facing a growing backlash over its push to embed artificial intelligence tools into schools, including a class-action lawsuit from parents of school-aged children and lawm…"
+        },
+        {
+          "title": "US parents sue Google demanding removal of Gemini AI from schools",
+          "url": "https://www.aljazeera.com/news/2026/12/2/us-parents-sue-google-demanding-removal-of-gemini-ai-from-schools",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "published_at": "2026-12-02T21:10:24.000Z",
+          "description": "Parents allege Gemini AI harms students' critical thinking as company says it would consider claims."
+        },
+        {
+          "title": "Parents Sue Google To Bar Gemini AI Tools From Classrooms In US",
+          "url": "https://www.ndtv.com/world-news/parents-sue-google-to-bar-gemini-ai-tools-from-classrooms-in-us-12404509",
+          "source": "NDTV News Search Records Found 1000",
+          "published_at": "2026-12-02T00:00:47.000Z",
+          "description": "The company's Chromebooks are used in 80% of American classrooms, and over 150 million students worldwide use Google products in their classrooms, according to the lawsuit."
+        },
+        {
+          "title": "Parents Sue Google Over AI Use in Schools",
+          "url": "https://internewscast.com/local-news/parents-sue-google-over-ai-use-in-schools",
+          "source": "Internewscast",
+          "published_at": "2026-12-02T02:03:45.000Z",
+          "description": "Internewscast Internewscast Google is facing mounting criticism over its effort to integrate artificial intelligence… This Post: Parents Sue Google Over AI Use in Schools first appeared on Internewscast"
+        },
+        {
+          "title": "Parents sue Google to force Gemini out of US classrooms",
+          "url": "https://thenextweb.com/news/google-gemini-classrooms-lawsuit-injunction",
+          "source": "The Next Web",
+          "published_at": "2026-12-02T08:32:05.000Z",
+          "image": "https://media.thenextweb.com/2026/11/google-gemini-logo-phone.avif",
+          "description": "Eight parents from eight states sued Google on Tuesday, asking a federal judge to strip Gemini out of the company’s school products. Their complaint filed in the Eastern District of Texas says Google designed its classroom tools to force students onto Gemini. The parents, suing on behalf of 11 chil…"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Parents sue Google over AI use in schools",
+          "url": "https://www.youtube.com/watch?v=AqYqdAyNUhc",
+          "video_id": "AqYqdAyNUhc",
+          "channel": "ABC News",
+          "published_at": "2026-12-02T21:49:49.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/AqYqdAyNUhc/hqdefault.jpg"
+        }
+      ],
+      "summary": "Parents from eight US states have filed a federal lawsuit seeking to remove Google’s Gemini AI tools from school products. They allege the technology harms students’ critical thinking."
+    },
+    {
+      "id": "topic_6132a9c53dabf883",
+      "title": "Warren Buffett Dies at 96",
+      "headline": "Warren Buffett Dies at 96",
+      "label": [
+        "warren",
+        "buffett",
+        "dies",
+        "investor",
+        "billionaire",
+        "oracle"
+      ],
+      "category": "trending",
+      "section": "business",
+      "theme": "theme_be993410b9e22a70",
+      "entities": [
+        "Warren Buffett Dies",
+        "Billionaire Investor Warren Buffett",
+        "Dies",
+        "Billionaire Warren Buffett Dies",
+        "Farewell"
+      ],
+      "article_count": 72,
+      "source_count": 55,
+      "articles": [
+        {
+          "title": "Warren Buffett Dies at 96",
+          "url": "https://www.theinformation.com/briefings/warren-buffett-dies-96",
+          "source": "The Information",
+          "published_at": "2026-12-02T00:54:42.000Z",
+          "description": "Warren Buffett, the legendary investor and philanthropist, died Tuesday at the age of 96, according to a statement from Berkshire Hathaway, the investing conglomerate he built from a textile manufacturing company. Buffett was long reluctant to invest in tech companies and told shareholders in ..."
+        },
+        {
+          "title": "Billionaire Investor Warren Buffett Dies at 96",
+          "url": "https://www.nigerianeye.com/2026/12/billionaire-investor-warren-buffett.html",
+          "source": "Latest News In Nigeria, Nigeria News Today, Your Online Nigerian Newspaper",
+          "published_at": "2026-12-02T07:46:29.972Z",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg8c7t2tUNVT-oSKjwUR_P4E0aIkcPAUxGgIuWij5Kj11eS_u0W09xLHmBU6BiX53t5sI2WnkvMCcDFKWk9DushHo2QhbNY5O27MNw21gd5DxJfeFLZ7ZGozsyyUKGAwM7_j4gc5FyVsWibdy_HvRN_SSs0u4bIOLhdwVb0VMjccHuTUBCN17RoQJn991E/s72-w400-h266-c/1002518946.jpg",
+          "description": "Legendary American investor and billionaire Warren Buffett, widely known as the “Oracle of Omaha,” has died at the age of 96, bringing to a close one of the most influential careers in business and finance. Buffett passed away peacefully on Tuesday, according to a statement from Berkshire Hathaway,…"
+        },
+        {
+          "title": "Billionaire Warren Buffett Dies at 96",
+          "url": "https://gizmodo.com/billionaire-warren-buffett-dies-at-96-2000847786",
+          "source": "Gizmodo",
+          "published_at": "2026-12-02T01:36:15.000Z",
+          "image": "https://gizmodo.com/app/uploads/2026/12/warren-buffett-1280x865.jpg",
+          "description": "\"Warren Buffett was one of a kind,\" wrote former Apple CEO Tim Cook."
+        },
+        {
+          "title": "Farewell to the ‘Oracle of Omaha’: Billionaire investor Warren Buffett dies aged 96",
+          "url": "https://euroweeklynews.com/2026/12/02/farewell-to-the-oracle-of-omaha-billionaire-investor-warren-buffett-dies-aged-96",
+          "source": "Euro Weekly News",
+          "published_at": "2026-12-02T07:18:21.000Z",
+          "image": "https://euroweeklynews.com/wp-content/uploads/2026/12/warren-buffet-1024x683.png?type=local",
+          "description": "He built one of the world’s greatest fortunes, transformed the way generations approached investing and pledged to give almost all […]"
+        },
+        {
+          "title": "Warren Buffett Dies at 96, Berkshire Says",
+          "url": "https://www.riotimesonline.com/warren-buffett-dies-aged-96-berkshire-hathaway",
+          "source": "The Rio Times",
+          "published_at": "2026-12-02T02:42:04.000Z",
+          "description": "Berkshire Hathaway says Warren Buffett died on 1 December 2026 aged 96; its filings show who now decides, the US$352 billion cash pile and his giving plan. The post Warren Buffett Dies at 96, Berkshire Says appeared first on The Rio Times."
+        }
+      ],
+      "videos": [
+        {
+          "title": "Warren Buffett dies at 96",
+          "url": "https://www.youtube.com/shorts/u1D3ZFlpVi0",
+          "video_id": "u1D3ZFlpVi0",
+          "channel": "ABC News",
+          "published_at": "2026-12-02T15:12:39.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/u1D3ZFlpVi0/hqdefault.jpg"
+        },
+        {
+          "title": "Billionaire investor Warren Buffett dies at 96",
+          "url": "https://www.youtube.com/watch?v=d7jM7xUGqKw",
+          "video_id": "d7jM7xUGqKw",
+          "channel": "NBC News",
+          "published_at": "2026-12-02T00:22:59.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/d7jM7xUGqKw/hqdefault.jpg"
+        },
+        {
+          "title": "Warren Buffett dies at 96",
+          "url": "https://www.youtube.com/watch?v=Zb-jn18c6iE",
+          "video_id": "Zb-jn18c6iE",
+          "channel": "Yahoo Finance",
+          "published_at": "2026-12-02T00:00:03.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/Zb-jn18c6iE/hqdefault.jpg"
+        }
+      ],
+      "summary": "Warren Buffett, the billionaire investor who led Berkshire Hathaway, has died at age 96, according to the company. He was widely known as the “Oracle of Omaha.”"
+    },
+    {
+      "id": "topic_5663fac935b306d6",
+      "title": "Congress Passes Bill to Release More Epstein Files",
+      "headline": "US House passes bill to force release of more Epstein files",
+      "label": [
+        "epstein",
+        "bill",
+        "files",
+        "passes",
+        "senate",
+        "house"
+      ],
+      "category": "trending",
+      "section": "politics",
+      "theme": "theme_28a1ed0d66176000",
+      "entities": [
+        "US House",
+        "Epstein",
+        "US Senate",
+        "Trump",
+        "New Epstein Files Bill"
+      ],
+      "article_count": 54,
+      "source_count": 40,
+      "articles": [
+        {
+          "title": "US House passes bill to force release of more Epstein files",
+          "url": "https://www.indiatoday.in/world/story/us-house-passes-bill-419-4-to-compel-release-of-more-epstein-files-3051702-2026-12-02",
+          "source": "India Today | Latest Stories",
+          "published_at": "2026-12-02T00:35:28.000Z",
+          "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/jeffrey-epstein-024136757-16x9_0.jpeg?VersionId=2P3PlF08zO1mF8Axqh5BbG4WWpdCAFDI"
+        },
+        {
+          "title": "US Senate unanimously passes bill to release more Epstein files, sends to Trump",
+          "url": "https://www.france24.com/en/americas/20261202-us-senate-unanimously-passes-bill-to-release-more-epstein-files-sends-to-trump",
+          "source": "France 24 - International breaking news, top stories and headlines",
+          "published_at": "2026-12-02T17:05:21.000Z",
+          "description": "The US Senate unanimously approved a proposal on Wednesday to force the release of more files related to the late convicted sex offender Jeffrey Epstein, leaving President Donald Trump to decide whether to sign it and reigniting a controversy that has dogged his second term."
+        },
+        {
+          "title": "What’s in the New Epstein Files Bill Congress Just Passed?",
+          "url": "https://time.com/article/2026/12/02/epstein-files-transparency-act-ii-house-senate-passed",
+          "source": "TIME",
+          "published_at": "2026-12-02T20:37:39.000Z",
+          "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltc06b9d2ad45b60e4/6b107e13729e01fde7ccfa57/GettyImages-2307349227.jpg?branch=production",
+          "description": "Congress has passed a bill that could pave the way for the additional release of files related to the late convicted sex-offender Jeffrey Epstein."
+        },
+        {
+          "title": "Congress Passes Bill to Force Release of More Epstein Files, Sending It to Trump",
+          "url": "https://truthout.org/articles/congress-passes-bill-to-force-release-of-more-epstein-files-sending-it-to-trump",
+          "source": "Truthout",
+          "published_at": "2026-12-02T21:47:02.000Z",
+          "description": "“The victims deserve justice that they're not getting,” said Kentucky Rep. Thomas Massie ahead of the vote."
+        },
+        {
+          "title": "US Congress passes a new Epstein files bill. What would it do?",
+          "url": "https://www.aljazeera.com/news/2026/12/2/us-congress-passes-a-new-epstein-files-bill-what-would-it-do",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "published_at": "2026-12-02T21:01:05.000Z",
+          "description": "Lawmakers are pushing for more information from the Department of Justice to ensure accountability and justice."
+        }
+      ],
+      "videos": [
+        {
+          "title": "Senate unanimously passes new Epstein files bill",
+          "url": "https://www.youtube.com/watch?v=MQimBC-531s",
+          "video_id": "MQimBC-531s",
+          "channel": "NBC News",
+          "published_at": "2026-12-02T17:29:03.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/MQimBC-531s/hqdefault.jpg"
+        },
+        {
+          "title": "US House of Representatives passes bill to release more Epstein files. #BBCNews",
+          "url": "https://www.youtube.com/shorts/4lQJcOKMp2Q",
+          "video_id": "4lQJcOKMp2Q",
+          "channel": "BBC News",
+          "published_at": "2026-12-02T12:15:39.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/4lQJcOKMp2Q/hqdefault.jpg"
+        },
+        {
+          "title": "US House approves bill to force release of more Epstein files",
+          "url": "https://www.youtube.com/shorts/HBczn6RiCj0",
+          "video_id": "HBczn6RiCj0",
+          "channel": "CNN",
+          "published_at": "2026-12-02T09:50:05.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/HBczn6RiCj0/hqdefault.jpg"
+        }
+      ],
+      "summary": "The US Congress has passed legislation to require the release of additional files related to Jeffrey Epstein. The bill was sent to President Donald Trump for a decision."
+    },
+    {
+      "id": "topic_aba83c9fe0ca6118",
+      "title": "Rubio Warns Ukraine War Could Spread Beyond Its Borders",
+      "headline": "Rubio warns of growing threat of Ukraine war spilling over",
+      "label": [
+        "rubio",
+        "ukraine",
+        "warns",
+        "war",
+        "growing",
+        "threat"
+      ],
+      "category": "new",
+      "section": "world",
+      "theme": "theme_9dfc6d84a5c42822",
+      "entities": [
+        "Rubio",
+        "Ukraine",
+        "Russia",
+        "Nato",
+        "The Washington Post"
+      ],
+      "article_count": 11,
+      "source_count": 11,
+      "articles": [
+        {
+          "title": "Rubio warns of growing threat of Ukraine war spilling over",
+          "url": "https://globalnation.inquirer.net/351113/rubio-warns-of-growing-threat-of-ukraine-war-spilling-over",
+          "source": "INQUIRER.net",
+          "published_at": "2026-12-02T10:08:23.000Z",
+          "image": "https://globalnation.inquirer.net/files/2026/07/Marco-Rubio-AP-19July2026-620x349.jpg",
+          "description": "BRUSSELS, Belgium – US Secretary of State Marco Rubio warned Wednesday that the risk had increased of the Ukraine war spilling over, as NATO allies debated how to respond to threat from Moscow on their soil. READ: Russia says it shot down 852 drones in massive Ukraine strike “We are seeing signs th…"
+        },
+        {
+          "title": "Rubio warns of growing threat of Ukraine war expanding",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/02/rubio-warns-of-growing-threat-of-ukraine-war-expanding_6793858_4.html",
+          "source": "World : Latest news on Le Monde.fr.",
+          "published_at": "2026-12-02T13:24:20.000Z",
+          "description": "'We've seen increasingly missiles and drones and attacks that have encroached on the national territory of other countries,' the US secretary of state said at the start of a meeting of NATO foreign ministers in Brussels on Wednesday."
+        },
+        {
+          "title": "Rubio warns of growing Russia-Ukraine war spillover threats",
+          "url": "https://www.aljazeera.com/news/2026/12/2/rubio-warns-of-growing-russia-ukraine-war-spillover-threats",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "published_at": "2026-12-02T12:17:05.000Z",
+          "description": "The US Secretary of State says at NATO meeting that any broader conflict would pose 'almost unimaginable' dangers."
+        },
+        {
+          "title": "Rubio warns of growing risk of Ukraine war spilling over into Nato soil",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376598/rubio-warns-growing-risk-ukraine-war-spilling-over-nato-soil",
+          "source": "News - South China Morning Post",
+          "published_at": "2026-12-02T10:31:53.000Z",
+          "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/02/8e230679-b19f-4d47-9be3-9f635667a3e7_c5aaddcc.jpg?itok=W3IMs577&v=1796207512",
+          "description": "US Secretary of State Marco Rubio warned on Wednesday that the risk had increased of the Ukraine war spilling over, as Nato allies debated how to respond to threats from Moscow on their soil. “We’ve seen increasingly missiles and drones and attacks that have encroached on the national territory of…"
+        },
+        {
+          "title": "Rubio warns of a growing risk of Ukraine war spreading to other countries",
+          "url": "https://news.google.com/rss/articles/cbmisafbvv95cuxnztffzmi4zvjtsuxouxvbcvrdcmdtn182z0p1dkg0cktvwectq2jcutjvwwm4dmleovvyb1n4cvp4exrjmmexr193axh5dkjvsgw3nw5hyudfc1e4ugjxui1zmjj4q0hjbtdftkvdnmfdwxlsahzbb05wwlyxr2xtndzud1b3dzixvly1afpecmtrvzvwvu5ox1o5nepatfm1tee2cmryrwlnmefhqy16ag",
+          "source": "Top stories - Google News",
+          "published_at": "2026-12-02T19:30:19.000Z",
+          "description": "Rubio warns of a growing risk of Ukraine war spreading to other countries The Washington Post Rubio warns of Russia-Ukraine war spillover with 'unimaginable' dangers Reuters U.S. warns against widening the Ukraine war as Poland seeks missile shootdowns at NATO NBC News Rubio warns Ukraine war ‘meta…"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Rubio warns Ukraine war could spread to other countries as German embassy is damaged in attacks",
+          "url": "https://www.youtube.com/watch?v=u63puRWJKC8",
+          "video_id": "u63puRWJKC8",
+          "channel": "Sky News",
+          "published_at": "2026-12-02T22:01:44.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/u63puRWJKC8/hqdefault.jpg"
+        },
+        {
+          "title": "Rubio warns about Ukraine war spreading to other countries",
+          "url": "https://www.youtube.com/watch?v=PXdhmE20jMc",
+          "video_id": "PXdhmE20jMc",
+          "channel": "CNN",
+          "published_at": "2026-12-02T16:33:36.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/PXdhmE20jMc/hqdefault.jpg"
+        },
+        {
+          "title": "Rubio Warns of Growing Russia-Ukraine War Spillover Threats | WION Shorts",
+          "url": "https://www.youtube.com/shorts/sAWYPrHftPs",
+          "video_id": "sAWYPrHftPs",
+          "channel": "WION",
+          "published_at": "2026-12-02T12:50:52.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/sAWYPrHftPs/hqdefault.jpg"
+        }
+      ],
+      "summary": "US Secretary of State Marco Rubio warned that the risk of the Ukraine war spilling into other countries has increased. He spoke as NATO allies discussed responses to threats from Moscow."
+    },
+    {
+      "id": "topic_ddc66ebcf30d3fc6",
+      "title": "Bernie Sanders Calls AI a National Emergency",
+      "headline": "Bernie Sanders to Declare AI a National Emergency",
+      "label": [
+        "sanders",
+        "emergency",
+        "bernie",
+        "national",
+        "ai",
+        "declare"
+      ],
+      "category": "new",
+      "section": "politics",
+      "theme": "theme_be09d68630cbc16e",
+      "entities": [
+        "Bernie Sanders",
+        "Declare AI",
+        "National Emergency",
+        "AI",
+        "US Senate"
+      ],
+      "article_count": 11,
+      "source_count": 11,
+      "articles": [
+        {
+          "title": "Bernie Sanders to Declare AI a National Emergency",
+          "url": "https://politicalwire.com/2026/12/02/bernie-sanders-to-declare-ai-a-national-emergency",
+          "source": "Political Wire",
+          "published_at": "2026-12-02T10:29:15.000Z",
+          "description": "“Sen. Bernie Sanders (I-VT) will declare AI a national emergency on the Senate floor Wednesday and call for immediate action, according to prepared remarks,” Axios reports. “Sanders, a leading voice in the progressive wing of the Democratic Party, is laying out a political playbook for an issue no…"
+        },
+        {
+          "title": "Bernie Sanders declares AI ‘national emergency’ in US Senate speech",
+          "url": "https://www.theguardian.com/us-news/2026/dec/02/ai-national-emergency-bernie-sanders-senate-speech",
+          "source": "World news | The Guardian",
+          "published_at": "2026-12-02T19:37:59.000Z",
+          "image": "https://i.guim.co.uk/img/media/6d4bb22d83481e325aa37ab0909635e3cf785a82/0_229_3872_3097/master/3872.jpg?width=140&quality=85&auto=format&fit=max&s=7d71606bf8a7f063794fc11716a89d17",
+          "description": "Independent senator urges pause on advanced AI systems as the industry’s own leaders call for safeguards on development Bernie Sanders declared AI to be a “national emergency” on the floor of the US Senate on Wednesday amid mounting fears over the potential effect of the technology’s rapid developm…"
+        },
+        {
+          "title": "Exclusive: Bernie Sanders to declare AI a national emergency (Maria Curi/Axios)",
+          "url": "https://www.memeorandum.com/261202/p9",
+          "source": "memeorandum",
+          "published_at": "2026-12-02T10:35:00.000Z",
+          "description": "Maria Curi / Axios: Exclusive: Bernie Sanders to declare AI a national emergency — Sen. Bernie Sanders (I-Vt.) will declare AI a national emergency on the Senate floor Wednesday and call for immediate action, according to prepared remarks shared first with Axios. … The stakes of AI extend beyond th…"
+        },
+        {
+          "title": "Let me be clear: AI is a national emergency | Bernie Sanders",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/02/let-me-be-clear-ai-is-a-national-emergency",
+          "source": "The Guardian",
+          "published_at": "2026-12-02T21:29:49.000Z",
+          "image": "https://i.guim.co.uk/img/media/ed7ba5a919258b5718c4ac7def60dd5fe424cc49/458_0_4583_3667/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=27316e5672e78b69f6f0a535d7b53eb5",
+          "description": "In my view, we should take the warnings of scientists and experts extremely seriously, and we should act now to prevent a catastrophe for humanity Let me be clear: the extraordinarily rapid growth of artificial intelligence poses an unprecedented threat to our economy and the possible loss of many…"
+        },
+        {
+          "title": "Bernie Sanders calls AI a national emergency, urges bold action",
+          "url": "https://www.aljazeera.com/economy/2026/12/2/bernie-sanders-calls-ai-a-national-emergency-urges-bold-action",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "published_at": "2026-12-02T21:54:19.000Z",
+          "description": "The US senator pushes for AI guardrails amid warnings of risks to humanity, employment and critical infrastructure."
+        }
+      ],
+      "videos": [
+        {
+          "title": "‘The Five’: Bernie Sanders calls AI a ‘NATIONAL EMERGENCY’",
+          "url": "https://www.youtube.com/watch?v=OK7RkvJrY9Q",
+          "video_id": "OK7RkvJrY9Q",
+          "channel": "Fox News",
+          "published_at": "2026-12-02T23:16:42.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/OK7RkvJrY9Q/hqdefault.jpg"
+        }
+      ],
+      "summary": "Senator Bernie Sanders described artificial intelligence as a national emergency and urged immediate action. He called for safeguards amid concerns about risks to humanity, jobs and critical infrastructure."
+    },
+    {
+      "id": "topic_6a66f29d15ecc83f",
+      "title": "Lutnick Agrees to Testify on Nvidia Before Senate Panel",
+      "headline": "Lutnick to testify about Nvidia before Senate panel, official says",
+      "label": [
+        "testify",
+        "lutnick",
+        "white",
+        "senate",
+        "house",
+        "nvidia"
+      ],
+      "category": "new",
+      "section": "politics",
+      "theme": "theme_8c5ef9774c82dd8b",
+      "entities": [
+        "Lutnick",
+        "Nvidia",
+        "Senate",
+        "White House",
+        "GOP"
+      ],
+      "article_count": 9,
+      "source_count": 8,
+      "articles": [
+        {
+          "title": "Lutnick to testify about Nvidia before Senate panel, official says",
+          "url": "https://www.cbsnews.com/news/howard-lutnick-testify-senate-banking-nvidia-jensen-huang",
+          "source": "Politics - CBSNews.com",
+          "published_at": "2026-12-02T15:15:21.000Z",
+          "description": "The news about Lutnick came hours after Nvidia CEO Jensen Huang wrapped up lengthy closed-door testimony before two House committees."
+        },
+        {
+          "title": "White House says Lutnick will testify on Nvidia after GOP outrage (Politico)",
+          "url": "https://www.memeorandum.com/261201/p156",
+          "source": "memeorandum",
+          "published_at": "2026-12-02T02:55:02.000Z",
+          "description": "Politico: White House says Lutnick will testify on Nvidia after GOP outrage — A White House official said late Tuesday that Commerce Secretary Howard Lutnick will testify before the Senate Banking Committee about the Trump administration's handling of Nvidia chip exports, after facing outrage …"
+        },
+        {
+          "title": "White House: Lutnick to testify at ‘rescheduled’ US Senate panel hearing",
+          "url": "https://www.aljazeera.com/news/2026/12/2/white-house-lutnick-to-testify-at-rescheduled-us-senate-panel-hearing",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "published_at": "2026-12-02T18:35:23.000Z",
+          "description": "Lawmakers said the US commerce secretary had initially agreed to testify before reversing course earlier this week."
+        },
+        {
+          "title": "Lutnick will testify after Tim Scott’s subpoena threat, White House says",
+          "url": "https://www.washingtonexaminer.com/news/senate/4819723/lutnick-testify-tim-scott-subpoena-threat-letter-compel-him-to-do-so",
+          "source": "Washington Examiner",
+          "published_at": "2026-12-02T03:46:30.000Z",
+          "image": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26317576159004.jpg?w=1024",
+          "description": "Commerce Secretary Howard Lutnick has agreed to testify on the national security situation involving Nvidia before Congress at a later date, according to the White House. Lutnick initially agreed to testify in front of the Senate Banking, Housing, and Urban Affairs Committee on Dec. 10 until a few…"
+        },
+        {
+          "title": "Lutnick to testify on Nvidia scandal after Senate GOP's subpoena threat",
+          "url": "https://www.foxnews.com/politics/lutnick-testify-nvidia-scandal-senate-gop-subpoena-threat",
+          "source": "Latest Political News on Fox News",
+          "published_at": "2026-12-02T07:53:09.000Z",
+          "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/04/931/523/howard-lutnick-commerce-hearing.png?ve=1&tl=1",
+          "description": "Howard Lutnick, the commerce secretary, will testify on the Nvidia scandal before the Senate Banking Committee after senators threatened to subpoena him."
+        }
+      ],
+      "summary": "Commerce Secretary Howard Lutnick has agreed to testify before a Senate panel about Nvidia and national security. The White House said the hearing was rescheduled after senators threatened a subpoena."
+    },
+    {
+      "id": "topic_c9bc479ca57b1ab9",
+      "title": "Twitch CEO Dan Clancy Is Stepping Down",
+      "headline": "Twitch CEO Dan Clancy is stepping down",
+      "label": [
+        "twitch",
+        "ceo",
+        "clancy",
+        "dan",
+        "stepping",
+        "four"
+      ],
+      "category": "new",
+      "section": "technology",
+      "theme": "theme_b71957766db15b6f",
+      "entities": [
+        "Twitch CEO Dan Clancy",
+        "Exiting Amazon",
+        "Owned Livestreamer",
+        "Twitch",
+        "CEO"
+      ],
+      "article_count": 13,
+      "source_count": 13,
+      "articles": [
+        {
+          "title": "Twitch CEO Dan Clancy is stepping down",
+          "url": "https://mashable.com/tech/dan-clancy-steps-down-as-twitch-ceo-after-four-years",
+          "source": "Mashable",
+          "published_at": "2026-12-02T21:10:53.000Z",
+          "description": "Twitch CEO Dan Clancy is stepping down after nearly four years in the role, he announced in a blog post."
+        },
+        {
+          "title": "Twitch CEO Dan Clancy steps down after nearly four years",
+          "url": "https://thenextweb.com/news/twitch-ceo-dan-clancy-steps-down",
+          "source": "The Next Web",
+          "published_at": "2026-12-02T18:09:29.000Z",
+          "image": "https://media.thenextweb.com/2026/12/dan-clancy-speaking-twitchcon-2026-san-diego.avif",
+          "description": "Dan Clancy is leaving his job as chief executive of Amazon’s Twitch, he wrote in a blog post on Wednesday. He did not name a successor or give a date. “After seven years at Twitch, including nearly four as CEO, I am moving on from my role as CEO of Twitch,” Clancy wrote. He will […] This story cont…"
+        },
+        {
+          "title": "Twitch CEO Dan Clancy is stepping down after nearly four years at the helm",
+          "url": "https://techcrunch.com/2026/12/02/twitch-ceo-dan-clancy-is-stepping-down-after-nearly-four-years-at-the-helm",
+          "source": "TechCrunch",
+          "published_at": "2026-12-02T18:35:45.000Z",
+          "description": "Clancy joined the platform in 2019 and became CEO in 2023, succeeding Twitch co-founder Emmett Shear."
+        },
+        {
+          "title": "Twitch CEO Dan Clancy Exiting Amazon-Owned Livestreamer",
+          "url": "https://deadline.com/2026/12/twitch-ceo-dan-clancy-exiting-amazon-livestreamer-1237238627",
+          "source": "Deadline",
+          "published_at": "2026-12-02T18:07:31.000Z",
+          "image": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-2271684827.jpg",
+          "description": "Twitch CEO Dan Clancy has announced his exit from the Amazon-owned livestreaming platform. In a blog post Tuesday, the exec said the decision came down to dueling priorities and the demands of the CEO position. “I’ve always been someone who throws myself pretty fully into whatever I am doing, and b…"
+        },
+        {
+          "title": "Twitch’s CEO is stepping down",
+          "url": "https://www.theverge.com/tech/1048855/twitch-ceo-dan-clancy-stepping-down",
+          "source": "The Verge",
+          "published_at": "2026-12-02T17:47:21.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2295095539.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+          "description": "Twitch CEO Dan Clancy is stepping down after four years in the role, he announced today in a blog post. The post doesn't name a successor, His Clancy says he'll remain CEO until a new one takes over and will also stick around to support them during the transition. \"You may be asking why I am moving…"
+        }
+      ],
+      "summary": "Dan Clancy announced that he is stepping down as CEO of Twitch after nearly four years in the role. He has not named a successor and will remain CEO until one is appointed."
+    },
+    {
+      "id": "topic_bbd286875418def2",
+      "title": "Russian Drone Attacks Kill Civilians and Damage German Embassy in Kyiv",
+      "headline": "German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says",
+      "label": [
+        "embassy",
+        "german",
+        "kyiv",
+        "russian",
+        "drone",
+        "damaged"
+      ],
+      "category": "new",
+      "section": "world",
+      "theme": "theme_95f89bbc73f1d5be",
+      "entities": [
+        "German",
+        "Kyiv",
+        "Russian",
+        "Ukraine",
+        "BBC"
+      ],
+      "article_count": 14,
+      "source_count": 12,
+      "articles": [
+        {
+          "title": "German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says",
+          "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo",
+          "source": "BBC News",
+          "published_at": "2026-12-02T16:31:39.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f34/live/e7fb0d90-ee6a-11f1-99b6-a35a62fa4264.jpg",
+          "description": "Six others have been killed in a Russian air strike on the main bus terminal in Ukraine's second largest city, Kharkiv, local officials say."
+        },
+        {
+          "title": "Russian attack near German embassy in Kyiv kills 8",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/02/russian-attack-near-german-embassy-in-kyiv-kills-8_6793869_4.html",
+          "source": "World : Latest news on Le Monde.fr.",
+          "published_at": "2026-12-02T17:46:11.000Z",
+          "description": "Germany's Foreign Minister Johann Wadephul said the embassy's windows had been blown out in the strike, but no one was injured, as staff had gone to shelters."
+        },
+        {
+          "title": "Ukraine: Downed Russian drone sparks fire near German Embassy in Kyiv",
+          "url": "https://news.google.com/rss/articles/cbmimafbvv95cuxpzwfvnnfvy05xbk5hm09kthrtdgv5vkqzts1jbg83nwrubenhelnmbtdmvtm3me5ruxvvy3jnywh1smdjswyzvlznunhsn3znbknfy0puymleugjqsjhfrzi5dnfwvtlrnwf5rdjovgxhmtjwytzysldxvxfoexfnmfzka2tyczhtvvpxzee2skyxbghzteljvtibmafbvv95cuxob0rselbteu9mvlaxbmmzsmdkqjj3oxnjwjv1mnnsq2xumexwvvbut2fgrlvbwnrfd2pjofpebddld2xeu0g5tdryznlmv1zoy0kyylzlrznjadf3lurkrkhjwxfutjfqvlzlwm1xsxrdagxlc1uylwx2ny1omxneaki1dlnhotfqbzlxctfuyzrfmlk5uetzdw",
+          "source": "Top stories - Google News",
+          "published_at": "2026-12-02T17:03:32.000Z",
+          "description": "Ukraine: Downed Russian drone sparks fire near German Embassy in Kyiv DW.com German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says BBC PM statement on attack on Kyiv: 1 December 2026 GOV.UK Ukraine war briefing: Rare Russian daylight barrage an attempt to ‘break’ Ukr…"
+        },
+        {
+          "title": "Russian drone debris sparks fire near German Embassy in Kyiv — DW has more",
+          "url": "https://www.dw.com/en/russian-drone-debris-sparks-fire-near-german-embassy-in-kyiv-dw-has-more/a-80116890",
+          "source": "Deutsche Welle",
+          "published_at": "2026-12-02T15:14:00.000Z",
+          "description": "President Volodymyr Zelenskyy said at least 8 people were killed in a Russian drone strike, which he said damaged Germany's embassy. The strike came after overnight attacks killed at least 6 people in Kharkiv."
+        },
+        {
+          "title": "Russian jet-powered drone swarm kills 10 in Kyiv, damages German Embassy",
+          "url": "https://internewscast.com/news/us/russian-jet-powered-drone-swarm-kills-10-in-kyiv-damages-german-embassy",
+          "source": "Internewscast",
+          "published_at": "2026-12-02T22:37:49.000Z",
+          "description": "Internewscast Internewscast Russian drone strikes killed at least 10 people and wounded more than… This Post: Russian jet-powered drone swarm kills 10 in Kyiv, damages German Embassy first appeared on Internewscast"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Deadly Russian strikes damage German embassy in Ukraine",
+          "url": "https://www.youtube.com/shorts/hLOz8AnsCrM",
+          "video_id": "hLOz8AnsCrM",
+          "channel": "Fox News",
+          "published_at": "2026-12-02T23:30:05.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/hLOz8AnsCrM/hqdefault.jpg"
+        },
+        {
+          "title": "Moment projectile strikes central Kyiv and aftermath of the attack",
+          "url": "https://www.youtube.com/shorts/Gb5-5dvi81E",
+          "video_id": "Gb5-5dvi81E",
+          "channel": "CNN",
+          "published_at": "2026-12-02T23:00:56.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/Gb5-5dvi81E/hqdefault.jpg"
+        },
+        {
+          "title": "Russian drone damages German Embassy in Kyiv | DW News",
+          "url": "https://www.youtube.com/shorts/Rqwa4a0UwcI",
+          "video_id": "Rqwa4a0UwcI",
+          "channel": "DW News",
+          "published_at": "2026-12-02T20:15:23.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/Rqwa4a0UwcI/hqdefault.jpg"
+        }
+      ],
+      "summary": "Russian drone attacks in Ukraine killed civilians and damaged the German embassy in Kyiv, according to Ukrainian officials. The embassy’s windows were blown out, but staff sheltering there were unharmed."
+    },
+    {
+      "id": "topic_41ca25d8b1577c35",
+      "title": "Lebanon Government Steps Up Pressure to Disarm Hezbollah",
+      "headline": "Lebanon’s Push to Disarm Hezbollah Spills Into Beirut’s Streets",
+      "label": [
+        "hezbollah",
+        "lebanon",
+        "streets",
+        "beirut",
+        "disarm",
+        "crimes"
+      ],
+      "category": "new",
+      "section": "politics",
+      "theme": "theme_e040c438bebbee11",
+      "entities": [
+        "Lebanon",
+        "Push",
+        "Disarm Hezbollah Spills Into",
+        "Beirut",
+        "Streets"
+      ],
+      "article_count": 10,
+      "source_count": 7,
+      "articles": [
+        {
+          "title": "Lebanon’s Push to Disarm Hezbollah Spills Into Beirut’s Streets",
+          "url": "https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html",
+          "source": "NYT > World News",
+          "published_at": "2026-12-02T14:32:46.000Z",
+          "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02int-lebanon-hezbollah-01-tcgz/02int-lebanon-hezbollah-01-tcgz-mediumSquareAt3X.jpg",
+          "description": "Supporters of Hezbollah, the Iranian-backed militia, blocked roads and clashed with the police after the government escalated efforts to rein it in."
+        },
+        {
+          "title": "Lebanon government hardens stance on Hezbollah despite street protests",
+          "url": "https://www.thehindu.com/news/international/lebanon-government-hardens-stance-on-hezbollah-despite-street-protests/article71767683.ece",
+          "source": "The Hindu: Latest News today from India and the World, Breaking news, Top Headlines and Trending News Videos.",
+          "published_at": "2026-12-02T02:18:04.000Z",
+          "description": "Lebanon’s army said a soldier was hit by a car and killed during the unrest, while Prime Minister Nawaf Salam pledged the perpetrator would face justice"
+        },
+        {
+          "title": "Lebanon govt hardens stance on Hezbollah despite street protests",
+          "url": "https://www.france24.com/en/video/20261202-lebanon-govt-hardens-stance-on-hezbollah-despite-street-protests",
+          "source": "France 24 - International breaking news, top stories and headlines",
+          "published_at": "2026-12-02T11:40:16.000Z",
+          "description": "Lebanon's cabinet on Tuesday referred a seizure of explosives belonging to Hezbollah to an exceptional judicial body, as the Iran-backed group condemned a \"decision of discord\" and its supporters blocked streets around Beirut in protest. Lebanon's army said a soldier was hit by a car and killed dur…"
+        },
+        {
+          "title": "UN labels Israeli strikes in Lebanon, Hezbollah attacks 'war crimes'",
+          "url": "https://dailypost.ng/2026/12/02/un-labels-israeli-strikes-in-lebanon-hezbollah-attacks-war-crimes",
+          "source": "Daily Post Nigeria",
+          "published_at": "2026-12-02T21:55:59.000Z",
+          "description": "The United Nations Human Rights Office's Lebanon Assessment Report concluded that certain Israeli military operations in Lebanon and Hezbollah actions this year were war crimes. UN human rights chief Volker Türk alleged that the forced displacement of Lebanese people and other grave abuses likely a…"
+        },
+        {
+          "title": "Pressure on Hezbollah as Beirut refers explosives case to Judicial Council",
+          "url": "https://www.aljazeera.com/features/2026/12/2/pressure-on-hezbollah-as-beirut-refers-explosives-case-to-judicial-council",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "published_at": "2026-12-02T11:31:45.000Z",
+          "description": "Hezbollah is under pressure from Israel and the Lebanese government, who have restricted their freedom of movement."
+        }
+      ],
+      "videos": [
+        {
+          "title": "Protests erupted in Beirut over Hezbollah explosives case",
+          "url": "https://www.youtube.com/watch?v=ZnYopWgXLHY",
+          "video_id": "ZnYopWgXLHY",
+          "channel": "TRT World",
+          "published_at": "2026-12-02T17:35:35.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/ZnYopWgXLHY/hqdefault.jpg"
+        },
+        {
+          "title": "Lebanon govt hardens stance on Hezbollah despite street protests • FRANCE 24 English",
+          "url": "https://www.youtube.com/watch?v=kRzsp-0qtD8",
+          "video_id": "kRzsp-0qtD8",
+          "channel": "FRANCE 24 English",
+          "published_at": "2026-12-02T11:40:14.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/kRzsp-0qtD8/hqdefault.jpg"
+        },
+        {
+          "title": "Hezbollah supporters protest as Lebanon refers explosives case to top court",
+          "url": "https://www.youtube.com/shorts/VhcjP3RngJY",
+          "video_id": "VhcjP3RngJY",
+          "channel": "Al Jazeera English",
+          "published_at": "2026-12-02T10:54:16.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/VhcjP3RngJY/hqdefault.jpg"
+        }
+      ],
+      "summary": "Lebanon’s government has escalated efforts to rein in Hezbollah, including referring an explosives seizure to a judicial body. Supporters of the group protested and clashed with police in Beirut; a soldier was killed during the unrest."
+    },
+    {
+      "id": "topic_aaaf9d2a260826c7",
+      "title": "Ayanna Pressley Hospitalized After Severe Head Pain",
+      "headline": "Rep. Ayanna Pressley hospitalized after 'debilitating' head pain during House votes",
+      "label": [
+        "pressley",
+        "debilitating",
+        "ayanna",
+        "pain",
+        "rep",
+        "hospitalized"
+      ],
+      "category": "new",
+      "section": "science-health",
+      "theme": "theme_4b7744ead1b2a8e1",
+      "entities": [
+        "Rep",
+        "Ayanna Pressley",
+        "House",
+        "Ayanna Pressley Hospitalized After",
+        "Suffering"
+      ],
+      "article_count": 15,
+      "source_count": 11,
+      "articles": [
+        {
+          "title": "Rep. Ayanna Pressley hospitalized after 'debilitating' head pain during House votes",
+          "url": "https://abcnews.com/politics/wirestory/rep-ayanna-pressley-hospitalized-after-debilitating-head-pain-138590366",
+          "source": "ABC News: Politics",
+          "published_at": "2026-12-02T05:43:46.000Z",
+          "image": "https://s.abcnews.com/images/US/wirestory_61fc3eec003e225fdc0e7afc62f68d00_4x3_384.jpg",
+          "description": "Democratic Rep. Ayanna Pressley of Massachusetts was transported to the hospital after experiencing debilitating head pain during House votes, her office said late Tuesday"
+        },
+        {
+          "title": "Rep. Ayanna Pressley Hospitalized After Suffering ‘Debilitating Head Pain’ At Capitol",
+          "url": "https://www.forbes.com/sites/siladityaray/2026/12/02/rep-ayanna-pressley-hospitalized-after-suffering-debilitating-head-pain-at-capitol",
+          "source": "Forbes - Business",
+          "published_at": "2026-12-02T05:16:44.000Z",
+          "description": "The Massachusetts Democrat experienced severe head pain during a series of House votes on Tuesday evening, her spokesperson said."
+        },
+        {
+          "title": "Ayanna Pressley hospitalized for 'debilitating head pain' (Politico)",
+          "url": "https://www.memeorandum.com/261201/p164",
+          "source": "memeorandum",
+          "published_at": "2026-12-02T03:55:00.000Z",
+          "description": "Politico: Ayanna Pressley hospitalized for ‘debilitating head pain’ — Rep. Ayanna Pressley suffered a medical emergency Tuesday evening requiring her to be transported from the Capitol campus to a hospital by ambulance. Pressley spokesperson Ricardo Sanchez said the Massachusetts Democrat …"
+        },
+        {
+          "title": "Rep. Ayanna Pressley taken to hospital for ‘debilitating head pain’",
+          "url": "https://news.google.com/rss/articles/cbmirgfbvv95cuxqmwc5bkvxzmh2ae1xmku1nzfwutl3q2r1zhz6anezzmfiwddymjb3x01sy3pytxqzwkw4ttyxuzjodxuyofppy1bnmu5znxhmuxpfcnytx2d1rhrlvfdtewxpuf9pbnhay21nmfvorhhtugjwrkrnbu1hz3veekp0m1lxwxi5bhhsn3k1rfnvrgdjbld4vhriqljps3jwwe42dejedg9xt25otg9vync",
+          "source": "Top stories - Google News",
+          "published_at": "2026-12-02T06:12:00.000Z",
+          "description": "Rep. Ayanna Pressley taken to hospital for ‘debilitating head pain’ The Washington Post Ayanna Pressley hospitalized for ‘debilitating head pain’ Politico Rep. Ayanna Pressley transported to hospital due to \"debilitating head pain\" CBS News Ayanna Pressley hospitalized with ‘debilitating head pain…"
+        },
+        {
+          "title": "Pressley Taken to Hospital for ‘Debilitating Head Pain’",
+          "url": "https://politicalwire.com/2026/12/01/pressley-taken-to-hospital-for-debilitating-head-pain",
+          "source": "Political Wire",
+          "published_at": "2026-12-02T03:48:36.000Z",
+          "description": "“Rep. Ayanna Pressley (D-MA) was transported to a hospital from the U.S. Capitol by ambulance during Tuesday night votes after experiencing ‘debilitating head pain that required medical attention,'” the Washington Post reports."
+        }
+      ],
+      "videos": [
+        {
+          "title": "Rep. Ayanna Pressley released from hospital after head pain during House votes",
+          "url": "https://www.youtube.com/shorts/GTdp9qIIQ7w",
+          "video_id": "GTdp9qIIQ7w",
+          "channel": "ABC News",
+          "published_at": "2026-12-02T20:58:56.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/GTdp9qIIQ7w/hqdefault.jpg"
+        }
+      ],
+      "summary": "US Representative Ayanna Pressley was taken to a hospital after experiencing debilitating head pain during House votes. Her office said she required medical attention."
+    },
+    {
+      "id": "topic_54c3d05d6f54932f",
+      "title": "Rayman Legends Retold Reviews Praise the Platforming, Critique the Remake",
+      "headline": "Round Up: The Reviews Are In For Rayman Legends Retold",
+      "label": [
+        "rayman",
+        "retold",
+        "legends",
+        "review",
+        "platforming",
+        "unjustified"
+      ],
+      "category": "new",
+      "section": "culture",
+      "theme": "theme_486ee797ef8da1da",
+      "entities": [
+        "Rayman Legends Retold Review",
+        "Round Up",
+        "The Reviews Are In",
+        "For Rayman Legends Retold",
+        "Unjustified Retelling"
+      ],
+      "article_count": 12,
+      "source_count": 11,
+      "articles": [
+        {
+          "title": "Round Up: The Reviews Are In For Rayman Legends Retold",
+          "url": "https://www.nintendolife.com/news/2026/12/round-up-the-reviews-are-in-for-rayman-legends-retold",
+          "source": "Nintendo Life | Latest Updates",
+          "published_at": "2026-12-02T13:30:00.000Z",
+          "description": "A worthy Rayturn? After being hit with a little delay earlier this year, Rayman Legends Retold finally launches tomorrow. With just one day to go until we can all get our hands on the remake and find out what Ubisoft has done to mix things up, the reviews have started to come in, so we can get an i…"
+        },
+        {
+          "title": "Rayman Legends Retold Review",
+          "url": "https://www.ign.com/articles/rayman-legends-retold-review",
+          "source": "IGN Articles",
+          "published_at": "2026-12-02T12:05:00.000Z",
+          "description": "A stunning remake that embellishes an already brilliant game."
+        },
+        {
+          "title": "Rayman Legends Retold Review - Unjustified Retelling",
+          "url": "https://gameinformer.com/review/rayman-legends-retold/unjustified-retelling",
+          "source": "Game Informer",
+          "published_at": "2026-12-02T11:00:00.000Z",
+          "description": "Reviewed on: PlayStation 5 Platform: PlayStation 5, Xbox Series X/S, PC Publisher: Ubisoft Developer: Ubisoft Montpellier, Ubisoft Milan Release: December 3, 2026 Rating: Everyone 10+ In music, adding more layers and instruments to a composition can sometimes lead to a feeling of discordant noise.…"
+        },
+        {
+          "title": "Rayman Legends Retold review - A modernized platforming masterpiece",
+          "url": "https://www.pcgamesn.com/rayman-legends/retold-review",
+          "source": "PCGamesN",
+          "published_at": "2026-12-02T11:00:12.000Z",
+          "description": "It's been 13 years since the brilliant Rayman Legends launched, now the iconic mascot is back with a remake, called Rayman Legends Retold."
+        },
+        {
+          "title": "Rayman Legends Retold review: a platforming great with a mixed makeover",
+          "url": "https://www.techradar.com/gaming/rayman-legends-retold-review",
+          "source": "Latest from TechRadar",
+          "published_at": "2026-12-02T11:00:00.000Z",
+          "image": "https://cdn.mos.cms.futurecdn.net/7htXadCDVJXrUs5qbKD37R-1920-80.jpg",
+          "description": "Rayman Legends Retold offers more of Ubisoft's brilliant platformer, with a visual makeover that has its strengths and weaknesses."
+        }
+      ],
+      "summary": "Reviews describe Rayman Legends Retold as a strong platform game with a mixed makeover. Critics praised the underlying game while differing on the changes in the remake."
+    },
+    {
+      "id": "topic_9d1f3d356bfafedf",
+      "title": "Bad Bunny Named Spotify’s Global Top Artist for 2026",
+      "headline": "Bad Bunny Is Spotify Wrapped’s Global Top Artist for the Fifth Time",
+      "label": [
+        "bunny",
+        "bad",
+        "spotify",
+        "artist",
+        "fifth",
+        "global"
+      ],
+      "category": "new",
+      "section": "culture",
+      "theme": "theme_791ebe5332893cb2",
+      "entities": [
+        "Bad Bunny Is Spotify",
+        "Wrapped",
+        "Global Top Artist",
+        "Fifth Time",
+        "Spotify Wrapped"
+      ],
+      "article_count": 11,
+      "source_count": 11,
+      "articles": [
+        {
+          "title": "Bad Bunny Is Spotify Wrapped’s Global Top Artist for the Fifth Time",
+          "url": "https://www.rollingstone.com/music/music-news/bad-bunny-spotify-wrapped-global-top-artist-2026-1235667965",
+          "source": "Rolling Stone",
+          "published_at": "2026-12-02T16:42:49.000Z",
+          "description": "“DtMF,\" the title track from his acclaimed album Debí Tirar Más Fotos, is named one of the Global Top Songs, while the album itself is the Number One Global Top Album of 2026"
+        },
+        {
+          "title": "Spotify Wrapped 2026: Bad Bunny Named Global Top Artist for a Record-Setting Fifth Time",
+          "url": "https://variety.com/2026/music/news/spotify-wrapped-2026-bad-bunny-global-top-artist-fifth-time-1236962808",
+          "source": "Variety",
+          "published_at": "2026-12-02T13:00:00.000Z",
+          "image": "https://variety.com/wp-content/uploads/2026/02/Bad-Bunny.jpg",
+          "description": "Bad Bunny has been named Spotify Wrapped‘s global top artist of 2026 for a fifth year, earning him the record for the most GTA wins ever. Spotify previously bestowed the honor on Bad Bunny in 2020, 2021, 2022, 2025 and now 2026. In addition to securing GTA, the Puerto Rican artist had the global to…"
+        },
+        {
+          "title": "Spotify Wrapped 2026 is here: Bad Bunny makes history as its most-streamed artist for a fifth time",
+          "url": "https://japantoday.com/category/entertainment/spotify-wrapped-2026-is-here-bad-bunny-makes-history-as-its-most-streamed-artist-for-a-fifth-time",
+          "source": "Japan Today",
+          "published_at": "2026-12-02T21:34:59.000Z",
+          "description": "'Tis the season — Spotify Wrapped season. And Puerto Rican superstar Bad Bunny has been named its most-played artist for a record-breaking fifth time. On Wednesday, the streaming…"
+        },
+        {
+          "title": "Spotify Wrapped 2026: Bad Bunny Top Global Artist For Record Fifth Year",
+          "url": "https://deadline.com/2026/12/spotify-wrapped-top-artistst-music-streams-2026-1237237902",
+          "source": "Deadline",
+          "published_at": "2026-12-02T13:26:55.000Z",
+          "image": "https://deadline.com/wp-content/uploads/2026/12/1.Reverb-G.jpg",
+          "description": "With more than 19.5 billion streams globally in 2026, Bad Bunny is Spotify’s 2026 top global artist for the year, the record for most wins in 2020, 2021, 2022, 2025, 2026, and has the global top album in DeBÍ TiRAR MáS FOToS, according to the giant music streamer’s latest annual Wrapped. The popula…"
+        },
+        {
+          "title": "Bad Bunny Is Spotify's 2026 Global Top Artist, Extending His Own Record With A Fifth Win",
+          "url": "https://www.forbes.com/sites/oliviashalhoup/2026/12/02/bad-bunny-is-spotifys-2026-global-top-artist-extending-his-own-record-with-a-fifth-win",
+          "source": "Forbes - Business",
+          "published_at": "2026-12-02T13:00:00.000Z",
+          "description": "Djo's \"End of Beginning\" is the year's top global song, and DeBÍ TiRAR MáS FOToS is the top global album for a second straight year."
+        }
+      ],
+      "videos": [
+        {
+          "title": "Spotify Wrapped is here: Bad Bunny makes history",
+          "url": "https://www.youtube.com/watch?v=ynhMhr767tA",
+          "video_id": "ynhMhr767tA",
+          "channel": "Associated Press",
+          "published_at": "2026-12-02T13:32:19.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/ynhMhr767tA/hqdefault.jpg"
+        }
+      ],
+      "summary": "Bad Bunny was Spotify’s most-streamed global artist in 2026, earning the title for a fifth time. His album DeBÍ TiRAR MáS FOToS was also named the year’s top global album."
+    },
+    {
+      "id": "topic_3d58149e2a96d701",
+      "title": "Darts Player Bobby George Auctions Amputated Toe for Charity",
+      "headline": "Darts legend George auctions amputated toe",
+      "label": [
+        "toe",
+        "auctions",
+        "amputated",
+        "legend",
+        "darts",
+        "george"
+      ],
+      "category": "new",
+      "section": "sports",
+      "theme": "theme_ff2d6622cb2325e5",
+      "entities": [
+        "Darts",
+        "George",
+        "Bobby George",
+        "Legend George",
+        "Darts Legend Bobby George"
+      ],
+      "article_count": 8,
+      "source_count": 7,
+      "articles": [
+        {
+          "title": "Darts legend George auctions amputated toe",
+          "url": "https://news.sky.com/story/bobby-george-darts-legend-auctioning-his-amputated-toe-kept-in-vodka-for-over-20-years-as-part-of-22-lot-charity-sale-13619100",
+          "source": "Sports News - Latest Sports and Football News | Sky News",
+          "published_at": "2026-12-02T10:46:00.000Z",
+          "description": "Darts legend Bobby George is auctioning his amputated toe, kept in vodka for over 20 years, as part of a 22-lot charity sale."
+        },
+        {
+          "title": "Darts legend Bobby George auctions amputated toe preserved in vodka for charity",
+          "url": "https://www.theguardian.com/sport/2026/dec/02/darts-legend-bobby-george-auctions-amputated-toe-preserved-in-vodka-for-charity",
+          "source": "The Guardian",
+          "published_at": "2026-12-02T13:05:16.000Z",
+          "image": "https://i.guim.co.uk/img/media/b95f1d3f2e96b365667914400bb9486ad3328a4e/303_0_3823_3058/master/3823.jpg?width=140&quality=85&auto=format&fit=max&s=1ed480810564bd766cd5e67df83b9b5d",
+          "description": "The octogenarian had the digit removed in 1999 George auctioning other memorabilia from his career Bobby George is auctioning his amputated toe for charity. The 80-year-old darts player had the digit removed in 1999 due to what the auction lot describes as “a painful genetic deformity” but kept it…"
+        },
+        {
+          "title": "Legend George auctions amputated toe",
+          "url": "https://sports.yahoo.com/collectibles/articles/legend-george-auctions-amputated-toe-093917610.html",
+          "published_at": "2026-12-02T09:57:21.000Z",
+          "description": "Darts legend Bobby George puts his amputated toe - which has been preserved in vodka for more than 20 years - up for auction to raise money for charity."
+        },
+        {
+          "title": "Darts legend puts amputated toe up for auction after preserving it in vodka for 27 years",
+          "url": "https://talksport.com/darts/4743423/bobby-george-amputated-toe-auction",
+          "source": "talkSPORT",
+          "published_at": "2026-12-02T15:34:42.000Z"
+        },
+        {
+          "title": "This little piggy went ON the market! Darts legend Bobby George auctions off his AMPUTATED TOE - with a £601 bid already in - after keeping it in a jar of vodka for 27 years",
+          "url": "https://www.dailymail.com/sport/darts/article-16338929/bobby-george-amputated-toe-auction.html",
+          "source": "Home | Mail Online",
+          "published_at": "2026-12-02T13:00:25.000Z",
+          "description": "The legendary 'King of Bling', 80, had four wigglers chopped off in 1999 due to a 'painful genetic deformity' and has kept one in a jar of vodka ever since."
+        }
+      ],
+      "summary": "Darts player Bobby George is auctioning an amputated toe he preserved in vodka for more than two decades. The charity sale also includes other memorabilia from his career."
+    }
+  ]
+}
