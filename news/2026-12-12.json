@@ -1,0 +1,978 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-13T00:03:01.854Z",
+  "overview": {
+    "points": [
+      {
+        "text": "A series of blasts at an explosives factory near Belgrade killed at least 11 people, injured hundreds, damaged homes and prompted evacuations.",
+        "stories": [
+          1
+        ]
+      },
+      {
+        "text": "A suspected nitric acid gas leak at a chemical plant in Maharashtra killed five workers and hospitalized others; an investigation was underway.",
+        "stories": [
+          9
+        ]
+      },
+      {
+        "text": "Congress passed a temporary funding measure to avert a government shutdown, and President Donald Trump signed it into law.",
+        "stories": [
+          4
+        ]
+      },
+      {
+        "text": "Several airlines reported cyber incidents or unauthorized access, with customer data potentially exposed and Wizz Air urging password changes.",
+        "stories": [
+          3
+        ]
+      },
+      {
+        "text": "Former Catalan leader Carles Puigdemont returned to Spain after nine years in exile and renewed his call for Catalan independence.",
+        "stories": [
+          2
+        ]
+      }
+    ]
+  },
+  "topics": [
+    {
+      "id": "topic_ebddadd6afc9112b",
+      "title": "Explosion at Serbian explosives factory kills and injures hundreds",
+      "headline": "Hundreds injured after huge blast at Serbian explosives factory",
+      "label": [
+        "blast",
+        "explosives",
+        "factory",
+        "serbian",
+        "injures",
+        "hundreds"
+      ],
+      "category": "new",
+      "section": "world",
+      "theme": "theme_240c4977da05b1ac",
+      "entities": [
+        "Hundreds",
+        "Serbian",
+        "Blast",
+        "Powerful",
+        "Blasts"
+      ],
+      "article_count": 54,
+      "source_count": 30,
+      "articles": [
+        {
+          "title": "Hundreds injured after huge blast at Serbian explosives factory",
+          "url": "https://www.dw.com/en/hundreds-injured-after-huge-blast-at-serbian-explosives-factory/a-80206839",
+          "source": "Deutsche Welle",
+          "published_at": "2026-12-12T06:40:00.000Z",
+          "description": "Emergency officials have said there were \"many injured\" and fears of fatalities after a blast at an explosives factory. Hundreds of people sought medical treatment, according to local media."
+        },
+        {
+          "title": "Blast at Serbian explosives factory kills at least 11, injures more than 1,600",
+          "url": "https://globalnews.ca/news/12190271/serbia-factory-explosion",
+          "published_at": "2026-12-12T14:48:10.000Z",
+          "image": "https://globalnews.ca/wp-content/uploads/2026/12/Serbia-e1797086091723.jpg?quality=65&strip=all",
+          "description": "The first blast occurred around 3:30 a.m. Saturday at the Prva Iskra Baric factory in the town of Baric, 29 kilometers)from Belgrade, and several smaller explosions followed."
+        },
+        {
+          "title": "Hundreds injured in Serbian explosives factory blast",
+          "url": "https://www.perthnow.com.au/news/hundreds-injured-in-serbian-explosives-factory-blast-c-23290413",
+          "source": "PerthNow",
+          "published_at": "2026-12-12T08:38:09.000Z",
+          "image": "https://images.perthnow.com.au/publication/C-23290413/2375fb61a2d0a7a9a8a09fcc83fc335e8e35019b-16x9-x0y0w1280h720.jpg",
+          "description": "A blast at an explosives factory near Serbia's capital has caused hundreds of injuries and some fatalities."
+        },
+        {
+          "title": "A huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
+          "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
+          "source": "NPR Topics: World",
+          "published_at": "2026-12-12T09:18:01.000Z",
+          "description": "A massive explosion at an explosives factory near Serbia's capital has caused fatalities, injured hundreds, damaged houses and forced evacuations."
+        },
+        {
+          "title": "Powerful blast at Serbian explosives factory injures many",
+          "url": "https://www.smh.com.au/world/powerful-blast-at-serbian-explosives-factory-injures-many-20261212-p61lyx.html",
+          "source": "Sydney Morning Herald - Latest News",
+          "published_at": "2026-12-12T08:20:20.000Z",
+          "image": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/8c6f6b6243aa4514cac427f8933fc163357547a9",
+          "description": "A massive explosion at a defence industry facility outside Serbia’s capital has injured 700 people, killed others and sparked evacuations from the town."
+        }
+      ],
+      "videos": [
+        {
+          "title": "Huge Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds",
+          "url": "https://www.youtube.com/shorts/3MiBm4l6EUg",
+          "video_id": "3MiBm4l6EUg",
+          "channel": "The New York Times",
+          "published_at": "2026-12-12T20:44:07.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/3MiBm4l6EUg/hqdefault.jpg"
+        },
+        {
+          "title": "Hundreds reported injured after blast at Serbian explosives factory",
+          "url": "https://www.youtube.com/watch?v=WroLXh8kA6w",
+          "video_id": "WroLXh8kA6w",
+          "channel": "Sky News",
+          "published_at": "2026-12-12T09:08:49.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/WroLXh8kA6w/hqdefault.jpg"
+        },
+        {
+          "title": "Huge blast at a Serbian explosives factory causes fatalities and injures hundreds • FRANCE 24",
+          "url": "https://www.youtube.com/watch?v=CwtaZZPvHFA",
+          "video_id": "CwtaZZPvHFA",
+          "channel": "FRANCE 24 English",
+          "published_at": "2026-12-12T08:36:06.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/CwtaZZPvHFA/hqdefault.jpg"
+        }
+      ],
+      "summary": "A series of blasts at an explosives factory near Belgrade killed at least 11 people and injured hundreds, with reported injury totals varying across headlines. The explosions damaged nearby homes and prompted evacuations."
+    },
+    {
+      "id": "topic_f836dade76621de5",
+      "title": "Catalan separatist Carles Puigdemont returns to Spain after exile",
+      "headline": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
+      "label": [
+        "separatist",
+        "catalan",
+        "exile",
+        "returns",
+        "spain",
+        "puigdemont"
+      ],
+      "category": "new",
+      "section": "politics",
+      "theme": "theme_1e6fe142fdd6268b",
+      "entities": [
+        "Catalan",
+        "Puigdemont",
+        "Spain",
+        "NPR",
+        "Al Jazeera"
+      ],
+      "article_count": 17,
+      "source_count": 10,
+      "articles": [
+        {
+          "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
+          "url": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
+          "source": "NPR Topics: World",
+          "published_at": "2026-12-12T14:05:15.000Z",
+          "description": "Puigdemont, 63, had been a fugitive from Spanish justice until recently. He fled to Waterloo, Belgium in 2017 after Catalonia's independence referendum was declared unconstitutional."
+        },
+        {
+          "title": "Catalan separatist Puigdemont returns to Spain after nine years of exile",
+          "url": "https://www.aljazeera.com/news/2026/12/12/catalan-separatist-puigdemont-returns-to-spain-after-nine-years-of-exile",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "published_at": "2026-12-12T11:40:51.000Z",
+          "description": "Puigdemont, who fled to Belgium in 2017 to avoid arrest, has returned after amnesty decision by Supreme Court."
+        },
+        {
+          "title": "Catalan separatist Puigdemont returns from exile",
+          "url": "https://www.perthnow.com.au/news/politics/catalan-separatist-puigdemont-returns-from-exile-c-23291081",
+          "source": "PerthNow",
+          "published_at": "2026-12-12T20:02:29.000Z",
+          "image": "https://images.perthnow.com.au/publication/C-23291081/1676987d183019cd9d7d3e7dd663c5212d242941-16x9-x0y0w1280h720.jpg",
+          "description": "Thousands of supporters gathered to greet former Catalan Regional President Carles Puigdemont as he returned from exile after nine years."
+        },
+        {
+          "title": "Catalan separatist leader returns to Spain after nine years in exile",
+          "url": "https://www.theguardian.com/world/2026/dec/12/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nine-years-in-exile",
+          "source": "The Guardian",
+          "published_at": "2026-12-12T14:52:36.000Z",
+          "image": "https://i.guim.co.uk/img/media/0902ae809f6b78fe115a50f7f93cf84c7c32a430/0_0_3840_3072/master/3840.jpg?width=140&quality=85&auto=format&fit=max&s=03acef3936b5d14a35334584107239a2",
+          "description": "Carles Puigdemont reiterates call for an independent Catalonia as he is greeted by thousands of supporters Carles Puigdemont, who was the leader of Catalonia’s failed attempt at independence in 2017, returned to Spain after nine years in exilereiterating his call for an independent Catalonia. Puigd…"
+        },
+        {
+          "title": "Ex-Catalan separatist leader returns to Spain from self-imposed exile",
+          "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko",
+          "source": "BBC News",
+          "published_at": "2026-12-12T12:33:50.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b316/live/1c2f5120-f622-11f1-a177-cdd300155b36.jpg",
+          "description": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017."
+        }
+      ],
+      "videos": [
+        {
+          "title": "Catalan separatist leader Puigdemont returns to Spain after nine years in exile",
+          "url": "https://www.youtube.com/watch?v=UReOXTvODyU",
+          "video_id": "UReOXTvODyU",
+          "channel": "TRT World",
+          "published_at": "2026-12-12T20:13:50.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/UReOXTvODyU/hqdefault.jpg"
+        },
+        {
+          "title": "Catalan separatist leader Puigdemont returns from nine-year exile",
+          "url": "https://www.youtube.com/watch?v=1SE0IVDwPNQ",
+          "video_id": "1SE0IVDwPNQ",
+          "channel": "Reuters",
+          "published_at": "2026-12-12T19:44:27.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/1SE0IVDwPNQ/hqdefault.jpg"
+        },
+        {
+          "title": "Exiled Catalan separatist leader returns to Spain",
+          "url": "https://www.youtube.com/shorts/4qrJ8RV9_ZU",
+          "video_id": "4qrJ8RV9_ZU",
+          "channel": "Al Jazeera English",
+          "published_at": "2026-12-12T12:04:43.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/4qrJ8RV9_ZU/hqdefault.jpg"
+        }
+      ],
+      "summary": "Former Catalan leader Carles Puigdemont returned to Spain after nine years in self-imposed exile in Belgium. Thousands of supporters gathered to greet him, and he renewed his call for Catalan independence."
+    },
+    {
+      "id": "topic_ea78cbce4b0d3aa4",
+      "title": "Airlines report cyber incidents affecting customer accounts and data",
+      "headline": "Cyberangriff auf Fluggesellschaften Ryanair, Wizz Air und Jet2",
+      "label": [
+        "wizz",
+        "air",
+        "ryanair",
+        "jet2",
+        "fluggesellschaften",
+        "sicherheitsvorfall"
+      ],
+      "category": "new",
+      "section": "technology",
+      "theme": "theme_bd6ce163ac27b627",
+      "entities": [
+        "Cyberangriff",
+        "Fluggesellschaften Ryanair",
+        "Wizz Air",
+        "Jet2",
+        "Sicherheitsvorfall"
+      ],
+      "article_count": 11,
+      "source_count": 10,
+      "articles": [
+        {
+          "title": "Cyberangriff auf Fluggesellschaften Ryanair, Wizz Air und Jet2",
+          "url": "https://www.tagesschau.de/wirtschaft/unternehmen/ryanair-wizzair-cyberangriff-100.html",
+          "source": "tagesschau.de - Die Nachrichten der ARD",
+          "published_at": "2026-12-12T04:00:25.000Z",
+          "description": "Bei mehreren Fluggesellschaften kam es offenbar zu Cyberangriffen. Hunderttausende Kunden sind betroffen. Wizz Air fordert seine Kunden dazu auf, Passwörter zu ändern. Bei Ryanair und Jet2 ist ein Zahlungsdienstleister betroffen."
+        },
+        {
+          "title": "Sicherheitsvorfall - Wizz Air",
+          "url": "https://www.security-incidents.de/sicherheitsvorfaelle/sicherheitsvorfall-wizz-air-hu-13751.php",
+          "source": "security-incidents.de – Datenpannen, Cyber-Atacken und andere Sicherheitsvorfälle",
+          "published_at": "2026-12-12T13:03:04.000Z",
+          "description": "Kuirz nachdem Ryanair eine Datenpanne gemeldet hat, informiert die ungarische Billigfluggesellschaft Wizz Air am 12. Dezember 2026 seine Kunden über einen unbefugten Zugriff auf Kundenkonten. Das Unternehmen entdeckte den Zugriff am 10. Dezember 2026. Ein Dritter konnte E-Mail-Adressen und gehashte…"
+        },
+        {
+          "title": "Cyberkriminalität: Ryanair und Wizz Air: Cybervorfälle bei Fluggesellschaften",
+          "url": "https://www.zeit.de/news/2026-12/12/ryanair-und-wizz-air-cybervorfaelle-bei-fluggesellschaften",
+          "source": "DIE ZEIT | Nachrichten, News, Hintergründe und Debatten",
+          "published_at": "2026-12-12T11:43:10.000Z"
+        },
+        {
+          "title": "Cyberangriffe auf Airlines: Unbefugte Zugriffe bei Ryanair, Wizz Air, Jet2 und LOT",
+          "url": "https://www.computerbase.de/news/wirtschaft/cyberangriffe-auf-airlines-unbefugte-zugriffe-bei-ryanair-wizz-air-jet2-und-lot.100788",
+          "source": "ComputerBase",
+          "published_at": "2026-12-12T16:45:00.000Z"
+        },
+        {
+          "title": "Ryanair Wasn’t Alone: Wizz Air and Jet2 Confirm Data Breaches",
+          "url": "https://securityaffairs.com/205338/data-breach/ryanair-wasnt-alone-wizz-air-and-jet2-confirm-data-breaches.html",
+          "source": "Security Affairs",
+          "published_at": "2026-12-12T09:43:38.000Z",
+          "description": "Wizz Air, Jet2, Ryanair and other UK firms report breaches, exposing customer data amid a growing wave of cyberattacks. Wizz Air, Jet2, Premier Inn and Gumtree have all reported data breaches. They came right after Ryanair disclosed a cyber attack that exposed the data of 500,000 passengers. That’s…"
+        }
+      ],
+      "summary": "Ryanair, Wizz Air, Jet2 and LOT were among the airlines reported to have experienced cyber incidents or unauthorized access. Wizz Air urged customers to change their passwords, and reports said customer data may have been exposed."
+    },
+    {
+      "id": "topic_aadc498b2cee1e08",
+      "title": "US Congress approves stopgap funding to avert government shutdown",
+      "headline": "US Senate passes bill to avert government shutdown",
+      "label": [
+        "shutdown",
+        "bill",
+        "government",
+        "avert",
+        "passes",
+        "senate"
+      ],
+      "category": "trending",
+      "section": "politics",
+      "theme": "theme_53af3be6cf6f3389",
+      "entities": [
+        "US Senate",
+        "Trump",
+        "US Congress",
+        "Christmas",
+        "Trump Signs Stopgap Funding"
+      ],
+      "article_count": 30,
+      "source_count": 26,
+      "articles": [
+        {
+          "title": "US Senate passes bill to avert government shutdown",
+          "url": "https://www.perthnow.com.au/news/politics/us-senate-passes-bill-to-avert-government-shutdown-c-23290010",
+          "source": "PerthNow",
+          "published_at": "2026-12-12T04:56:32.000Z",
+          "image": "https://images.perthnow.com.au/publication/C-23290010/e84602c90298dd42c4d87c04889c59f3fc1b8512-16x9-x0y0w1280h720.jpg",
+          "description": "The United States Senate has passed a bill to continue government funding of federal agencies at current levels, avoiding a government shutdown."
+        },
+        {
+          "title": "US Senate passes bill to avert government shutdown, sending it to Trump",
+          "url": "https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "published_at": "2026-12-12T07:47:21.000Z",
+          "description": "The bill extends funding for federal agencies through March 19, when Democrats will control both the House and Senate."
+        },
+        {
+          "title": "US Congress passes funding bill to avert government shutdown",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/12/us-congress-passes-funding-bill-to-avert-government-shutdown_6801809_4.html",
+          "source": "World : Latest news on Le Monde.fr.",
+          "published_at": "2026-12-12T02:10:36.000Z",
+          "description": "US President Donald Trump had signaled his support hours before the vote, easing fears of prolonged disruption to federal services and holiday travel. The bill, which passed the House earlier this week, would fund most federal agencies through March 19 and provide full-year funding for veterans' pr…"
+        },
+        {
+          "title": "Trump signs funding bill to avoid government shutdown",
+          "url": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
+          "source": "International: Top News And Analysis",
+          "published_at": "2026-12-12T22:01:53.000Z",
+          "description": "President Donald Trump signed a stopgap measure to fund many government agencies through mid-March."
+        },
+        {
+          "title": "US Senate passes stopgap funding bill to avert Christmas shutdown",
+          "url": "https://www.france24.com/en/americas/20261212-us-senate-passes-stopgap-funding-bill-to-avert-christmas-shutdown",
+          "source": "France 24 - International breaking news, top stories and headlines",
+          "published_at": "2026-12-12T02:07:26.000Z",
+          "description": "The Republican-led ⁠US Senate passed legislation late Friday to avert a holiday-season government shutdown just hours before a midnight deadline. While Democrats failed to include restrictions on military funding for the Iran war, the bill, which will be signed into law by President Donald Trump, k…"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Senate passes funding bill to avert shutdown | Good Morning America: Dec. 12",
+          "url": "https://www.youtube.com/watch?v=dPagp9NVkeI",
+          "video_id": "dPagp9NVkeI",
+          "channel": "ABC News",
+          "published_at": "2026-12-12T14:13:43.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/dPagp9NVkeI/hqdefault.jpg"
+        },
+        {
+          "title": "Senate passes House bill to avoid government shutdown, sending it to Trump",
+          "url": "https://www.youtube.com/watch?v=Iw5kHSRx1D0",
+          "video_id": "Iw5kHSRx1D0",
+          "channel": "CBS News",
+          "published_at": "2026-12-12T02:56:23.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/Iw5kHSRx1D0/hqdefault.jpg"
+        },
+        {
+          "title": "Senate passes funding bill to avoid government shutdown",
+          "url": "https://www.youtube.com/shorts/04VdBo2EzHs",
+          "video_id": "04VdBo2EzHs",
+          "channel": "NBC News",
+          "published_at": "2026-12-12T02:52:51.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/04VdBo2EzHs/hqdefault.jpg"
+        }
+      ],
+      "summary": "Congress passed a temporary funding measure to keep federal agencies operating and avert a government shutdown. President Donald Trump signed the bill, which funds many agencies through mid-March."
+    },
+    {
+      "id": "topic_42d838bd46e183fb",
+      "title": "Rosie O’Donnell moves back to the United States from Ireland",
+      "headline": "Rosie O’Donnell Moving Back to the United States",
+      "label": [
+        "rosie",
+        "donnell",
+        "back",
+        "moves",
+        "states",
+        "ireland"
+      ],
+      "category": "new",
+      "section": "culture",
+      "theme": "theme_2e7fe3120c9d4156",
+      "entities": [
+        "Rosie",
+        "Donnell Moving Back",
+        "United States",
+        "Donnell",
+        "Dublin"
+      ],
+      "article_count": 8,
+      "source_count": 8,
+      "articles": [
+        {
+          "title": "Rosie O’Donnell Moving Back to the United States",
+          "url": "https://consequence.net/2026/12/rosie-odonnell-moving-back-to-the-united-states",
+          "source": "Consequence",
+          "published_at": "2026-12-12T21:56:02.000Z",
+          "image": "https://consequence.net/wp-content/uploads/2026/12/Rosie-ODonnell.jpeg?quality=80",
+          "description": "O'Donnell, who relocated to Ireland following Donald Trump's presidential reelection in 2024, says she is returning home to the United States. Rosie O’Donnell Moving Back to the United States Alex Young"
+        },
+        {
+          "title": "Rosie O'Donnell sells Dublin house and moves back to US",
+          "url": "https://www.irishmirror.ie/news/irish-news/rosie-odonnell-sells-dublin-house-37971732",
+          "source": "Irish Mirror - Home",
+          "published_at": "2026-12-12T15:58:59.000Z",
+          "description": "The American actress and comedian moved to Dublin in 2025 after US President Donald Trump began his second term"
+        },
+        {
+          "title": "Rosie O’Donnell Reverses Course and Moves Back to America",
+          "url": "https://internewscast.com/entertainment/rosie-odonnell-reverses-course-and-moves-back-to-america",
+          "source": "Internewscast",
+          "published_at": "2026-12-12T19:20:25.000Z",
+          "description": "Internewscast Internewscast Let’s do the time warp again! Rosie O’Donnell has officially returned to… This Post: Rosie O’Donnell Reverses Course and Moves Back to America first appeared on Internewscast"
+        },
+        {
+          "title": "Rosie O'Donnell ditches Ireland, moves back to US permanently nearly two years after fleeing Trump",
+          "url": "https://www.foxnews.com/entertainment/rosie-odonnell-ditches-ireland-moves-back-us-permanently-nearly-two-years-after-fleeing-trump",
+          "source": "Latest & Breaking News on Fox News",
+          "published_at": "2026-12-12T17:40:26.000Z",
+          "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/08/931/523/rosie-odonnell-late-night-seth-meyers.jpg?ve=1&tl=1",
+          "description": "Rosie O'Donnell says she's back in New York City after nearly two years in Ireland, revealing her kids and grandkids drove the emotional move home."
+        },
+        {
+          "title": "Rosie O'Donnell says she sold her home in Ireland and moved back to New York",
+          "url": "https://www.thejournal.ie/rosie-odonnell-leaves-ireland-7256236-dec2026",
+          "source": "TheJournal.ie",
+          "published_at": "2026-12-12T10:27:20.000Z",
+          "description": "The actress and comedian said the US feels “very different” to how it did before she emigrated."
+        }
+      ],
+      "summary": "Actress and comedian Rosie O’Donnell said she had sold her home in Ireland and returned to the United States, settling in New York. She moved to Ireland in 2025."
+    },
+    {
+      "id": "topic_ad2cfa64ac8b5a59",
+      "title": "Trump plans dinner with Xi Jinping after G20 summit",
+      "headline": "Trump to host Xi for dinner at end of G20 summit",
+      "label": [
+        "dinner",
+        "host",
+        "xi",
+        "summit",
+        "g20",
+        "trump"
+      ],
+      "category": "new",
+      "section": "politics",
+      "theme": "theme_3e11034e8f994541",
+      "entities": [
+        "Trump",
+        "Xi",
+        "G20",
+        "Miami G20",
+        "Reuters"
+      ],
+      "article_count": 9,
+      "source_count": 7,
+      "articles": [
+        {
+          "title": "Trump to host Xi for dinner at end of G20 summit",
+          "url": "https://www.investing.com/news/commodities-news/trump-to-host-xi-fordinner-at-end-of-g20-summit-5083591",
+          "source": "All News",
+          "published_at": "2026-12-12T14:24:16.000Z"
+        },
+        {
+          "title": "Trump to host Xi for dinner at end of G20 summit (Steve Holland/Reuters)",
+          "url": "https://www.memeorandum.com/261212/p29",
+          "source": "memeorandum",
+          "published_at": "2026-12-12T17:05:00.000Z",
+          "description": "Steve Holland / Reuters: Trump to host Xi for dinner at end of G20 summit — US President Donald Trump will have dinner with Chinese President Xi Jinping on Tuesday night at the end of the Group of 20 summit in Miami, a White House official said on Saturday. — Trump, who plans to arrive in Florida o…"
+        },
+        {
+          "title": "'Fair and reciprocal': Trump to host Xi for dinner after G20 summit in Miami",
+          "url": "https://timesofindia.indiatimes.com/world/us/fair-and-reciprocal-trump-to-host-xi-for-dinner-after-g20-summit-in-miami/articleshow/136684528.cms",
+          "source": "Times of India",
+          "published_at": "2026-12-12T16:01:27.000Z",
+          "description": "Trump will host Xi Jinping for dinner in Miami after the G20 summit on Tuesday. The leaders will discuss trade and consider extending their truce, which expires on January 10. They will address rare earth supplies as Washington seeks alternatives to Chinese materials for manufacturers. US mining pr…"
+        },
+        {
+          "title": "Trump to host Xi fordinner at end of G20 summit",
+          "url": "https://www.perthnow.com.au/news/politics/trump-to-host-xi-fordinner-at-end-of-g20-summit-c-23290916",
+          "source": "PerthNow",
+          "published_at": "2026-12-12T15:57:00.000Z",
+          "image": "https://images.perthnow.com.au/publication/C-23290916/bfb4fc943d12836ef2d62aa4b8ca27678b404c54-16x9-x0y0w1280h720.jpg",
+          "description": "Trade and semiconductors will be on the menu when US President Donald Trump hosts China President Xi Jinping for dinner after the G20 in Miami."
+        },
+        {
+          "title": "Trump To Host Dinner For Xi Jinping After G20 Summit In Miami",
+          "url": "https://www.ndtv.com/world-news/donald-trump-to-host-dinner-for-xi-jinping-after-g20-summit-in-miami-12455413",
+          "source": "NDTV News Search Records Found 1000",
+          "published_at": "2026-12-12T16:05:21.000Z",
+          "description": "Trump, who plans to arrive in Florida on Saturday after attending the Army-Navy college football game in New Jersey, has been adamant about improving US-Chinese relations despite tensions over trade and semiconductor chips."
+        }
+      ],
+      "videos": [
+        {
+          "title": "JUST IN: Trump to HOST Xi Jinping at Mar-a-Lago",
+          "url": "https://www.youtube.com/watch?v=Aiah-iAJkx4",
+          "video_id": "Aiah-iAJkx4",
+          "channel": "Fox News",
+          "published_at": "2026-12-12T19:45:21.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/Aiah-iAJkx4/hqdefault.jpg"
+        }
+      ],
+      "summary": "US President Donald Trump is set to host Chinese President Xi Jinping for dinner in Miami after the G20 summit. Reports said the leaders are expected to discuss trade and semiconductors."
+    },
+    {
+      "id": "topic_4aa79f9ea5599f4b",
+      "title": "Champions Cup rugby fixtures include Leinster-Sale and Bristol-Munster",
+      "headline": "LIVE: Bristol Bears v Munster, Champions Cup",
+      "label": [
+        "champions",
+        "cup",
+        "leinster",
+        "bristol",
+        "munster",
+        "sale"
+      ],
+      "category": "new",
+      "section": "sports",
+      "theme": "theme_bd12bf8582ae8a77",
+      "entities": [
+        "Bristol Bears",
+        "Munster",
+        "Champions Cup",
+        "Leinster",
+        "Sale Sharks"
+      ],
+      "article_count": 6,
+      "source_count": 5,
+      "articles": [
+        {
+          "title": "LIVE: Bristol Bears v Munster, Champions Cup",
+          "url": "https://www.the42.ie/bristol-v-munster-liveblog-7256721-dec2026",
+          "source": "The 42",
+          "published_at": "2026-12-12T19:15:25.000Z",
+          "description": "Kick-off at Ashton Gate is at 8pm."
+        },
+        {
+          "title": "LIVE: Leinster v Sale Sharks, Champions Cup",
+          "url": "https://www.the42.ie/leinster-sale-sharks-live-scores-7256392-dec2026",
+          "source": "TheJournal.ie",
+          "published_at": "2026-12-12T16:29:12.000Z",
+          "description": "Follow all the action as Champions Cup rugby returns to the RDS after a three-year break."
+        },
+        {
+          "title": "Bristol Bears v Munster, Champions Cup live minute-by-minute updates",
+          "url": "https://www.irishexaminer.com/sport/rugby/arid-41949763.html",
+          "source": "IrishExaminer.com",
+          "published_at": "2026-12-12T19:43:00.000Z",
+          "description": "Follow along as Munster make a first-ever visit to Ashton Gate and bid to end a run of five-straight defeats on English soil"
+        },
+        {
+          "title": "What time and TV channel is Leinster v Sale Sharks on today in the Champions Cup?",
+          "url": "https://www.irishmirror.ie/sport/rugby-union/what-time-tv-channel-leinster-37964805",
+          "source": "Irish Mirror - Home",
+          "published_at": "2026-12-12T06:00:00.000Z",
+          "description": "The sides face off today in the pool stages of the European Champions Cup."
+        },
+        {
+          "title": "Superb Sale stun Leinster in Champions Cup thriller",
+          "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cr9304v4vqzjo",
+          "source": "BBC Sport",
+          "published_at": "2026-12-12T19:25:09.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aee5/live/18b438b0-f665-11f1-87da-8f7c42777607.jpg",
+          "description": "Sale Sharks produce a superb performance to stun Leinster and hand the Irish province a rare Champions Cup pool stage loss in a thrilling pool one contest in Dublin."
+        }
+      ],
+      "summary": "Champions Cup rugby coverage focused on Leinster’s match against Sale Sharks and Bristol Bears’ game against Munster. Sale defeated Leinster in a pool-stage match in Dublin."
+    },
+    {
+      "id": "topic_d23a9d3df6a1d53f",
+      "title": "JD Vance urges worker-focused policies and warns of economic upheaval",
+      "headline": "JD Vance Warns of ‘Revolution’",
+      "label": [
+        "jd",
+        "vance",
+        "revolution",
+        "warns",
+        "overboard",
+        "awkward"
+      ],
+      "category": "new",
+      "section": "politics",
+      "theme": "theme_2bedf3134f29c836",
+      "entities": [
+        "JD Vance Warns",
+        "Revolution",
+        "Anti",
+        "AI Revolution",
+        "Trump"
+      ],
+      "article_count": 8,
+      "source_count": 6,
+      "articles": [
+        {
+          "title": "JD Vance Warns of ‘Revolution’",
+          "url": "https://politicalwire.com/2026/12/11/jd-vance-warns-of-revolution",
+          "source": "Political Wire",
+          "published_at": "2026-12-12T02:42:02.000Z",
+          "description": "“Vice President JD Vance said on Friday that the country could be thrust into turmoil if Republicans can’t come up with a politically appealing alternative to the policy proposals being pushed by socialist-minded Democrats,” the Wall Street Journal reports. “As he weighs a 2028 presidential bid, Va…"
+        },
+        {
+          "title": "Trump puts JD Vance in awkward situation",
+          "url": "https://www.theage.com.au/national/trump-puts-jd-vance-in-awkward-situation-20261212-p61lxc.html",
+          "source": "The Age - Latest News",
+          "published_at": "2026-12-12T00:15:42.000Z",
+          "image": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/35ab5459e5c01d07539ec77f1cc1e9b5f020f468",
+          "description": "Donald Trump has asked JD Vance if he loves his family more than his country."
+        },
+        {
+          "title": "\"Hire Americans\": JD Vance Warns Against Recruiting Cheap Foreign Labour",
+          "url": "https://www.ndtv.com/world-news/hire-americans-jd-vance-warns-against-recruiting-cheap-foreign-labour-12454827",
+          "source": "NDTV News Search Records Found 1000",
+          "published_at": "2026-12-12T13:23:12.000Z",
+          "description": "In a post on X he wrote, \"The days of undercutting American workers with cheap foreign labor are over. If you want to succeed in the American economy, you have to hire American workers. It's that simple.\""
+        },
+        {
+          "title": "JD Vance to urge executives to expand profit-sharing amid AI boom to avert ‘revolution’",
+          "url": "https://www.theguardian.com/us-news/2026/dec/12/jd-vance-ai-worker-benefits",
+          "source": "The Guardian",
+          "published_at": "2026-12-12T19:12:24.000Z",
+          "image": "https://i.guim.co.uk/img/media/5de22e5f748510a17090372b8fb2169e43ec9dc1/0_0_2530_2024/master/2530.jpg?width=140&quality=85&auto=format&fit=max&s=b8eafe9d63fe7a3b9c34a48a9763445f",
+          "description": "In prepared remarks for Business Roundtable, US vice-president further embraces rhetoric of economic populism JD Vance is expected to call on corporate executives Saturday to ensure workers benefit financially from advances in artificial intelligence (AI), warning that widening economic inequality…"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Vice President JD Vance addresses business leaders in Florida",
+          "url": "https://www.youtube.com/watch?v=MilPH20ASvQ",
+          "video_id": "MilPH20ASvQ",
+          "channel": "Fox News",
+          "published_at": "2026-12-12T21:15:50.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/MilPH20ASvQ/hqdefault.jpg"
+        }
+      ],
+      "summary": "Vice President JD Vance has promoted policies favoring American workers and called on companies to share profits with employees amid the AI boom. Prepared remarks included a warning that political failure to offer an appealing alternative could lead to a “revolution.”"
+    },
+    {
+      "id": "topic_da3b8bb282d4d031",
+      "title": "Gas leak at Maharashtra chemical plant kills five workers",
+      "headline": "Maharashtra: 5 Killed, 8 Hospitalised After Suspected Nitric Acid Gas Leak At Chhatrapati Sambhajinagar Chemical Unit",
+      "label": [
+        "leak",
+        "acid",
+        "nitric",
+        "chemical",
+        "maharashtra",
+        "chhatrapati"
+      ],
+      "category": "new",
+      "section": "world",
+      "theme": "theme_ef6d9d31c29e784",
+      "entities": [
+        "Maharashtra",
+        "Killed",
+        "Hospitalised After Suspected Nitric",
+        "Acid Gas Leak At",
+        "Chhatrapati Sambhajinagar Chemical Unit"
+      ],
+      "article_count": 8,
+      "source_count": 6,
+      "articles": [
+        {
+          "title": "Maharashtra: 5 Killed, 8 Hospitalised After Suspected Nitric Acid Gas Leak At Chhatrapati Sambhajinagar Chemical Unit",
+          "url": "https://www.freepressjournal.in/mumbai/maharashtra-5-killed-8-hospitalised-after-suspected-nitric-acid-gas-leak-at-chhatrapati-sambhajinagar-chemical-unit",
+          "source": "Free Press Journal",
+          "published_at": "2026-12-12T06:10:32.000Z",
+          "image": "https://media.assettype.com/freepressjournal/2026-12-12/1fsjv5cg/Nitric-Acid-Gas-Leak-At-Chhatrapati-Sambhajinagar-Chemical-Unit.jpg"
+        },
+        {
+          "title": "5 workers killed, 8 hospitalised after nitric acid gas leak at chemical factory in Chhatrapati Sambhajinagar",
+          "url": "https://www.dnaindia.com/india/report-5-workers-killed-8-hospitalised-after-nitric-acid-gas-leak-at-chemical-factoryin-chhatrapati-sambhajinagar-3225403",
+          "source": "India News",
+          "published_at": "2026-12-12T06:54:32.000Z",
+          "description": "5 workers killed, 8 hospitalised after suspected nitric acid gas leak at Harman Finochem in Chikalthana, Chhatrapati Sambhajinagar. Investigation underway."
+        },
+        {
+          "title": "5 killed, 8 injured after suspected nitric acid leak at Maharashtra chemical unit",
+          "url": "https://www.indiatoday.in/cities/other-cities/story/5-workers-killed-8-injured-after-suspected-nitric-acid-leak-at-chemical-manufacturing-unit-in-maharashtra-3059610-2026-12-12",
+          "source": "India Today | Latest Stories",
+          "published_at": "2026-12-12T05:22:30.000Z",
+          "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/a-gas-leak-at-a-chemical-unit-in-maharashtra-killed-five-workers-photo-itg-125508237-16x9_0.jpg?VersionId=CjJZFYcCvnJqBw0S_B2wdxYkueH2lPR1",
+          "description": "killed injured after suspected nitric acid leak at Maharashtra chemical unit"
+        },
+        {
+          "title": "Maharashtra: Five workers killed, 11 injured in acid leak at Chhatrapati Sambhajinagar pharma plant",
+          "url": "https://scroll.in/latest/1097714/maharashtra-five-workers-killed-11-injured-in-acid-leak-at-chhatrapati-sambhajinagar-pharma-plant",
+          "source": "Scroll.in",
+          "published_at": "2026-12-12T09:50:51.000Z",
+          "description": "The toll is expected to rise."
+        },
+        {
+          "title": "Five workers dead after gas leak at Maharashtra chemical unit",
+          "url": "https://www.thehindu.com/news/national/maharashtra/maharashtra-chemical-unit-gas-leak-worker-death-toll-updates/article71807022.ece",
+          "source": "The Hindu: Latest News today from India and the World, Breaking news, Top Headlines and Trending News Videos.",
+          "published_at": "2026-12-12T06:43:12.000Z",
+          "description": "The accident occurred at Harman Finochem Limited, a company that manufactures active pharmaceutical ingredients (APIs) and other chemical products"
+        }
+      ],
+      "summary": "A suspected nitric acid gas leak at a chemical unit in Chhatrapati Sambhajinagar, Maharashtra, killed five workers and hospitalized others. Reports differed on the number of injured, and an investigation was underway."
+    },
+    {
+      "id": "topic_2fdbb8b46c226a87",
+      "title": "India unveils first fully indigenous AK-203 rifle, named SHER",
+      "headline": "Rajnath Singh gets 'SHER', India's first 100% indigenous AK-203 rifle",
+      "label": [
+        "rifle",
+        "ak",
+        "indigenous",
+        "sher",
+        "rajnath",
+        "first"
+      ],
+      "category": "new",
+      "section": "technology",
+      "theme": "theme_df20bb8c2db8512",
+      "entities": [
+        "Rajnath Singh",
+        "SHER",
+        "India",
+        "AK",
+        "Rajnath Singh Gets"
+      ],
+      "article_count": 7,
+      "source_count": 6,
+      "articles": [
+        {
+          "title": "Rajnath Singh gets 'SHER', India's first 100% indigenous AK-203 rifle",
+          "url": "https://www.indiatoday.in/india/story/india-first-indigenous-ak203-rifle-sher-rajnath-singh-amethi-features-3059808-2026-12-12",
+          "source": "India Today | Latest Stories",
+          "published_at": "2026-12-12T11:53:38.000Z",
+          "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/defence-minister-rajnath-singh-122140616-16x9_0.jpg?VersionId=Q1H04yf.Z4ERvkbGFXguZ71yqMyCHmwU",
+          "description": "Rajnath Singh gets SHER Indias first indigenous AK rifle"
+        },
+        {
+          "title": "Rajnath Singh Gets 'SHER', India's 1st Fully Indigenous AK-203 Rifle In UP's Amethi",
+          "url": "https://www.ndtv.com/india-news/sher-ak-203-rifle-handed-over-to-rajnath-singh-in-ups-amethi-marks-milestone-in-defence-self-reliance-12453853",
+          "source": "NDTV News Search Records Found 1000",
+          "published_at": "2026-12-12T09:37:35.000Z",
+          "description": "Rajnath Singh highlighted that the indigenous content of the rifle had increased from around five per cent at the beginning of production to 100 per cent in just three years."
+        },
+        {
+          "title": "‘Sher’ roars from Amethi: India makes first 100% indigenous AK-203 rifle",
+          "url": "https://timesofindia.indiatimes.com/defence/news/sher-roars-from-amethi-india-makes-first-100-indigenous-ak-203-rifle/articleshow/136676176.cms",
+          "source": "Times of India",
+          "published_at": "2026-12-12T08:34:54.000Z"
+        },
+        {
+          "title": "'Roar of Atmanirbhar Bharat': Rajnath on handover of first fully indigenous AK-203 assault rifle SHER",
+          "url": "https://www.thehindubusinessline.com/news/national/roar-of-atmanirbhar-bharat-rajnath-on-handover-of-first-fully-indigenous-ak-203-assault-rifle-sher/article71807417.ece",
+          "source": "Business News Today: Latest Business News, Finance News",
+          "published_at": "2026-12-12T10:27:38.000Z",
+          "description": "The IRRPL rifle will undergo extensive Indian Army testing; mass production will begin only after it clears the trials, the Defence Ministry said"
+        },
+        {
+          "title": "India Achieves 100 Per Cent Indigenisation Of AK-203 Assault Rifle 'SHER', First Fully Indigenous Rifle Handed Over To Defence Minister",
+          "url": "https://swarajyamag.com/defence/india-achieves-100-per-cent-indigenisation-of-ak-203-assault-rifle-sher-first-fully-indigenous-rifle-handed-over-to-defence-minister",
+          "source": "Swarajya",
+          "published_at": "2026-12-12T09:52:05.921Z"
+        }
+      ],
+      "videos": [
+        {
+          "title": "India Unveils First 100% Indigenous AK-203 | INDIA NEWS",
+          "url": "https://www.youtube.com/watch?v=HVNVL_CkUeM",
+          "video_id": "HVNVL_CkUeM",
+          "channel": "WION",
+          "published_at": "2026-12-12T18:36:28.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/HVNVL_CkUeM/hqdefault.jpg"
+        },
+        {
+          "title": "Rajnath Singh Gets 'SHER', India's 1st Fully Indigenous AK-203 Rifle In UP's Amethi",
+          "url": "https://www.youtube.com/shorts/fWfjwKgEFyw",
+          "video_id": "fWfjwKgEFyw",
+          "channel": "NDTV",
+          "published_at": "2026-12-12T16:00:08.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/fWfjwKgEFyw/hqdefault.jpg"
+        },
+        {
+          "title": "Rajnath Singh Reviews India's First Fully Indigenous AK-203 ‘Sher’ Assault Rifle In Amethi",
+          "url": "https://www.youtube.com/shorts/syZ20NohJ5I",
+          "video_id": "syZ20NohJ5I",
+          "channel": "Business Today",
+          "published_at": "2026-12-12T11:52:39.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/syZ20NohJ5I/hqdefault.jpg"
+        }
+      ],
+      "summary": "India’s defence minister, Rajnath Singh, was handed the first AK-203 rifle made with 100% indigenous content, named SHER. The rifle is to undergo Indian Army testing before mass production begins."
+    },
+    {
+      "id": "topic_c42ae705fbc7ea7e",
+      "title": "UFC 335 features Charles Oliveira against Diego Lopes",
+      "headline": "UFC 335: Oliveira vs. Lopes live results",
+      "label": [
+        "oliveira",
+        "lopes",
+        "ufc",
+        "vs",
+        "results",
+        "online"
+      ],
+      "category": "new",
+      "section": "sports",
+      "theme": "theme_4a2675c20a33c199",
+      "entities": [
+        "UFC",
+        "Oliveira",
+        "Lopes",
+        "Watch UFC",
+        "Lopes Live Online"
+      ],
+      "article_count": 13,
+      "source_count": 7,
+      "articles": [
+        {
+          "title": "UFC 335: Oliveira vs. Lopes live results",
+          "url": "https://sports.yahoo.com/mma/articles/ufc-335-oliveira-vs-lopes-214521766.html",
+          "published_at": "2026-12-12T21:45:21.000Z",
+          "description": "T-Mobile Arena in Las Vegas hosts tonight's UFC 335: Oliveira vs Lopes. The event is headlined by a fight for the symbolic BMF belt as titleholder Charles"
+        },
+        {
+          "title": "Here’s How to Watch UFC 335: Oliveira vs. Lopes Live Online for Free",
+          "url": "https://www.billboard.com/culture/product-recommendations/ufc-335-oliveira-vs-lopes-dec-2026-watch-live-online-free-1236402090",
+          "source": "Billboard",
+          "published_at": "2026-12-12T19:00:00.000Z",
+          "description": "Live from Las Vegas on Dec. 12, you can watch the entire MMA event online for free."
+        },
+        {
+          "title": "UFC 335 Livestream: How to Watch Oliveira vs. Lopes Online",
+          "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/where-to-livestream-ufc-335-oliveira-vs-lopes-online-1235674390",
+          "source": "Rolling Stone",
+          "published_at": "2026-12-12T21:00:00.000Z",
+          "description": "Diego Lopes moves up to lightweight on Saturday for a shot at Charles Oliveira’s BMF title"
+        },
+        {
+          "title": "UFC 335 Livestream: Here’s How to Watch Oliveira vs. Lopes Online for Free",
+          "url": "https://variety.com/2026/shopping/news/how-to-watch-ufc-335-oliveira-vs-lopes-live-online-free-1236969897",
+          "source": "Variety",
+          "published_at": "2026-12-12T18:00:00.000Z",
+          "image": "https://variety.com/wp-content/uploads/2026/12/UFC-335-Oliveira-vs.-Lopes-Getty-VR-Featured.jpg",
+          "description": "After Ciryl Gane defeated Josh Hokit in an TKO in an unanimous decision to retain the heavyweight title during UFC 334 in late November, the Ultimate Fighting Championship travels from New York City to Las Vegas for UFC 335 on Saturday, Dec. 12. For the main event, Charles Oliveira (37-11-0) defend…"
+        },
+        {
+          "title": "Latest Bet365 Bonus Code Unlocks $200 in Time for UFC 335: Oliveira vs Lopes",
+          "url": "https://www.foxnews.com/outkick-betting/latest-bet365-bonus-code-unlocks-200-time-ufc-335-oliveira-vs-lopes",
+          "source": "Latest & Breaking News on Fox News",
+          "published_at": "2026-12-12T17:00:31.000Z",
+          "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2022/11/931/524/Pereira-Adesanya3.jpg?ve=1&tl=1",
+          "description": "The bet365 welcome offer gives new users $200 in bonus bets, win or lose, with a $10 bet on any UFC 335 fight, including Oliveira vs Lopes."
+        }
+      ],
+      "summary": "UFC 335 in Las Vegas is headlined by a bout between Charles Oliveira and Diego Lopes for the BMF belt. Coverage includes live results and viewing information."
+    },
+    {
+      "id": "topic_e6e6f1c8af96fea",
+      "title": "Zelenskyy renews invitation for Trump to visit Ukraine",
+      "headline": "Zelenskyy renews invitation for Trump to visit Ukraine as holiday ceasefires set",
+      "label": [
+        "renews",
+        "visit",
+        "invitation",
+        "ukraine",
+        "ceasefires",
+        "zelenskyy"
+      ],
+      "category": "new",
+      "section": "politics",
+      "theme": "theme_cd303b1abb80b93",
+      "entities": [
+        "Zelenskyy",
+        "Trump",
+        "Ukraine",
+        "MS NOW",
+        "Zelensky Renews Invitation"
+      ],
+      "article_count": 11,
+      "source_count": 7,
+      "articles": [
+        {
+          "title": "Zelenskyy renews invitation for Trump to visit Ukraine as holiday ceasefires set",
+          "url": "https://www.thehindubusinessline.com/news/world/zelenskyy-renews-invitation-for-trump-to-visit-ukraine-as-holiday-ceasefires-set/article71807425.ece",
+          "source": "Business News Today: Latest Business News, Finance News",
+          "published_at": "2026-12-12T10:29:15.000Z",
+          "description": "Trump has not visited Ukraine during either of his terms as president"
+        },
+        {
+          "title": "Zelenskyy renews invitation for Trump to visit Ukraine as holiday ceasefires are set (MS NOW)",
+          "url": "https://www.memeorandum.com/261212/p7",
+          "source": "memeorandum",
+          "published_at": "2026-12-12T12:25:01.000Z",
+          "description": "MS NOW: Zelenskyy renews invitation for Trump to visit Ukraine as holiday ceasefires are set — The invitation came a day after Trump said Russian leader Vladimir Putin had agreed to two short holiday ceasefires. — Ukrainian President Volodymyr Zelenskyy said Saturday that he had again invited U.S.…"
+        },
+        {
+          "title": "Zelensky Renews Invitation for Trump to Visit Ukraine",
+          "url": "https://politicalwire.com/2026/12/12/zelensky-renews-invitation-for-trump-to-visit-ukraine",
+          "source": "Political Wire",
+          "published_at": "2026-12-12T11:27:00.000Z",
+          "description": "“Ukrainian President Volodymyr Zelensky said Saturday that he had again invited President Donald Trump to Ukraine,” the Associated Press reports. “The invitation came a day after Trump said Russian leader Vladimir Putin had agreed to two short holiday ceasefires and completed arrangements for an ex…"
+        },
+        {
+          "title": "Zelenskyy Renews Trump Ukraine Visit Invite as Holiday Ceasefires Loom",
+          "url": "https://internewscast.com/local-news/zelenskyy-renews-trump-ukraine-visit-invite-as-holiday-ceasefires-loom",
+          "source": "Internewscast",
+          "published_at": "2026-12-12T08:51:34.000Z",
+          "description": "Internewscast Internewscast KYIV – Ukrainian President Volodymyr Zelenskyy said Saturday that he had once… This Post: Zelenskyy Renews Trump Ukraine Visit Invite as Holiday Ceasefires Loom first appeared on Internewscast"
+        },
+        {
+          "title": "Zelenskyy renews invitation for Trump to visit Ukraine as holiday ceasefires are set",
+          "url": "https://www.ms.now/news/zelenskyy-trump-ukraine-invitation-holiday-ceasefires",
+          "source": "MS NOW",
+          "published_at": "2026-12-12T08:39:07.000Z",
+          "description": "The invitation came a day after Trump said Russian leader Vladimir Putin had agreed to two short holiday ceasefires. The post Zelenskyy renews invitation for Trump to visit Ukraine as holiday ceasefires are set appeared first on MS NOW."
+        }
+      ],
+      "summary": "Ukrainian President Volodymyr Zelenskyy renewed his invitation for US President Donald Trump to visit Ukraine. The invitation followed reports that Russia’s Vladimir Putin had agreed to two short holiday ceasefires."
+    },
+    {
+      "id": "topic_e6a88a19c414d720",
+      "title": "Alice Huang reportedly continued directing Megaspeed-linked firm after departure",
+      "headline": "Alice 'Boss Huang' ran a Megaspeed-linked Chinese firm for months after her official departure. It didn't end well.",
+      "label": [
+        "ran",
+        "megaspeed",
+        "alice",
+        "huang",
+        "linked",
+        "official"
+      ],
+      "category": "new",
+      "section": "business",
+      "theme": "theme_aa2f42a500fd5bd9",
+      "entities": [
+        "Alice",
+        "Boss Huang",
+        "Megaspeed",
+        "Chinese",
+        "Laurie Chen"
+      ],
+      "article_count": 4,
+      "source_count": 4,
+      "articles": [
+        {
+          "title": "Alice 'Boss Huang' ran a Megaspeed-linked Chinese firm for months after her official departure. It didn't end well.",
+          "url": "https://www.thehindubusinessline.com/info-tech/alice-boss-huang-ran-amegaspeed-linked-chinese-firm-for-months-after-her-official-departure-it-didnt-end-well/article71807454.ece",
+          "source": "Business News Today: Latest Business News, Finance News",
+          "published_at": "2026-12-12T10:53:58.000Z",
+          "description": "China's access to US artificial-intelligence chips has come under intense scrutiny following revelations in late October that Nvidia CEO Jensen Huang had an affair with Alice Huang"
+        },
+        {
+          "title": "Alice 'Boss Huang' ran a Megaspeed-linked Chinese firm for months after her official departure. It didn't end well. (Laurie Chen/Reuters)",
+          "url": "https://www.memeorandum.com/261212/p49",
+          "source": "memeorandum",
+          "published_at": "2026-12-12T20:10:00.000Z",
+          "description": "Laurie Chen / Reuters: Alice ‘Boss Huang’ ran a Megaspeed-linked Chinese firm for months after her official departure. It didn't end well. — Alice Huang, the Chinese businesswoman at the center of the sprawling Nvidia scandal, left her executive job at cloud-computing firm Megaspeed in August of 20…"
+        },
+        {
+          "title": "Nvidia chip smuggling: Alice Huang 'ran' Megaspeed-linked biz months after official exit",
+          "url": "https://timesofindia.indiatimes.com/business/international-business/nvidia-chip-smuggling-row-alice-huang-ran-megaspeed-linked-business-months-after-official-exit-says-report/articleshow/136679241.cms",
+          "source": "Times of India",
+          "published_at": "2026-12-12T12:13:56.000Z",
+          "description": "After leaving Megaspeed, Huang reportedly directed its operations as U.S. investigators examined alleged Nvidia chip diversion to China. She continued handling customers and orders through Shanghai-based Longteng, despite no formal Megaspeed ties. A May 2026 dispute with executive Wang Chu cost Hua…"
+        },
+        {
+          "title": "Exclusive-Alice ’Boss Huang’ ran a Megaspeed-linked Chinese firm for months after her official departure. It didn’t end well",
+          "url": "https://www.investing.com/news/stock-market-news/exclusivealice-boss-huang-ran-amegaspeedlinked-chinese-firm-for-months-after-her-official-departure-it-didnt-end-well-5083419",
+          "source": "All News",
+          "published_at": "2026-12-12T09:30:23.000Z"
+        }
+      ],
+      "summary": "Alice Huang, a Chinese businesswoman linked to an investigation into alleged diversion of Nvidia chips to China, reportedly continued handling operations for a Megaspeed-linked company for months after her official departure. Reports said US investigators were examining the alleged chip diversion."
+    }
+  ]
+}
