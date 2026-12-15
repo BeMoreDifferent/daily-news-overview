@@ -1,0 +1,1186 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-15T00:02:45.634Z",
+  "overview": {
+    "points": [
+      {
+        "text": "An earthquake in China’s Gansu province collapsed buildings, killing at least 39 people and injuring 88, according to state media.",
+        "stories": [
+          3
+        ]
+      },
+      {
+        "text": "The UK accused Russia’s FSB of a cyberattack on its energy sector and announced sanctions against a Russian intelligence unit focused on cyber operations.",
+        "stories": [
+          1
+        ]
+      },
+      {
+        "text": "A Microsoft Azure outage disrupted IndiGo’s reservation and check-in systems, prompting hundreds of flight cancellations; Microsoft said a server agent crashed and found no sign of a cyberattack.",
+        "stories": [
+          4
+        ]
+      },
+      {
+        "text": "Users in multiple countries reported disruptions to WhatsApp, Instagram, Facebook and other Meta services, including problems sending messages and loading feeds.",
+        "stories": [
+          2
+        ]
+      },
+      {
+        "text": "The Supreme Court declined to hear challenges to Texas and Louisiana laws requiring public schools to display the Ten Commandments, leaving lower-court rulings in place for now.",
+        "stories": [
+          5
+        ]
+      }
+    ]
+  },
+  "topics": [
+    {
+      "id": "topic_54a3851149b5c911",
+      "title": "UK Accuses Russia of Cyberattack on Energy Sector",
+      "headline": "UK blames Russia for cyberattack on energy sector",
+      "label": [
+        "energy",
+        "sector",
+        "russia",
+        "cyberattack",
+        "uk",
+        "accuses"
+      ],
+      "category": "new",
+      "section": "politics",
+      "theme": "theme_8daada003785a782",
+      "entities": [
+        "UK",
+        "Russia",
+        "Britain Accuses Russia",
+        "Cyberattack",
+        "Energy Sector"
+      ],
+      "article_count": 30,
+      "source_count": 25,
+      "articles": [
+        {
+          "title": "UK blames Russia for cyberattack on energy sector",
+          "url": "https://www.smh.com.au/world/europe/uk-blames-russia-for-cyberattack-on-energy-sector-20261215-p61mff.html",
+          "source": "Sydney Morning Herald - Latest News",
+          "published_at": "2026-12-14T14:26:43.000Z",
+          "image": "https://static.ffx.io/images/$zoom_0.19254545454545455%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_3/t_crop_custom/q_86%2Cf_auto/71fb6e5d701cf8c8a218fe4f4168f2671743c9e7",
+          "description": "British Prime Minister Andy Burnham took the rare step of publicly confirming the hack of the energy networks and naming a Russian group as the culprit."
+        },
+        {
+          "title": "UK accuses Russia of cyberattack on energy sector this summer",
+          "url": "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "published_at": "2026-12-14T09:54:45.000Z",
+          "description": "London sanctions a unit of Russia's intelligence service that is dedicated to cyber-operations in response."
+        },
+        {
+          "title": "Britain Accuses Russia of Cyberattack on Energy Sector",
+          "url": "https://www.govinfosecurity.com/britain-accuses-russia-cyberattack-on-energy-sector-a-33698",
+          "source": "GovInfoSecurity.com RSS Syndication",
+          "description": "UK Intelligence Predicts 2027 Surge in Moscow-Ordered Cyberattacks and Sabotage U.K. Prime Minister Andy Burnham blamed Russia for a previously undisclosed Russian cyberattack against the country's energy sector in June. British intelligence agencies are predicting a surge in Moscow-ordered cyberat…"
+        },
+        {
+          "title": "British leader accuses Russia of cyberattack on energy sector",
+          "url": "https://www.scmp.com/news/world/europe/article/3377990/british-leader-accuses-russia-cyberattack-energy-sector",
+          "source": "News - South China Morning Post",
+          "published_at": "2026-12-14T08:16:07.000Z",
+          "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/14/20ac5da6-86d1-46e5-81f2-7f7b254a98cc_be628050.jpg?itok=jhrJRQtf&v=1797236160",
+          "description": "Russia’s security service was behind a cyberattack on the UK energy sector in June, British Prime Minister Andy Burnham said Monday, the first time the UK has accused Moscow of targeting its infrastructure. Burnham said the UK is “almost certain” the FSB domestic security agency was responsible, ca…"
+        },
+        {
+          "title": "UK accuses Russia of unprecedented cyberattack on energy sector",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/14/uk-accuses-russia-of-unprecedented-cyberattack-on-energy-sector_6803359_4.html",
+          "source": "World : Latest news on Le Monde.fr.",
+          "published_at": "2026-12-14T12:52:07.000Z",
+          "description": "The prime minister's office said Russia's FSB security services 'almost certainly carried out an offensive cyber-attack against a target in Britain's energy sector.' The attack was 'the first known of its kind by the Russian state against the UK,' it added."
+        }
+      ],
+      "videos": [
+        {
+          "title": "Britain says Russia carried out cyberattack on UK energy sector",
+          "url": "https://www.youtube.com/watch?v=e4eY0_IriI8",
+          "video_id": "e4eY0_IriI8",
+          "channel": "TRT World",
+          "published_at": "2026-12-14T20:17:32.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/e4eY0_IriI8/hqdefault.jpg"
+        },
+        {
+          "title": "Russia was behind a cyberattack on the UK energy sector in June, Burnham says",
+          "url": "https://www.youtube.com/watch?v=PtuzV8zibFg",
+          "video_id": "PtuzV8zibFg",
+          "channel": "Associated Press",
+          "published_at": "2026-12-14T19:00:12.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/PtuzV8zibFg/hqdefault.jpg"
+        },
+        {
+          "title": "UK blames Russia's FSB for first known state cyberattack on its energy sector",
+          "url": "https://www.youtube.com/shorts/kUqAhI1Ori4",
+          "video_id": "kUqAhI1Ori4",
+          "channel": "euronews",
+          "published_at": "2026-12-14T14:37:52.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/kUqAhI1Ori4/hqdefault.jpg"
+        }
+      ],
+      "summary": "Prime Minister Andy Burnham said Russia’s FSB carried out a cyberattack against a target in Britain’s energy sector in June. The UK also announced sanctions against a Russian intelligence unit focused on cyber operations."
+    },
+    {
+      "id": "topic_8a16e3876f355e65",
+      "title": "Meta Apps Hit by Widespread Outage",
+      "headline": "Meta outage disrupts Instagram, Facebook and WhatsApp",
+      "label": [
+        "instagram",
+        "facebook",
+        "whatsapp",
+        "meta",
+        "outage",
+        "users"
+      ],
+      "category": "trending",
+      "section": "technology",
+      "theme": "theme_ab4883c8e7da38e2",
+      "entities": [
+        "Meta",
+        "Instagram",
+        "Facebook",
+        "WhatsApp",
+        "Meta Outage Disrupts WhatsApp"
+      ],
+      "article_count": 59,
+      "source_count": 49,
+      "articles": [
+        {
+          "title": "Meta outage disrupts Instagram, Facebook and WhatsApp",
+          "url": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
+          "source": "International: Top News And Analysis",
+          "published_at": "2026-12-14T06:41:02.000Z",
+          "description": "Images were unable to be sent via WhatsApp, while Instagram profiles were refreshing into what a new user would see."
+        },
+        {
+          "title": "Meta Outage Disrupts WhatsApp, Instagram and Facebook",
+          "url": "https://gbhackers.com/meta-outage",
+          "source": "GBHackers Security | #1 Globally Trusted Cyber Security News Platform",
+          "published_at": "2026-12-14T05:32:32.000Z",
+          "description": "WhatsApp, Instagram, and Facebook users reported service disruptions on Monday, December 14, 2026, with complaints from India and other countries. Some WhatsApp users could not send photos, videos, or other files. Facebook users reported trouble publishing posts, while Instagram displayed a “Someth…"
+        },
+        {
+          "title": "Meta outage hits Facebook, Instagram and Whatsapp",
+          "url": "https://www.perthnow.com.au/news/technology/meta-outage-hits-facebook-instagram-and-whatsapp-c-23296725",
+          "source": "PerthNow",
+          "published_at": "2026-12-14T05:52:23.000Z",
+          "image": "https://images.perthnow.com.au/publication/C-23296725/04a2bb6139b4261b89aeaa59756e60bdcff4904a-16x9-x0y0w1280h720.jpg",
+          "description": "Thousands of Australians have reported problems using Facebook, Instagram and Whatsapp following a suspected outage at social media giant Meta."
+        },
+        {
+          "title": "WhatsApp, Instagram, and Facebook Are Down in a Global Meta Outage",
+          "url": "https://www.talkandroid.com/539392-whatsapp-instagram-facebook-down-meta-outage",
+          "source": "TalkAndroid",
+          "published_at": "2026-12-14T06:09:03.000Z",
+          "description": "Meta's biggest apps stopped working for many users late Sunday. Messages won't send and feeds won't load. Meta has acknowledged problems with WhatsApp Business API and Ads Manager."
+        },
+        {
+          "title": "Meta outage: Instagram, Facebook, and WhatsApp are reportedly down",
+          "url": "https://mashable.com/tech/instagram-facebook-whatsapp-meta-outage-december-2026",
+          "source": "Mashable",
+          "published_at": "2026-12-14T05:18:43.000Z",
+          "description": "Meta's Instagram, Facebook, WhatsApp, Messenger, Threads, and Muse muse may be down, with reports of an outage on Dec. 13."
+        }
+      ],
+      "videos": [
+        {
+          "title": "WhatsApp, Instagram, Facebook Down Globally: Meta Users Report Widespread Outage | Breaking News",
+          "url": "https://www.youtube.com/watch?v=z8QOXH_C9vk",
+          "video_id": "z8QOXH_C9vk",
+          "channel": "ET Now",
+          "published_at": "2026-12-14T06:40:22.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/z8QOXH_C9vk/hqdefault.jpg"
+        },
+        {
+          "title": "Facebook, Instagram Down For Thousands of Users | WION Breaking",
+          "url": "https://www.youtube.com/watch?v=SvqCDM8TNsQ",
+          "video_id": "SvqCDM8TNsQ",
+          "channel": "WION",
+          "published_at": "2026-12-14T06:27:37.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/SvqCDM8TNsQ/hqdefault.jpg"
+        },
+        {
+          "title": "Meta Outage Live News: WhatsApp, Instagram, Facebook Down For Many Users | NDTV Live",
+          "url": "https://www.youtube.com/watch?v=gvKleJvV1rM",
+          "video_id": "gvKleJvV1rM",
+          "channel": "NDTV",
+          "published_at": "2026-12-14T05:19:25.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/gvKleJvV1rM/hqdefault.jpg"
+        }
+      ],
+      "summary": "Users in multiple countries reported disruptions to WhatsApp, Instagram and Facebook, including problems sending messages and loading feeds. Reports also cited issues with other Meta services."
+    },
+    {
+      "id": "topic_cc5d25e631ebb73b",
+      "title": "Earthquake in China’s Gansu Province Kills Dozens",
+      "headline": "Earthquake in northwest China kills at least 39",
+      "label": [
+        "earthquake",
+        "china",
+        "kills",
+        "northwest",
+        "least",
+        "magnitude"
+      ],
+      "category": "new",
+      "section": "world",
+      "theme": "theme_e5c7b4be28e814a9",
+      "entities": [
+        "Earthquake",
+        "China",
+        "Strong",
+        "Strong Earthquake In Northwest",
+        "China Kills At Least"
+      ],
+      "article_count": 39,
+      "source_count": 29,
+      "articles": [
+        {
+          "title": "Earthquake in northwest China kills at least 39",
+          "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "published_at": "2026-12-14T03:02:15.000Z",
+          "description": "State media say the quake struck Gansu province at 5:13am local time, collapsing several homes and buildings."
+        },
+        {
+          "title": "Strong earthquake in northwest China kills at least 39",
+          "url": "https://japantoday.com/category/world/strong-earthquake-hits-china%27s-gansu-province-killing-at-least-14",
+          "source": "Japan Today",
+          "published_at": "2026-12-14T03:48:18.000Z",
+          "description": "A strong earthquake struck northwestern China’s Gansu province early Monday, killing at least 39 people and injuring 88 others, according to state media. Footage shown on state broadcaster…"
+        },
+        {
+          "title": "14 killed in 5.8 magnitude earthquake in northwest China",
+          "url": "https://timesofindia.indiatimes.com/world/china/14-killed-in-5-8-magnitude-earthquake-in-northwest-china/articleshow/136713001.cms",
+          "source": "Times of India",
+          "published_at": "2026-12-14T01:11:57.000Z"
+        },
+        {
+          "title": "Strong Earthquake In Northwest China Kills At Least 62 As Rescuers Search In Freezing Temperatures",
+          "url": "https://www.huffpost.com/entry/china-earthquake_n_6b1facc2e4b06df78a810246",
+          "source": "World News",
+          "published_at": "2026-12-14T09:00:58.000Z",
+          "description": "Footage shown on state broadcaster CCTV showed whole buildings collapsed into piles of stone."
+        },
+        {
+          "title": "A 5.8 magnitude earthquake in China kills at least 39",
+          "url": "https://www.lemonde.fr/en/environment/article/2026/12/14/a-5-4-magnitude-earthquake-in-china-kills-at-least-39_6802964_114.html",
+          "source": "World : Latest news on Le Monde.fr.",
+          "published_at": "2026-12-14T04:33:52.000Z",
+          "description": "An earthquake struck Gansu in northwestern China early on Monday, December 14, collapsing buildings and leaving 41 people trapped."
+        }
+      ],
+      "videos": [
+        {
+          "title": "Strong earthquake in northwest China kills at least 62 as rescuers search in freezing temperatures",
+          "url": "https://www.youtube.com/watch?v=S9APsUq2eLU",
+          "video_id": "S9APsUq2eLU",
+          "channel": "Associated Press",
+          "published_at": "2026-12-14T12:30:04.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/S9APsUq2eLU/hqdefault.jpg"
+        },
+        {
+          "title": "Earthquake in northwest China kills at least 61 people and injures more than 100",
+          "url": "https://www.youtube.com/shorts/ni5eEep0IIA",
+          "video_id": "ni5eEep0IIA",
+          "channel": "Channel 4 News",
+          "published_at": "2026-12-14T11:06:54.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/ni5eEep0IIA/hqdefault.jpg"
+        },
+        {
+          "title": "Earthquake in Northwest China Kills at Least 61 | WION Shorts",
+          "url": "https://www.youtube.com/shorts/bteb_s6Zh-E",
+          "video_id": "bteb_s6Zh-E",
+          "channel": "WION",
+          "published_at": "2026-12-14T10:44:26.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/bteb_s6Zh-E/hqdefault.jpg"
+        }
+      ],
+      "summary": "A strong earthquake struck Gansu province in northwestern China, collapsing homes and other buildings. State media reported at least 39 deaths and 88 injuries, while other reports gave different death tolls."
+    },
+    {
+      "id": "topic_de15824c8e50549b",
+      "title": "Microsoft Azure Outage Disrupts IndiGo Flights",
+      "headline": "Microsoft Azure Outage: IndiGo Cancels 269 Flights",
+      "label": [
+        "flights",
+        "indigo",
+        "microsoft",
+        "outage",
+        "azure",
+        "cancelled"
+      ],
+      "category": "new",
+      "section": "technology",
+      "theme": "theme_30906e5a506c84dd",
+      "entities": [
+        "Microsoft Azure Outage",
+        "IndiGo Cancels",
+        "Flights",
+        "IndiGo",
+        "Microsoft Azure"
+      ],
+      "article_count": 52,
+      "source_count": 16,
+      "articles": [
+        {
+          "title": "Microsoft Azure Outage: IndiGo Cancels 269 Flights",
+          "url": "https://www.cyberkendra.com/2026/12/microsoft-azure-outage-indigo-flights-cancelled.html",
+          "source": "Cyber Kendra",
+          "published_at": "2026-12-14T04:04:39.000Z",
+          "description": "Microsoft blames a crashing server agent and finds no sign of a cyberattack. IndiGo passengers can take a full refund or a free move on the same route."
+        },
+        {
+          "title": "IndiGo cancels 280 flights after Microsoft Azure outage; impacts 51,000 passengers",
+          "url": "https://www.thehindubusinessline.com/economy/logistics/indigo-cancels-280-flights-after-microsoft-azure-outage-impacts-51000-passengers/article71814854.ece",
+          "source": "Business News Today: Latest Business News, Finance News",
+          "published_at": "2026-12-14T15:27:25.000Z",
+          "description": "DGCA seeks report after technology outage leads to widespread flight cancellations"
+        },
+        {
+          "title": "Microsoft Azure outage grounds 287 IndiGo flights across India",
+          "url": "https://thenextweb.com/news/indigo-flights-cancelled-microsoft-azure-outage",
+          "source": "The Next Web",
+          "published_at": "2026-12-14T09:44:37.000Z",
+          "image": "https://media.thenextweb.com/2026/10/microsoft-logo-office-building-curved-facade.avif",
+          "description": "India’s biggest airline, IndiGo, cancelled 287 flights on Monday, about 12% of its schedule, after a global failure in Microsoft’s Azure cloud knocked out its reservation and check-in systems overnight. The breakdown affected more than 51,000 passengers, according to India’s civil aviation ministry…"
+        },
+        {
+          "title": "Microsoft Azure Global Outage: 38 IndiGo flights cancelled at Chennai airport",
+          "url": "https://www.thehindu.com/news/cities/chennai/microsoft-azure-global-outage-38-indigo-flights-cancelled-at-chennai-airport/article71812721.ece",
+          "source": "The Hindu: Latest News today from India and the World, Breaking news, Top Headlines and Trending News Videos.",
+          "published_at": "2026-12-14T03:49:25.000Z",
+          "description": "Measures are underway to stabilise the operations. It is to be noted that IndiGo handles the maximum number of domestic flights at Chennai airport"
+        },
+        {
+          "title": "Indigo Flights Cancelled: What Is Microsoft Azure, & Why Do Airlines Depend On It?",
+          "url": "https://www.freepressjournal.in/tech/indigo-flights-cancelled-what-is-microsoft-azure-why-do-airlines-depend-on-it",
+          "source": "Free Press Journal",
+          "published_at": "2026-12-14T03:46:50.000Z",
+          "image": "https://media.assettype.com/freepressjournal/2026-12-14/9w8pbtt4/microsoftindigoflightcancellations.png"
+        }
+      ],
+      "videos": [
+        {
+          "title": "IndiGo Flight Chaos: 269 Flights Cancelled, Microsoft Azure Outage Disrupts Operations",
+          "url": "https://www.youtube.com/watch?v=aSTnFN6xZvU",
+          "video_id": "aSTnFN6xZvU",
+          "channel": "Business Today",
+          "published_at": "2026-12-14T06:30:50.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/aSTnFN6xZvU/hqdefault.jpg"
+        },
+        {
+          "title": "IndiGo Flight Chaos: Over 300 Flights Cancelled Amid Microsoft Azure Outage | WION",
+          "url": "https://www.youtube.com/watch?v=7ezpj9Ytnfs",
+          "video_id": "7ezpj9Ytnfs",
+          "channel": "WION",
+          "published_at": "2026-12-14T05:59:31.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/7ezpj9Ytnfs/hqdefault.jpg"
+        },
+        {
+          "title": "Microsoft Azure Outage | Indigo Flights Cancelled LIVE | 200 Flights Cancelled | Microsoft Outage",
+          "url": "https://www.youtube.com/watch?v=FicS7F0aV1M",
+          "video_id": "FicS7F0aV1M",
+          "channel": "NDTV",
+          "published_at": "2026-12-14T05:01:37.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/FicS7F0aV1M/hqdefault.jpg"
+        }
+      ],
+      "summary": "A Microsoft Azure outage disrupted IndiGo’s reservation and check-in systems, leading the airline to cancel hundreds of flights in India. Microsoft said the outage was caused by a crashing server agent and found no sign of a cyberattack."
+    },
+    {
+      "id": "topic_b417559d59d2a083",
+      "title": "Supreme Court Declines Cases on Ten Commandments Displays in Schools",
+      "headline": "Ten Commandments Can Be Required in Some Classrooms After Supreme Court Acts",
+      "label": [
+        "commandments",
+        "ten",
+        "supreme",
+        "court",
+        "schools",
+        "requiring"
+      ],
+      "category": "new",
+      "section": "politics",
+      "theme": "theme_a8a3c9763e79128b",
+      "entities": [
+        "Ten Commandments Can Be",
+        "Required",
+        "Some Classrooms After Supreme",
+        "Court Acts",
+        "Supreme Court"
+      ],
+      "article_count": 24,
+      "source_count": 19,
+      "articles": [
+        {
+          "title": "Ten Commandments Can Be Required in Some Classrooms After Supreme Court Acts",
+          "url": "https://www.nytimes.com/2026/12/14/us/politics/supreme-court-ten-commandments-schools.html",
+          "source": "NYT > U.S. > Politics",
+          "published_at": "2026-12-14T15:19:43.000Z",
+          "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14dc-scotus-zpbf/14dc-scotus-zpbf-mediumSquareAt3X.jpg",
+          "description": "The justices declined to intervene and review lower-court rulings upholding laws in Texas and Louisiana requiring public schools to display the commandments in classrooms."
+        },
+        {
+          "title": "Supreme Court allows Texas, Louisiana to display Ten Commandments in schools",
+          "url": "https://nypost.com/2026/12/14/us-news/supreme-court-allows-texas-louisiana-to-display-ten-commandments-in-schools",
+          "source": "US News – Latest Breaking Headlines, Photos & Videos | New York Post",
+          "published_at": "2026-12-14T16:55:04.000Z",
+          "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F2000-every-classroom-group-texas-152135816.jpg?w%3D1024",
+          "description": "The Supreme Court opted against taking up a challenge to a state law in Texas mandating the Ten Commandments be displayed in public schools across the state."
+        },
+        {
+          "title": "Supreme Court rejects cases over Ten Commandments in schools",
+          "url": "https://www.cbsnews.com/news/supreme-court-texas-louisiana-ten-commandments-public-schools",
+          "source": "Politics - CBSNews.com",
+          "published_at": "2026-12-14T15:35:23.000Z",
+          "description": "The Supreme Court turned away a pair of cases over state laws that require the Ten Commandments to be displayed in every public school classroom."
+        },
+        {
+          "title": "Supreme Court for now refuses to rule on Ten Commandments in schools",
+          "url": "https://www.latimes.com/world-nation/story/2026-12-14/supreme-court-rebuffs-challenges-to-laws-in-2-states-requiring-ten-commandments-in-public-schools",
+          "source": "World & Nation",
+          "published_at": "2026-12-14T16:24:09.000Z",
+          "description": "The Supreme Court has declined to hear challenges to laws in Texas and Louisiana requiring public schools to display the Ten Commandments in classrooms."
+        },
+        {
+          "title": "Supreme Court allows Ten Commandment laws in Texas, Louisiana",
+          "url": "https://abcnews.com/politics/supreme-court-allows-ten-commandment-laws-texas-louisiana/story",
+          "source": "ABC News: Top Stories",
+          "published_at": "2026-12-14T15:28:15.000Z",
+          "image": "https://s.abcnews.com/images/US/scotus-gty-gmh-261214_1797261867333_hpMain_4x3t_384.jpg",
+          "description": "The court turned away challenges to laws in Texas and Louisiana."
+        }
+      ],
+      "videos": [
+        {
+          "title": "News Wrap: Supreme Court allows states to require Ten Commandments in classrooms",
+          "url": "https://www.youtube.com/watch?v=0r8rC0qUCeM",
+          "video_id": "0r8rC0qUCeM",
+          "channel": "PBS NewsHour",
+          "published_at": "2026-12-14T23:30:05.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/0r8rC0qUCeM/hqdefault.jpg"
+        },
+        {
+          "title": "Supreme Court rejects challenge to Ten Commandments laws in Texas and Louisiana",
+          "url": "https://www.youtube.com/watch?v=iCBl3UIUq54",
+          "video_id": "iCBl3UIUq54",
+          "channel": "NBC News",
+          "published_at": "2026-12-14T20:14:29.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/iCBl3UIUq54/hqdefault.jpg"
+        }
+      ],
+      "summary": "The Supreme Court declined to hear challenges to laws in Texas and Louisiana requiring public schools to display the Ten Commandments in classrooms. The lower-court rulings upholding the laws therefore remain in place for now."
+    },
+    {
+      "id": "topic_eebed416b2be00ac",
+      "title": "Trump Media Shareholders Approve Merger With TAE Technologies",
+      "headline": "Trump Media Shareholders Approve Merger With Nuclear Fusion Company",
+      "label": [
+        "fusion",
+        "merger",
+        "media",
+        "approve",
+        "shareholders",
+        "nuclear"
+      ],
+      "category": "new",
+      "section": "business",
+      "theme": "theme_408f6aaea96d2784",
+      "entities": [
+        "Trump Media Shareholders Approve",
+        "Merger With Nuclear Fusion",
+        "Company",
+        "Company TAE Technologies",
+        "Merger"
+      ],
+      "article_count": 14,
+      "source_count": 13,
+      "articles": [
+        {
+          "title": "Trump Media Shareholders Approve Merger With Nuclear Fusion Company",
+          "url": "https://www.nytimes.com/2026/12/14/business/trump-media-tae-technologies-merger.html",
+          "source": "NYT > Business",
+          "published_at": "2026-12-14T17:35:33.000Z",
+          "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14biz-trumpmedia-merger-qbtl/14biz-trumpmedia-merger-qbtl-mediumSquareAt3X.jpg",
+          "description": "President Trump’s company is merging with TAE Technologies at a time of financial strain for Trump Media, the parent of Truth Social."
+        },
+        {
+          "title": "Trump Media Shareholders Approve Merger With Nuclear Fusion Company TAE Technologies",
+          "url": "https://www.forbes.com/sites/saradorn/2026/12/14/trump-media-shareholders-approve-merger-with-nuclear-fusion-company-tae-technologies",
+          "source": "Forbes - Business",
+          "published_at": "2026-12-14T19:09:19.000Z",
+          "description": "Trump Media hit yet another all-time low on Monday."
+        },
+        {
+          "title": "Trump Media Shareholders Approve Merger with Nuclear Fusion Firm",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/trump-media-shareholders-approve-merger-with-nuclear-fusion-firm",
+          "source": "Bloomberg Technology",
+          "published_at": "2026-12-14T19:00:55.000Z",
+          "description": "Trump Media & Technology Group Corp. shareholders approved on Monday a deal to combine the firm with a nuclear fusion company, according to a person with knowledge of the vote who requested anonymity to reveal the result before it was publicly announced."
+        },
+        {
+          "title": "Trump Media shareholders approve merger with cash-strapped nuclear fusion company",
+          "url": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html",
+          "source": "International: Top News And Analysis",
+          "published_at": "2026-12-14T23:29:10.000Z",
+          "description": "Shareholders of President Trump's media company approved a merger with nuclear fusion developer TAE that has has yet to develop a commercially viable reactor."
+        },
+        {
+          "title": "Trump Media shareholders approve merger with fusion firm TAE, reports say",
+          "url": "https://thenextweb.com/news/trump-media-tae-fusion-merger-approved",
+          "source": "The Next Web",
+          "published_at": "2026-12-14T22:40:50.000Z",
+          "image": "https://media.thenextweb.com/2026/12/tmtg-truth-social-logos-phone-screen.avif",
+          "description": "Shareholders in Trump Media & Technology Group, the parent of Truth Social, approved its all-stock merger with nuclear fusion company TAE Technologies on Monday, Bloomberg reported. More than 98.8% of votes cast backed the deal, according to Reuters; both outlets cite people familiar with a result…"
+        }
+      ],
+      "summary": "Shareholders of Trump Media & Technology Group approved a merger with nuclear fusion company TAE Technologies. Trump Media is the parent company of Truth Social."
+    },
+    {
+      "id": "topic_95e4fe62263bdbdb",
+      "title": "Google Rolls Out Gemini Agent AI Assistant",
+      "headline": "Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant",
+      "label": [
+        "gemini",
+        "agent",
+        "google",
+        "free",
+        "muse",
+        "takes"
+      ],
+      "category": "new",
+      "section": "technology",
+      "theme": "theme_d2aa6835cad8ce4c",
+      "entities": [
+        "Gemini Agent",
+        "Google",
+        "Gemini",
+        "AI",
+        "Muse"
+      ],
+      "article_count": 13,
+      "source_count": 13,
+      "articles": [
+        {
+          "title": "Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant",
+          "url": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant",
+          "source": "The Decoder",
+          "published_at": "2026-12-14T18:52:49.000Z",
+          "description": "Google is turning Gemini into an everyday assistant that can act on its own. The new Gemini agent brings questions, plans, and background tasks into one ongoing conversation, connects to Google apps, and checks in each morning without being asked. The agent is launching in four countries first, whi…"
+        },
+        {
+          "title": "Gemini Agent",
+          "url": "https://gemini.google/overview/agent",
+          "source": "Hacker News: Front Page",
+          "published_at": "2026-12-14T17:12:31.000Z",
+          "description": "Article URL: https://gemini.google/overview/agent/ Comments URL: https://news.ycombinator.com/item?id=50893169 Points: 85 # Comments: 56"
+        },
+        {
+          "title": "Google’s new Gemini agent takes on Muse and Instinct",
+          "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct",
+          "source": "TechCrunch",
+          "published_at": "2026-12-14T17:00:00.000Z",
+          "description": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea."
+        },
+        {
+          "title": "Google Takes on Meta’s Muse With Gemini Agent",
+          "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent",
+          "source": "Feed: All Latest",
+          "published_at": "2026-12-14T17:01:57.000Z",
+          "description": "Gemini Agent is free, lives in a continuous thread, and taps you on the shoulder before you ask—marking the end of the traditional chatbot era."
+        },
+        {
+          "title": "The free Gemini Agent begins rolling out in Gemini app today",
+          "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today",
+          "source": "Ars Technica",
+          "published_at": "2026-12-14T17:00:04.000Z",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-1-1152x648.jpg",
+          "description": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows."
+        }
+      ],
+      "summary": "Google is rolling out Gemini Agent, an assistant designed to handle tasks in a continuing conversation and connect with Google apps. The service is becoming available in several countries, including the United States and Canada."
+    },
+    {
+      "id": "topic_4afeae9e41585f14",
+      "title": "South Korea Launches Free Government-Backed AI Service",
+      "headline": "South Korea to launch free homegrown AI service to challenge foreign rivals",
+      "label": [
+        "korea",
+        "service",
+        "south",
+        "ai",
+        "free",
+        "rivals"
+      ],
+      "category": "new",
+      "section": "technology",
+      "theme": "theme_3cb7b9f96ef3913",
+      "entities": [
+        "South Korea",
+        "AI",
+        "ChatGPT",
+        "Tuesday",
+        "South Korea Homegrown AI"
+      ],
+      "article_count": 7,
+      "source_count": 7,
+      "articles": [
+        {
+          "title": "South Korea to launch free homegrown AI service to challenge foreign rivals",
+          "url": "https://www.japantimes.co.jp/business/2026/12/14/tech/south-korea-ai-foreign-rivals",
+          "source": "Latest articles - The Japan Times",
+          "published_at": "2026-12-14T07:03:00.000Z",
+          "description": "The science ministry showcased videos of the initial services, dubbed \"AI for All,\" at an event in Seoul."
+        },
+        {
+          "title": "South Korea launches free, government-backed AI service to rival ChatGPT",
+          "url": "https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt",
+          "source": "The Decoder",
+          "published_at": "2026-12-14T14:31:53.000Z",
+          "description": "South Korea is launching a free, government-backed AI service as an alternative to foreign offerings like ChatGPT. The article South Korea launches free, government-backed AI service to rival ChatGPT appeared first on The Decoder."
+        },
+        {
+          "title": "South Korea’s free ‘AI for All’ service launches Tuesday to rival ChatGPT",
+          "url": "https://thenextweb.com/news/south-korea-ai-for-all-free-service-launch",
+          "source": "The Next Web",
+          "published_at": "2026-12-14T07:46:46.000Z",
+          "image": "https://media.thenextweb.com/2026/12/bae-kyung-hoon-korea-central-asia-ai-ministerial.avif",
+          "description": "South Korea will switch on a free, government-backed AI service on Tuesday morning, pitched as a homegrown alternative to foreign products such as OpenAI’s ChatGPT, Reuters reported. The science ministry previewed the service, called “AI for All”, at an event in Seoul on Monday. The ministry is rol…"
+        },
+        {
+          "title": "South Korea Homegrown AI Service: A Free National Challenge to Tech Giants",
+          "url": "https://dev.to/claudecraftai/south-korea-homegrown-ai-service-a-free-national-challenge-to-tech-giants-14j7",
+          "source": "DEV Community",
+          "published_at": "2026-12-14T18:54:49.000Z",
+          "description": "Free National AI South Korea is about to give away state-of-the-art AI for free to its citizens and businesses. This isn't just a government subsidy; it is a full-scale architectural challenge to the dominance of global labs. By building a homegrown service from the ground up, they are targeting a…"
+        },
+        {
+          "title": "South Korea's \"AI for All\" service aims to lessen reliance on foreign AI tech like ChatGPT",
+          "url": "https://www.neowin.net/news/south-koreas-ai-for-all-service-aims-to-lessen-reliance-on-foreign-ai-tech-like-chatgpt",
+          "source": "Neowin",
+          "published_at": "2026-12-14T09:40:01.000Z",
+          "description": "South Korea will test a homegrown AI service for its citizens tomorrow, December 15. The initiative aims to reduce dependence on foreign AI counterparts. Read more..."
+        }
+      ],
+      "summary": "South Korea is launching a free, government-backed service called AI for All as a homegrown alternative to foreign AI products such as ChatGPT. The initiative aims to reduce reliance on overseas AI services."
+    },
+    {
+      "id": "topic_77cca412e497e1",
+      "title": "Judge Dismisses Classified-Leak Case Against James Comey",
+      "headline": "Judge dismisses D.C.-based charges against James Comey",
+      "label": [
+        "comey",
+        "judge",
+        "james",
+        "dismisses",
+        "charges",
+        "case"
+      ],
+      "category": "new",
+      "section": "politics",
+      "theme": "theme_784578091e4f95dd",
+      "entities": [
+        "Judge",
+        "James Comey",
+        "Judge Dismisses Latest Prosecution",
+        "MS NOW",
+        "FBI Director James Comey"
+      ],
+      "article_count": 16,
+      "source_count": 14,
+      "articles": [
+        {
+          "title": "Judge dismisses D.C.-based charges against James Comey",
+          "url": "https://www.ms.now/news/judge-dismisses-dc-based-charges-against-james-comey",
+          "source": "MS NOW",
+          "published_at": "2026-12-14T21:02:08.000Z",
+          "description": "This case was the third time the former FBI director had been charged by the Department of Justice. The post Judge dismisses D.C.-based charges against James Comey appeared first on MS NOW."
+        },
+        {
+          "title": "Judge dismisses criminal leak case against James Comey",
+          "url": "https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html",
+          "source": "US Top News and Analysis",
+          "published_at": "2026-12-14T20:57:44.000Z",
+          "description": "Former FBI Director James Comey has been repeatedly targeted for criminal prosecution by the DOJ during the second administration of President Donald Trump."
+        },
+        {
+          "title": "Judge Dismisses Latest Prosecution of James Comey",
+          "url": "https://politicalwire.com/2026/12/14/judge-dismisses-latest-prosecution-of-james-comey",
+          "source": "Political Wire",
+          "published_at": "2026-12-14T21:32:20.000Z",
+          "description": "“A federal judge rejected on Monday the U.S. Justice Department’s attempt to prosecute former FBI Director James Comey over an alleged leak of classified information in 2016, potentially dooming the latest case against a long-time antagonist of U.S. President Donald Trump,” Reuters reports. ABC New…"
+        },
+        {
+          "title": "Judge dismisses classified leaks charges against former FBI Director James Comey",
+          "url": "https://abcnews.com/politics/judge-dismisses-classified-leaks-charges-former-fbi-director/story",
+          "source": "ABC News: Top Stories",
+          "published_at": "2026-12-14T21:58:30.000Z",
+          "image": "https://s.abcnews.com/images/US/james-comey-1-ap-gmh-261214_1797281972961_hpMain_4x3t_384.jpg",
+          "description": "A judge has tossed charges the Justice Department sought to file against former FBI Director James Comey related to alleged leaks of classified information in 2016."
+        },
+        {
+          "title": "Judge dismisses classified leak case against ex-FBI director James Comey (Associated Press)",
+          "url": "https://www.memeorandum.com/261214/p94",
+          "source": "memeorandum",
+          "published_at": "2026-12-14T21:25:00.000Z",
+          "description": "Associated Press: Judge dismisses classified leak case against ex-FBI director James Comey — A federal judge has dismissed a criminal case accusing former FBI Director James Comey of authorizing a leak of classified information to a reporter. U.S. District Judge Trevor McFadden, an appointee of Pre…"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Judge dismisses classified leaks charges against former FBI Director James Comey",
+          "url": "https://www.youtube.com/shorts/pb8-WlSCCj8",
+          "video_id": "pb8-WlSCCj8",
+          "channel": "ABC News",
+          "published_at": "2026-12-14T22:40:29.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/pb8-WlSCCj8/hqdefault.jpg"
+        },
+        {
+          "title": "Judge dismisses D.C. criminal case against Comey alleging he helped leak classified information",
+          "url": "https://www.youtube.com/watch?v=zr1b8jwRI1Q",
+          "video_id": "zr1b8jwRI1Q",
+          "channel": "NBC News",
+          "published_at": "2026-12-14T22:37:11.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/zr1b8jwRI1Q/hqdefault.jpg"
+        }
+      ],
+      "summary": "A federal judge dismissed the Justice Department’s case accusing former FBI Director James Comey of authorizing leaks of classified information in 2016. The dismissal concerns the latest prosecution brought against him."
+    },
+    {
+      "id": "topic_fcb34d44b4f15a47",
+      "title": "Nigeria Ranks Second in 2026 Conflict Deaths, After Ukraine",
+      "headline": "Nigeria ranks world's second-deadliest conflict zone after Ukraine",
+      "label": [
+        "deadliest",
+        "nigeria",
+        "second",
+        "conflict",
+        "ranks",
+        "country"
+      ],
+      "category": "new",
+      "section": "world",
+      "theme": "theme_3d922c4295c6ca67",
+      "entities": [
+        "Nigeria",
+        "Ukraine",
+        "Report",
+        "Presidency",
+        "Nigeria Ranks Second"
+      ],
+      "article_count": 10,
+      "source_count": 8,
+      "articles": [
+        {
+          "title": "Nigeria ranks world's second-deadliest conflict zone after Ukraine",
+          "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o",
+          "source": "BBC News",
+          "published_at": "2026-12-14T06:38:01.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/af96/live/8e5b8e10-f782-11f1-8d39-35e8c7b540ed.jpg",
+          "description": "Violence has also raised concerns ahead of the January 2027 presidential election."
+        },
+        {
+          "title": "Nigeria ranked world’s second deadliest country in 2026",
+          "url": "https://dailypost.ng/2026/12/14/nigeria-ranked-worlds-second-deadliest-country-in-2026",
+          "source": "Daily Post Nigeria",
+          "published_at": "2026-12-14T07:34:36.000Z",
+          "description": "Nigeria has been ranked as the world’s second-deadliest country for armed conflict in 2026, trailing only Ukraine, with at least one person killed in conflict-related violence every 34 minutes. This is according to a new global conflict report released by the Armed Conflict Location and Event Data,…"
+        },
+        {
+          "title": "Nigeria ranked second-deadliest conflict nation after Ukraine",
+          "url": "https://www.nigerianeye.com/2026/12/nigeria-ranked-second-deadliest.html",
+          "source": "Latest News In Nigeria, Nigeria News Today, Your Online Nigerian Newspaper",
+          "published_at": "2026-12-14T10:09:55.570Z",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgg6DRrKAFt2jFyYOBRZKA4l2QUAM2jEfZR6gV9PYelPKFfiYFA-HCwer2Ik-ntYwRIjmI0glbgMtPsclbxHMSjmYLixPk2_Qug4bSFSsnLBW4CZsa1JNaPQhT1Eoos8W3cHXpv-LZnlOCyP5r7Pd2u6ksM-muNewWtEyeHJIUiBWLxqPNgY0QgBYkpb7m1/s72-w400-h225-c/BOKO%20haram2.PNG",
+          "description": "The Armed Conflict Location and Event Data (ACLED) has ranked Nigeria as the world’s second-deadliest country for armed conflict in 2026. In its 2026 Conflict Index, ACLED ranked Nigeria behind Ukraine in terms of conflict-related deaths, while Myanmar topped the overall index. Nigeria moved up two…"
+        },
+        {
+          "title": "Nigeria second deadliest conflict-hit country after Ukraine in 2026, monitor says",
+          "url": "https://www.euronews.com/2026/12/14/nigeria-second-deadliest-conflict-hit-country-after-ukraine-in-2026-monitor-says",
+          "source": "News | Euronews RSS",
+          "published_at": "2026-12-14T10:27:39.000Z",
+          "image": "https://images.euronews.com/articles/stories/10/03/36/27/696x392_cmsv2_33311146-2e18-5bf5-8114-56b365514d39-10033627.jpg",
+          "description": "Africa's most populous country recorded 7,637 violent incidents between December 2025 and November this year, a 10.6% jump from the previous 12-month period."
+        },
+        {
+          "title": "Nigeria ranks as world’s second deadliest country as jihadist violence, banditry persist – Report",
+          "url": "https://www.premiumtimesng.com/news/headlines/932355-nigeria-ranks-as-worlds-second-deadliest-country-as-jihadist-violence-banditry-persist-report.html",
+          "source": "Premium Times Nigeria",
+          "published_at": "2026-12-14T10:45:49.000Z",
+          "image": "https://i0.wp.com/media.premiumtimesng.com/wp-content/files/2026/04/332441-e1775305027398.jpg?fit=720%2C406&amp;ssl=1",
+          "description": "Nigeria has been ranked the world’s second deadliest country after Ukraine, with jihadist insurgencies, armed banditry and intercommunal clashes driving widespread violence, according to a new assessment by the Armed Conflict Location & Event Data (ACLED) shared with PREMIUM TIMES. The post Nigeria…"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Nigeria Ranks Second in Global Conflict Deadliness, Behind Only Ukraine: ACLED Report | WION",
+          "url": "https://www.youtube.com/watch?v=Tj79mzgFHSw",
+          "video_id": "Tj79mzgFHSw",
+          "channel": "WION",
+          "published_at": "2026-12-14T18:54:34.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/Tj79mzgFHSw/hqdefault.jpg"
+        }
+      ],
+      "summary": "The Armed Conflict Location and Event Data project ranked Nigeria as the world’s second-deadliest country for armed conflict in 2026, behind Ukraine. Reports cited jihadist violence, banditry and intercommunal clashes among the drivers."
+    },
+    {
+      "id": "topic_a011ab40fb0865ee",
+      "title": "Trump Urges Respect for Putin at G20 as UK Vows to Confront Him",
+      "headline": "Trump urges respect for Putin as Russian leader’s virtual return to G20 fuels tensions",
+      "label": [
+        "putin",
+        "respect",
+        "vows",
+        "urges",
+        "trump",
+        "g20"
+      ],
+      "category": "new",
+      "section": "world",
+      "theme": "theme_daab480aede9ac0f",
+      "entities": [
+        "Trump",
+        "Putin",
+        "Russian",
+        "G20",
+        "UK"
+      ],
+      "article_count": 9,
+      "source_count": 8,
+      "articles": [
+        {
+          "title": "Trump urges respect for Putin as Russian leader’s virtual return to G20 fuels tensions",
+          "url": "https://www.nbcnews.com/world/russia/putin-g20-summit-video-trump-respect-russian-leader-ukraine-burnham-rcna614467",
+          "source": "NBC News World News",
+          "published_at": "2026-12-14T11:23:53.000Z",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2025-10/251023-trump-putin-mb-1207-bdadd7.jpg",
+          "description": "The mood in Miami is likely to take a frosty turn when Russian President Vladimir Putin dials in to the G20 summit on Monday, making a virtual return to the meeting even as he presses ahead with his war in Ukraine."
+        },
+        {
+          "title": "Trump urges ‘respect’ for Putin as UK vows to confront Russian leader at G20",
+          "url": "https://www.france24.com/en/americas/20261214-trump-calls-for-respect-for-putin-as-uk-vows-to-confront-russian-leader-at-g20",
+          "source": "France 24 - International breaking news, top stories and headlines",
+          "published_at": "2026-12-14T00:20:38.000Z",
+          "description": "US President Donald Trump said on Sunday he expected world leaders to be “respectful” when Russian President Vladimir Putin joins the G20 summit by video link. British Prime Minister Andy Burnham had vowed to “call out” Putin over the war in Ukraine. Trump is hosting the summit near Miami, Florida."
+        },
+        {
+          "title": "Trump urges respect for Putin as Russian leader's virtual return to G20 fuels tensions (Yuliya Talmazan/NBC News)",
+          "url": "https://www.memeorandum.com/261214/p37",
+          "source": "memeorandum",
+          "published_at": "2026-12-14T14:25:00.000Z",
+          "description": "Yuliya Talmazan / NBC News: Trump urges respect for Putin as Russian leader's virtual return to G20 fuels tensions — British Prime Minister Andy Burnham vowed to “stay in the room and unequivocally call out Russia's illegal invasion of Ukraine” when Putin joins the summit via video link Monday."
+        },
+        {
+          "title": "Trump urges 'respectful' G20 summit as UK prime minister vows to confront Putin on Zoom",
+          "url": "https://www.foxnews.com/world/trump-urges-respectful-g20-summit-uk-prime-minister-vows-confront-putin-zoom",
+          "source": "Latest & Breaking News on Fox News",
+          "published_at": "2026-12-14T02:56:14.000Z",
+          "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/09/931/523/trump-burnham.jpg?ve=1&tl=1",
+          "description": "British Prime Minister Andy Burnham plans to stay in the room and call out Russia's invasion of Ukraine as Vladimir Putin is set to join the G20 summit remotely."
+        },
+        {
+          "title": "UK Vows To \"Call Out\" Putin At G20 Meet Over Ukraine, Trump Urges Respect",
+          "url": "https://www.ndtv.com/world-news/uk-vows-to-call-out-putin-at-g20-meet-over-ukraine-trump-urges-respect-12459605",
+          "source": "NDTV News Search Records Found 1000",
+          "published_at": "2026-12-14T02:32:30.000Z",
+          "description": "Vladimir Putin declined an invitation to attend the summit, but Trump said Saturday that the Russian leader would call in by video link,"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Trump Urges World Leaders To Show Respect For Putin At G20 Summit | WION World News",
+          "url": "https://www.youtube.com/watch?v=ULjz71KgpUM",
+          "video_id": "ULjz71KgpUM",
+          "channel": "WION",
+          "published_at": "2026-12-14T02:22:54.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/ULjz71KgpUM/hqdefault.jpg"
+        }
+      ],
+      "summary": "Vladimir Putin is set to join the G20 summit by video link. Donald Trump urged leaders to treat him respectfully, while UK Prime Minister Andy Burnham said he would challenge Putin over Russia’s invasion of Ukraine."
+    },
+    {
+      "id": "topic_4328d88ace44184e",
+      "title": "Fred Vasseur Resigns as Ferrari Formula One Team Principal",
+      "headline": "BREAKING | Fred Vasseur resigns as Ferrari F1 team principal",
+      "label": [
+        "vasseur",
+        "ferrari",
+        "principal",
+        "team",
+        "resigns",
+        "fred"
+      ],
+      "category": "new",
+      "section": "sports",
+      "theme": "theme_feb9b136ece8a5bc",
+      "entities": [
+        "Fred Vasseur",
+        "Ferrari F1",
+        "Vasseur",
+        "Ferrari",
+        "F1"
+      ],
+      "article_count": 15,
+      "source_count": 10,
+      "articles": [
+        {
+          "title": "BREAKING | Fred Vasseur resigns as Ferrari F1 team principal",
+          "url": "https://www.thesouthafrican.com/motoring/motorsport/breaking-fred-vasseur-resigns-as-ferrari-f1-team-principal",
+          "source": "The South African",
+          "published_at": "2026-12-14T09:41:45.000Z",
+          "description": "Fred Vasseur has resigned as Ferrari’s Formula One team principal for “personal reasons” in a shock post-season announcement."
+        },
+        {
+          "title": "Fred Vasseur resigns from Ferrari F1 team principal role",
+          "url": "https://sports.yahoo.com/f1/articles/fred-vasseur-resigns-ferrari-f1-092507833.html",
+          "published_at": "2026-12-14T09:25:07.000Z",
+          "description": "Vasseur's resignation was announced by the Scuderia early on Monday"
+        },
+        {
+          "title": "Vasseur resigns as Ferrari team principal after difficult season",
+          "url": "https://tribune.com.pk/story/2645552/vasseur-resigns-as-ferrari-team-principal-after-difficult-season",
+          "source": "express tribune",
+          "published_at": "2026-12-14T07:32:18.000Z",
+          "description": "John Elkann urges unity and accountability as Ferrari prepare to appoint Vasseur's successor"
+        },
+        {
+          "title": "F1: Ferrari team principal Fred Vasseur resigns after difficult season",
+          "url": "https://sports.inquirer.net/711290/f1-ferrari-team-principal-fred-vasseur-resigns-after-difficult-season",
+          "source": "INQUIRER.net",
+          "published_at": "2026-12-14T12:33:06.000Z",
+          "image": "https://sports.inquirer.net/files/2026/12/AP26337509727215-620x413.jpg",
+          "description": "MARANELLO, Italy — Ferrari team principal Fred Vasseur quit his post with immediate effect on Monday because of “personal reasons,” ending a four-year stint with the Formula 1 giant. Vasseur’s successor will be hired before the start of the 2027 season, Ferrari said in a statement. The first race i…"
+        },
+        {
+          "title": "Vasseur resigns as Ferrari team principal for 'personal reasons'",
+          "url": "https://www.thehindu.com/sport/vasseur-resigns-as-ferrari-team-principal-for-personal-reasons/article71813802.ece",
+          "source": "The Hindu: Latest News today from India and the World, Breaking news, Top Headlines and Trending News Videos.",
+          "published_at": "2026-12-14T11:31:38.000Z",
+          "description": "\"Ferrari announces that it has accepted the resignation of Fred Vasseur as Team Principal and General Manager of Scuderia Ferrari HP,\" read a Ferrari statement"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Fred Vasseur Steps Down as Ferrari Team Principal | WION Sports",
+          "url": "https://www.youtube.com/watch?v=SLNX6aPr-m8",
+          "video_id": "SLNX6aPr-m8",
+          "channel": "WION",
+          "published_at": "2026-12-14T14:58:31.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/SLNX6aPr-m8/hqdefault.jpg"
+        }
+      ],
+      "summary": "Ferrari said it accepted Fred Vasseur’s resignation as team principal and general manager, citing personal reasons. The departure follows a difficult season, and the team is preparing to appoint a successor."
+    },
+    {
+      "id": "topic_731de53d2d7bfd18",
+      "title": "Authorities Disrupt Akira Ransomware Network",
+      "headline": "Police disrupt over 300 servers and domains used by Akira ransomware",
+      "label": [
+        "akira",
+        "ransomware",
+        "disrupt",
+        "domains",
+        "servers",
+        "group"
+      ],
+      "category": "new",
+      "section": "technology",
+      "theme": "theme_714cc95f656a1db5",
+      "entities": [
+        "Police",
+        "Akira",
+        "Authorities Disrupt",
+        "Servers",
+        "Domains Used"
+      ],
+      "article_count": 10,
+      "source_count": 10,
+      "articles": [
+        {
+          "title": "Police disrupt over 300 servers and domains used by Akira ransomware",
+          "url": "https://www.helpnetsecurity.com/2026/12/14/akira-ransomware-takedown-europol",
+          "source": "Help Net Security",
+          "published_at": "2026-12-14T14:51:36.000Z",
+          "description": "Akira, a ransomware group linked to thousands of attacks on businesses, schools, healthcare organizations and government bodies, has been targeted in its first broadly coordinated police action, Europol announced on Monday. Seizure notice (Source: Europol) The 9 December operation seized or disrupt…"
+        },
+        {
+          "title": "Akira ransomware group disrupted by police",
+          "url": "https://www.itnews.com.au/news/akira-ransomware-group-disrupted-by-police-631108",
+          "source": "iTnews",
+          "published_at": "2026-12-14T20:42:00.000Z",
+          "description": "In multinational operation."
+        },
+        {
+          "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+          "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains",
+          "source": "BleepingComputer",
+          "published_at": "2026-12-14T16:36:17.000Z",
+          "description": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of more than €3 million in cryptocurrency and fiat currency. [...]"
+        },
+        {
+          "title": "Authorities Disrupt 300+ Servers and Domains Used by Akira Ransomware Operators",
+          "url": "https://cybersecuritynews.com/authorities-disrupt-300-servers",
+          "source": "Cyber Security News",
+          "published_at": "2026-12-14T16:57:30.000Z",
+          "description": "Authorities arrested a suspected hosting provider in Romania and seized or disrupted more than 300 servers and domains used by the Akira ransomware group during a global operation on December 9, 2026. Europol and Eurojust announced the results on December 14, calling it the first broadly coordinate…"
+        },
+        {
+          "title": "Akira ransomware group disrupted in global sweeping crackdown",
+          "url": "https://www.cybersecuritydive.com/news/akira-ransomware-disruption/877323",
+          "source": "Cybersecurity Dive - Latest News",
+          "published_at": "2026-12-14T23:54:00.000Z",
+          "description": "Authorities seized hundreds of servers, more than $3 million in cryptocurrency and arrested a suspect in Romania."
+        }
+      ],
+      "summary": "An international law enforcement operation disrupted more than 300 servers and domains used by the Akira ransomware group. Authorities also arrested a suspected member in Romania and seized cryptocurrency, according to reports."
+    },
+    {
+      "id": "topic_ea106db298d05e8d",
+      "title": "BP Agrees to Sell Its UK North Sea Business to Serica Energy",
+      "headline": "BP Inks $3.6 Billion Deal To Exit U.K. North Sea After 60 Years",
+      "label": [
+        "bp",
+        "sea",
+        "north",
+        "exit",
+        "deal",
+        "years"
+      ],
+      "category": "new",
+      "section": "business",
+      "theme": "theme_4b1727c9779fc744",
+      "entities": [
+        "BP Inks",
+        "Billion Deal To Exit",
+        "North Sea After",
+        "Years",
+        "BP"
+      ],
+      "article_count": 6,
+      "source_count": 6,
+      "articles": [
+        {
+          "title": "BP Inks $3.6 Billion Deal To Exit U.K. North Sea After 60 Years",
+          "url": "https://www.forbes.com/sites/gauravsharma/2026/12/14/bp-inks-36-billion-deal-to-exit-uk-north-sea-after-60-years",
+          "source": "Forbes - Business",
+          "published_at": "2026-12-14T16:45:31.000Z",
+          "description": "A company that once called itself “British Petroleum\" will have no British production hubs after agreeing to sell its U.K. North Sea business to Serica Energy."
+        },
+        {
+          "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+          "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o",
+          "source": "BBC News",
+          "published_at": "2026-12-14T03:42:45.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/40d6/live/30546d40-f75b-11f1-b627-5d0a472f14c5.jpg",
+          "description": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry."
+        },
+        {
+          "title": "BP inks $3.6 billion deal to exit North Sea production",
+          "url": "https://www.france24.com/en/tv-shows/business/20261214-bp-inks-3-6-billion-deal-to-exit-north-sea-production",
+          "source": "France 24 - International breaking news, top stories and headlines",
+          "published_at": "2026-12-14T22:09:57.000Z",
+          "description": "Energy giant BP has agreed to sell its North Sea business to British-based Serica Energy for up to $3.6 billion. Once completed, the sale will mark BP’s historic exit from UK waters. The company spearheaded offshore development in the 1960s. Also in the segment, the EU has slapped new sanctions on…"
+        },
+        {
+          "title": "BP announces $3.6bn deal to exit North Sea after more than 60 years",
+          "url": "https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy",
+          "source": "UK news | The Guardian",
+          "published_at": "2026-12-14T07:31:13.000Z",
+          "image": "https://i.guim.co.uk/img/media/a71aa36c30d94490e92d461073ff8a81441d21b6/349_0_2913_2329/master/2913.jpg?width=140&quality=85&auto=format&fit=max&s=dfdd8b98729848ef130b265fb8b37923",
+          "description": "Oil company says it expects to close transaction with UK-based Serica Energy by end of next year Business live – latest updates Oil group BP has announced the sale of its remaining North Sea business to the British company Serica Energy in a deal valued at up to $3.6bn (£2.7bn), ending six decades…"
+        },
+        {
+          "title": "BP agrees $3.6 billion deal to end more than 60 years of North Sea production",
+          "url": "https://www.cnbc.com/2026/12/14/bp-oil-gas-deal-north-sea-production.html",
+          "source": "International: Top News And Analysis",
+          "published_at": "2026-12-14T08:51:26.000Z",
+          "description": "The deal comes ahead of BP’s Strategy Day, where investors will look for clues on how CEO Meg O’Neill plans to invest the company’s Iran war windfall."
+        }
+      ],
+      "videos": [
+        {
+          "title": "BP inks $3.6 billion deal to exit North Sea production • FRANCE 24 English",
+          "url": "https://www.youtube.com/watch?v=NPe8NlKBqFw",
+          "video_id": "NPe8NlKBqFw",
+          "channel": "FRANCE 24 English",
+          "published_at": "2026-12-14T22:10:55.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/NPe8NlKBqFw/hqdefault.jpg"
+        }
+      ],
+      "summary": "BP agreed to sell its remaining UK North Sea business to Serica Energy in a deal valued at up to $3.6 billion. The sale would end BP’s more than 60 years of North Sea production."
+    },
+    {
+      "id": "topic_21cd585a5a23c346",
+      "title": "Taylor Swift Celebrates 37th Birthday With Friends in New York",
+      "headline": "Taylor Swift Celebrates 37th Birthday in Baby Blue With Star Pals",
+      "label": [
+        "birthday",
+        "swift",
+        "37th",
+        "taylor",
+        "blue",
+        "celebrates"
+      ],
+      "category": "new",
+      "section": "culture",
+      "theme": "theme_ebbbd2bc91b6d018",
+      "entities": [
+        "Taylor Swift Celebrates",
+        "Birthday",
+        "Baby Blue With Star",
+        "Pals",
+        "Taylor Swift Marks"
+      ],
+      "article_count": 8,
+      "source_count": 4,
+      "articles": [
+        {
+          "title": "Taylor Swift Celebrates 37th Birthday in Baby Blue With Star Pals",
+          "url": "https://internewscast.com/news/taylor-swift-celebrates-37th-birthday-in-baby-blue-with-star-pals",
+          "source": "Internewscast",
+          "published_at": "2026-12-14T06:33:57.000Z",
+          "description": "Internewscast Internewscast Taylor Swift looked effortlessly glamorous in a shimmering satin minidress as she… This Post: Taylor Swift Celebrates 37th Birthday in Baby Blue With Star Pals first appeared on Internewscast"
+        },
+        {
+          "title": "Taylor Swift Reunites With Karlie Kloss & More O.G. ‘Squad’ Members for 37th Birthday Dinner in NYC",
+          "url": "https://www.billboard.com/music/music-news/taylor-swift-spends-37th-birthday-karlie-kloss-og-squad-1236406027",
+          "source": "Billboard",
+          "published_at": "2026-12-14T18:33:30.000Z",
+          "description": "Lena Dunham, Cara Delevigne and Gigi Hadid were also in attendance, as was Sabrina Carpenter."
+        },
+        {
+          "title": "Taylor Swift’s Baby Blue Birthday Dress Turns Heads After Chiefs Loss",
+          "url": "https://news.google.com/rss/articles/cbmirgfbvv95cuxqaxv1zxiwmkrob1pzudc5og04dgwtrxdjbvhbcex5qjdjdfuttnlwz3jovkdmsfzkrgjfrwyyn2c2x3howdg2a2djtf92ulf0skvnv0fmtjh3ufrtnmt6wuxlqlfty3vgd3jjthzrvvdhrlzkewj5etjycerjmtnoovh1yjjfovr3vtvdx2ldm3nqem8zsv9mcjlxlthotmhsbxppvdnuulfize9gdfe",
+          "source": "Top stories - Google News",
+          "published_at": "2026-12-14T08:10:37.000Z",
+          "description": "Taylor Swift’s Baby Blue Birthday Dress Turns Heads After Chiefs Loss Yahoo Taylor Swift Reveals Her Biggest Birthday Wish as She Turns 37 People.com Taylor Swift throws a star-studded party in NYC for her 37th birthday Yahoo Taylor Swift’s Starry Birthday Party Has All the Christmas Outfit Inspira…"
+        },
+        {
+          "title": "Taylor Swift rings in 37th birthday in baby-blue dress amid pregnancy speculation at NYC dinner with pals Gigi Hadid and Karlie Kloss",
+          "url": "https://www.dailymail.com/tvshowbiz/article-16367385/taylor-swift-gigi-hadid-karlie-kloss-birthday-nyc.html",
+          "source": "Home | Mail Online",
+          "published_at": "2026-12-14T06:59:12.000Z",
+          "description": "Taylor Swift cut a glamorous figure in a lustrous satin minidress as she joined some of her oldest friends for a dinner celebrating her 37th birthday in New York City on Sunday."
+        }
+      ],
+      "videos": [
+        {
+          "title": "Taylor Swift celebrates 37th birthday in NYC",
+          "url": "https://www.youtube.com/shorts/aUy_4Rif-6E",
+          "video_id": "aUy_4Rif-6E",
+          "channel": "ABC News",
+          "published_at": "2026-12-14T22:36:58.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/aUy_4Rif-6E/hqdefault.jpg"
+        }
+      ],
+      "summary": "Taylor Swift celebrated her 37th birthday at a dinner in New York City, wearing a baby-blue dress. Guests included longtime friends Karlie Kloss, Gigi Hadid, Cara Delevingne and Lena Dunham, as well as Sabrina Carpenter."
+    }
+  ]
+}
