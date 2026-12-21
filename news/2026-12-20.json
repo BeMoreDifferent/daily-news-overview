@@ -1,0 +1,1144 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-21T00:03:43.413Z",
+  "overview": {
+    "points": [
+      {
+        "text": "Russia reported a Ukrainian attack on the Kerch Bridge, while Russian attacks in Ukraine killed four people in Zaporizhzhia, according to reports.",
+        "stories": [
+          13
+        ]
+      },
+      {
+        "text": "A Houthi drone struck a gas company in Jeddah, according to the Saudi-led coalition, amid escalating hostilities.",
+        "stories": [
+          10
+        ]
+      },
+      {
+        "text": "The U.S. Senate confirmed more than 100 Trump nominees and passed bills tightening chip export controls, which now require House consideration.",
+        "stories": [
+          2,
+          7
+        ]
+      },
+      {
+        "text": "Australia’s Department of Home Affairs was targeted in a cyberattack amid a wider wave of attacks on organisations across the country.",
+        "stories": [
+          1
+        ]
+      },
+      {
+        "text": "The Senate unanimously banned sexual relationships between senators and staff through a rules change following misconduct scandals in Congress.",
+        "stories": [
+          11
+        ]
+      }
+    ]
+  },
+  "topics": [
+    {
+      "id": "topic_de6c1625f506dad4",
+      "title": "Cyberattack targets Australia’s Department of Home Affairs",
+      "headline": "Australia's home affairs department hit by cyberattack",
+      "label": [
+        "affairs",
+        "home",
+        "department",
+        "australia",
+        "hit",
+        "cyberattack"
+      ],
+      "category": "new",
+      "section": "technology",
+      "theme": "theme_7c4337387706468c",
+      "entities": [
+        "Australia",
+        "Department",
+        "Home Affairs",
+        "Cyberattack",
+        "Home Affairs Department"
+      ],
+      "article_count": 14,
+      "source_count": 13,
+      "articles": [
+        {
+          "title": "Australia's home affairs department hit by cyberattack",
+          "url": "https://www.euronews.com/2026/12/20/australias-home-affairs-department-hit-by-cyberattack",
+          "source": "News | Euronews RSS",
+          "published_at": "2026-12-20T10:56:02.000Z",
+          "image": "https://images.euronews.com/articles/stories/10/04/22/73/696x392_cmsv2_264a9eb4-064c-5cc3-83ee-4d1e560e866d-10042273.jpg",
+          "description": "Home Affairs Minister Tony Burke issued a stark warning earlier this month about the growing potential for artificial intelligence to be exploited in cyberattacks after hackers targeted Australian supermarket chain Woolworths."
+        },
+        {
+          "title": "Australia’s Department of Home Affairs hit by cyberattack",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "published_at": "2026-12-20T03:55:02.000Z",
+          "description": "Australia’s most powerful government department has come under cyber attack."
+        },
+        {
+          "title": "Australia’s Home Affairs department hit as nationwide cyberattacks intensify",
+          "url": "https://www.investing.com/news/economy-news/australias-home-affairs-department-hit-as-nationwide-cyberattacks-intensify-5096791",
+          "source": "All News",
+          "published_at": "2026-12-20T02:56:17.000Z"
+        },
+        {
+          "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+          "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o",
+          "source": "BBC News",
+          "published_at": "2026-12-20T05:26:43.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbe6/live/4726de50-fc32-11f1-9af4-f919084a1bc2.jpg",
+          "description": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks."
+        },
+        {
+          "title": "Australia's Home Affairs department hit by cyberattack amid nationwide hacking spree",
+          "url": "https://www.indiatoday.in/world/story/australia-home-affairs-department-hit-by-cyberattack-amid-nationwide-hacking-spree-3065247-2026-12-20",
+          "source": "India Today | Latest Stories",
+          "published_at": "2026-12-20T08:23:22.000Z",
+          "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/cyberattack-202305640-16x9_0.png?VersionId=OSsZ29aN9Jznl0AjPw3mlP0dh3XKrCub",
+          "description": "Australias Home Affairs department hit by cyberattack amid nationwide hacking spree"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Australia Home Affairs Dept Takes Online Portals Offline | WION",
+          "url": "https://www.youtube.com/watch?v=FMYfkXai4qQ",
+          "video_id": "FMYfkXai4qQ",
+          "channel": "WION",
+          "published_at": "2026-12-20T07:29:53.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/FMYfkXai4qQ/hqdefault.jpg"
+        },
+        {
+          "title": "Australia’s Department of Home Affairs hit by cyberattack | AJ #shorts",
+          "url": "https://www.youtube.com/shorts/KyTZf8j90UA",
+          "video_id": "KyTZf8j90UA",
+          "channel": "Al Jazeera English",
+          "published_at": "2026-12-20T03:54:20.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/KyTZf8j90UA/hqdefault.jpg"
+        }
+      ],
+      "summary": "Australia’s Department of Home Affairs was targeted in a cyberattack amid a wider wave of cyberattacks affecting organisations across the country."
+    },
+    {
+      "id": "topic_f0c1d2e9a31fc1fd",
+      "title": "Senate confirms more than 100 Trump nominees",
+      "headline": "Senate Confirms More Than 100 Trump Nominees",
+      "label": [
+        "nominees",
+        "confirms",
+        "senate",
+        "trump",
+        "majority",
+        "acts"
+      ],
+      "category": "new",
+      "section": "politics",
+      "theme": "theme_6b4bcd5fcbc96ad2",
+      "entities": [
+        "Senate Confirms More Than",
+        "Trump Nominees",
+        "Senate",
+        "Trump",
+        "Democrats"
+      ],
+      "article_count": 12,
+      "source_count": 9,
+      "articles": [
+        {
+          "title": "Senate Confirms More Than 100 Trump Nominees",
+          "url": "https://politicalwire.com/2026/12/20/senate-confirms-more-than-100-trump-nominees",
+          "source": "Political Wire",
+          "published_at": "2026-12-20T12:14:40.000Z",
+          "description": "“The Senate on Sunday confirmed more than 100 of President Donald Trump’s executive branch nominees as Republicans try to fill as many positions as possible before they lose power at the beginning of next year,” the Associated Press reports. “The group of largely noncontroversial nominees included…"
+        },
+        {
+          "title": "Senate confirms over 100 Trump nominees before Democrats take majority",
+          "url": "https://www.washingtonexaminer.com/news/senate/4840896/senate-confirms-over-100-trump-nominees",
+          "source": "Washington Examiner",
+          "published_at": "2026-12-20T14:34:34.000Z",
+          "image": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26335743228044_8db396-e1796409150995.jpg?w=1024",
+          "description": "The Senate confirmed more than 100 of President Donald Trump’s executive branch nominees Saturday night, pushing through a sweeping package of appointments before Democrats take control of the chamber in January. The confirmations capped an aggressive push by Senate Republicans to fill key position…"
+        },
+        {
+          "title": "US Senate confirms more than 100 Trump nominees before GOP loses majority",
+          "url": "https://www.france24.com/en/americas/20261220-us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority-to-democrats",
+          "source": "France 24 - International breaking news, top stories and headlines",
+          "published_at": "2026-12-20T14:28:03.000Z",
+          "description": "The US Senate on Sunday confirmed more than 100 of President Donald Trump’s executive branch nominees, as Republicans rush to fill posts before losing control of the chamber to Democrats in January of next year. Democrats have so far been largely quiet about their strategy for handling Trump nomine…"
+        },
+        {
+          "title": "Senate confirms more than 100 Trump nominees in one of the Republican majority’s final acts",
+          "url": "https://www.ms.now/news/senate-confirms-trump-nominees",
+          "source": "MS NOW",
+          "published_at": "2026-12-20T06:27:20.000Z",
+          "description": "Most of the nominees were part of a large batch of nominees included in one package. The post Senate confirms more than 100 Trump nominees in one of the Republican majority’s final acts appeared first on MS NOW."
+        },
+        {
+          "title": "Senate confirms Trump’s CFPB choice Johnson and other nominees",
+          "url": "https://www.investing.com/news/stock-market-news/senate-confirms-trumps-cfpb-choice-johnson-and-other-nominees-5096873",
+          "source": "All News",
+          "published_at": "2026-12-20T05:36:20.000Z"
+        }
+      ],
+      "videos": [
+        {
+          "title": "US Senate confirms more than 100 Trump's executive branch nominees • FRANCE 24 English",
+          "url": "https://www.youtube.com/watch?v=oJb6JdH337w",
+          "video_id": "oJb6JdH337w",
+          "channel": "FRANCE 24 English",
+          "published_at": "2026-12-20T13:28:52.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/oJb6JdH337w/hqdefault.jpg"
+        }
+      ],
+      "summary": "The U.S. Senate confirmed more than 100 of President Donald Trump’s executive branch nominees in a large package of appointments, ahead of Democrats taking control of the chamber."
+    },
+    {
+      "id": "topic_a6390caff8679a6c",
+      "title": "Cyber fraud siphons money from Bank of Maharashtra accounts",
+      "headline": "Bank of Maharashtra cyber fraud: Rs 9 crore frozen, Rs 2.5 crore returned",
+      "label": [
+        "maharashtra",
+        "crore",
+        "bank",
+        "bcci",
+        "cyber",
+        "rs"
+      ],
+      "category": "new",
+      "section": "business",
+      "theme": "theme_ca0f1752333cd125",
+      "entities": [
+        "Bank",
+        "Maharashtra",
+        "Rs",
+        "BCCI",
+        "Transactions"
+      ],
+      "article_count": 13,
+      "source_count": 8,
+      "articles": [
+        {
+          "title": "Bank of Maharashtra cyber fraud: Rs 9 crore frozen, Rs 2.5 crore returned",
+          "url": "https://www.indiatoday.in/india/story/bank-of-maharashtra-cyber-fraud-rs-9-crore-frozen-ptag-3065557-2026-12-21",
+          "source": "India Today | Latest Stories",
+          "published_at": "2026-12-20T20:58:02.000Z",
+          "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/bcci--bank-of-mahrashtra-201939594-16x9_1.jpeg?VersionId=fVBxKrcau2rRH6kmwMNOdwiHkKtzwx_w",
+          "description": "Bank of Maharashtra cyber fraud Rs crore frozen Rs crore returned"
+        },
+        {
+          "title": "'No financial loss': BCCI after Rs 92.5-crore Bank of Maharashtra cyberattack",
+          "url": "https://timesofindia.indiatimes.com/sports/cricket/news/no-financial-loss-bcci-clarifies-position-after-rs-92-5-crore-bank-of-maharashtra-cyberattack/articleshow/136892297.cms",
+          "source": "Times of India",
+          "published_at": "2026-12-20T08:39:52.000Z",
+          "description": "The BCCI has confirmed that Bank of Maharashtra reversed the entire Rs 3.92 crore debited from its account during a cyberattack, ensuring no financial loss to the board. The BCCI said its internal payment safeguards remained intact. The wider Rs 92.5-crore breach, involving multiple corporate accou…"
+        },
+        {
+          "title": "Bank of Maharashtra cyber fraud: Rs 92 crore stolen from BCCI and state government accounts",
+          "url": "https://scroll.in/latest/1097867/bank-of-maharashtra-cyber-fraud-rs-92-crore-stolen-from-bcci-and-state-government-accounts",
+          "source": "Scroll.in",
+          "published_at": "2026-12-20T03:04:01.000Z",
+          "description": "‘The cyber criminals are learnt to have infiltrated the banking network and compromised the one-time password system,’ the Pune police commissioner said."
+        },
+        {
+          "title": "1,113 Transactions, 57 Accounts: How Bank Of Maharashtra Lost Rs 92-Crore",
+          "url": "https://www.ndtv.com/india-news/how-bank-of-maharashtra-lost-rs-92-crore-otp-maker-checker-1-113-transactions-57-accounts-12489852",
+          "source": "NDTV News Search Records Found 1000",
+          "published_at": "2026-12-20T08:11:03.000Z",
+          "description": "An FIR was registered on Saturday after fraudsters allegedly siphoned off Rs 92 crore from the Pune-based public sector lender."
+        },
+        {
+          "title": "VIDEO: How Hackers Siphoned Off ₹92.54 Crore From Bank Of Maharashtra",
+          "url": "https://www.freepressjournal.in/pune/video-how-hackers-siphoned-off-9254-crore-from-bank-of-maharashtra",
+          "source": "Free Press Journal",
+          "published_at": "2026-12-20T09:44:03.000Z",
+          "image": "https://media.assettype.com/freepressjournal/2026-12-20/j8hi9gxb/image84dc0722.jpg"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Cyber Criminals Siphon Off ₹92.5 Crore from Bank of Maharashtra | WION Pulse",
+          "url": "https://www.youtube.com/watch?v=NS8KN9Zb0Dw",
+          "video_id": "NS8KN9Zb0Dw",
+          "channel": "WION",
+          "published_at": "2026-12-20T17:16:29.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/NS8KN9Zb0Dw/hqdefault.jpg"
+        }
+      ],
+      "summary": "Fraudsters allegedly compromised the Bank of Maharashtra’s network and siphoned money from accounts, including those belonging to the BCCI and a state government. The BCCI said the amount debited from its account was reversed, leaving it with no financial loss."
+    },
+    {
+      "id": "topic_25ae88766621dabc",
+      "title": "Anti-government protests in Israel turn violent",
+      "headline": "Police officers injured as Israel anti-government protests turn violent",
+      "label": [
+        "violent",
+        "protests",
+        "government",
+        "turn",
+        "israel",
+        "injured"
+      ],
+      "category": "trending",
+      "section": "politics",
+      "theme": "theme_eb8c2df2c0be5fbd",
+      "entities": [
+        "Police",
+        "Israel",
+        "PM Eisenkot",
+        "Dozens",
+        "Israeli"
+      ],
+      "article_count": 22,
+      "source_count": 19,
+      "articles": [
+        {
+          "title": "Police officers injured as Israel anti-government protests turn violent",
+          "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o",
+          "source": "BBC News",
+          "published_at": "2026-12-20T00:05:23.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/78c9/live/fbda0080-fbfa-11f1-a6a6-97f6d8dcd804.jpg",
+          "description": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu."
+        },
+        {
+          "title": "Israel’s PM Eisenkot condemns anti-government protest that turned violent",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3378781/israels-pm-eisenkot-condemns-anti-government-protest-turned-violent",
+          "source": "News - South China Morning Post",
+          "published_at": "2026-12-20T22:34:35.000Z",
+          "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/21/0bfe3645-a657-4b22-bc80-1418ccd70a88_14d76254.jpg?itok=_3KR3loy&v=1797805946",
+          "description": "Israel’s new prime minister, Gadi Eisenkot, on Sunday condemned the violence that erupted during a mass demonstration by supporters of his predecessor, Benjamin Netanyahu, in which more than five dozen police and protesters were injured. The Saturday night protest in Tel Aviv was the largest anti-g…"
+        },
+        {
+          "title": "Dozens injured in Israel as anti-government protests turn violent",
+          "url": "https://www.ft.com/content/19c4617a-9541-4b41-8fb8-5fffbc22fd95",
+          "source": "International homepage",
+          "published_at": "2026-12-20T08:41:59.000Z",
+          "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F5e917c39-4e27-410c-8de4-711b5e13f1c0.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+          "description": "Supporters of Benjamin Netanyahu clash with police, block major highway and start fires"
+        },
+        {
+          "title": "At least 29 police officers injured as Israeli anti-government protests turn violent",
+          "url": "https://www.euronews.com/2026/12/20/at-least-29-police-officers-injured-as-israeli-anti-government-protests-turn-violent",
+          "source": "News | Euronews RSS",
+          "published_at": "2026-12-20T07:53:06.000Z",
+          "image": "https://images.euronews.com/articles/stories/10/04/22/19/696x392_cmsv2_5aa43642-c4bd-5ba6-a391-bbdd4193af00-10042219.jpg",
+          "description": "Former prime minister Benjamin Netanyahu had earlier told his supporters he would fight against Gadi Eisenkot's new government \"in the streets and everywhere.\""
+        },
+        {
+          "title": "Israel Unrest: Over 20 Arrested, 29 Police Officers Injured As Anti-Government Protests Turn Violent In Tel Aviv Following Netanyahu's Call",
+          "url": "https://www.freepressjournal.in/world/israel-unrest-over-20-arrested-29-police-officers-injured-as-anti-government-protests-turn-violent-in-tel-aviv-following-netanyahus-call",
+          "source": "Free Press Journal",
+          "published_at": "2026-12-20T02:24:41.000Z",
+          "image": "https://media.assettype.com/freepressjournal/2026-12-20/ogohqleq/HZ7sMWWaYAA4bG.png"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Anti-government protests turn VIOLENT in Israel",
+          "url": "https://www.youtube.com/watch?v=6MFnNVSIL9o",
+          "video_id": "6MFnNVSIL9o",
+          "channel": "Fox News",
+          "published_at": "2026-12-20T23:00:11.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/6MFnNVSIL9o/hqdefault.jpg"
+        },
+        {
+          "title": "At least 29 police officers injured as Israeli anti-government protests turn violent",
+          "url": "https://www.youtube.com/shorts/aWIhZz2MvXo",
+          "video_id": "aWIhZz2MvXo",
+          "channel": "euronews",
+          "published_at": "2026-12-20T09:23:21.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/aWIhZz2MvXo/hqdefault.jpg"
+        },
+        {
+          "title": "Israel: Anti-Government Protests Turn Violent, 11 Arrested In Tel Aviv",
+          "url": "https://www.youtube.com/shorts/xxoz-tnIAsM",
+          "video_id": "xxoz-tnIAsM",
+          "channel": "NDTV",
+          "published_at": "2026-12-20T02:45:05.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/xxoz-tnIAsM/hqdefault.jpg"
+        }
+      ],
+      "summary": "Protests by supporters of former prime minister Benjamin Netanyahu in Tel Aviv turned violent, with clashes involving police, injuries and arrests reported. Prime Minister Gadi Eisenkot condemned the violence."
+    },
+    {
+      "id": "topic_ca428b80e93f2497",
+      "title": "Bucks fined and stripped of draft picks over salary cap breach",
+      "headline": "Milwaukee Bucks fined $15m and stripped of two first-round picks for NBA salary cap breach",
+      "label": [
+        "bucks",
+        "fined",
+        "picks",
+        "round",
+        "cap",
+        "salary"
+      ],
+      "category": "new",
+      "section": "sports",
+      "theme": "theme_83290f17d4dd2684",
+      "entities": [
+        "Milwaukee Bucks",
+        "NBA",
+        "Gary Trent Jr",
+        "Bucks",
+        "Milwaukee"
+      ],
+      "article_count": 12,
+      "source_count": 7,
+      "articles": [
+        {
+          "title": "Milwaukee Bucks fined $15m and stripped of two first-round picks for NBA salary cap breach",
+          "url": "https://www.theguardian.com/sport/2026/dec/19/milwaukee-bucks-nba-salary-cap-violation-gary-trent-jr-klutch",
+          "source": "The Guardian",
+          "published_at": "2026-12-20T02:39:37.000Z",
+          "image": "https://i.guim.co.uk/img/media/7973a0ef58d6a1c71e5529830f5215039c61b9bb/487_0_4846_3879/master/4846.jpg?width=140&quality=85&auto=format&fit=max&s=104be8b194f7e61621da5a72d13b3dc3",
+          "description": "NBA to void Gary Trent Jr’s $64m contract after season Bucks general manager Jon Horst banned until August Klutch Sports fined $750,000 over prohibited agreement The Milwaukee Bucks were fined $15m and will forfeit two first-round draft picks for violating salary cap circumvention rules related to…"
+        },
+        {
+          "title": "Gary Trent Jr. investigation: Bucks stripped of two first-round picks, fined $15M for circumventing salary cap",
+          "url": "https://www.cbssports.com/nba/news/gary-trent-jr-bucks-salary-cap-circumvention",
+          "source": "CBS Sports Headlines",
+          "published_at": "2026-12-20T01:48:50.000Z",
+          "image": "https://sportshub.cbsistatic.com/i/2026/11/23/c8e94f3f-58bf-4ec5-9a23-4ef37e27fbd1/trent-getty-1.png",
+          "description": "The Bucks had the hammer brought down on them for cap circumvention with Gary Trent Jr.'s contract"
+        },
+        {
+          "title": "NBA: Bucks fined $15M, lose 2 first-round picks for violations",
+          "url": "https://sports.inquirer.net/712258/nba-bucks-fined-15m-lose-2-first-round-picks-for-violations",
+          "source": "INQUIRER.net",
+          "published_at": "2026-12-20T04:53:34.000Z",
+          "image": "https://sports.inquirer.net/files/2026/12/AP26353193746363-620x413.jpg",
+          "description": "MILWAUKEE — The Milwaukee Bucks were fined $15 million and will forfeit two first-round draft picks for violating salary cap circumvention rules related to this past summer’s signing of Gary Trent Jr., the NBA announced Saturday night. General manager Jon Horst will also be suspended for more than…"
+        },
+        {
+          "title": "NBA strips Milwaukee of two first-round picks, fines it $15 million for cap circumvention with Gary Trent Jr.",
+          "url": "https://sports.yahoo.com/nba/articles/nba-strips-milwaukee-two-first-024142903.html",
+          "published_at": "2026-12-20T02:41:42.000Z",
+          "description": "\"We accept the NBA’s findings and take full responsibility,\" Bucks co-owners Wes Edens and Jimmy Haslam said."
+        },
+        {
+          "title": "Bucks fined $15m for Trent Jr salary cap breach",
+          "url": "https://www.bbc.co.uk/sport/basketball/articles/c6kgg2meyx8do",
+          "source": "BBC Sport",
+          "published_at": "2026-12-20T09:50:34.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a7d/live/87dd7d30-fc57-11f1-9f6d-4559d999607c.jpg",
+          "description": "The Milwaukee Bucks are fined $15m (£11.7m) by the NBA for breaching salary cap rules during their signing of Gary Trent Jr last year."
+        }
+      ],
+      "summary": "The NBA fined the Milwaukee Bucks $15 million and took away two first-round draft picks over salary cap circumvention related to Gary Trent Jr.’s signing. The league also voided Trent’s contract, according to reports."
+    },
+    {
+      "id": "topic_6be255fa56b7e1d",
+      "title": "Travis Head receives reported record offer from Multan Sultans",
+      "headline": "Rs 138 crore! Travis Head offered record-breaking deal by PSL franchise Multan Sultans",
+      "label": [
+        "travis",
+        "psl",
+        "head",
+        "multan",
+        "sultans",
+        "offered"
+      ],
+      "category": "new",
+      "section": "sports",
+      "theme": "theme_1f4b2ac98d1e143d",
+      "entities": [
+        "Rs",
+        "Travis Head",
+        "PSL",
+        "Multan Sultans",
+        "Travis Head Gets Rs"
+      ],
+      "article_count": 7,
+      "source_count": 7,
+      "articles": [
+        {
+          "title": "Rs 138 crore! Travis Head offered record-breaking deal by PSL franchise Multan Sultans",
+          "url": "https://sports.yahoo.com/cricket/articles/rs-138-crore-travis-head-073300608.html",
+          "published_at": "2026-12-20T07:33:00.000Z",
+          "description": "Australia batter Travis Head has reportedly received an offer from Multan Sultans worth AUD 23.2 million. If accepted, the deal would run across three years, begin in 2028 and set a franchise cricket record. Broadcaster 7Cricket said the offer came from the team coached by former Australia captain…"
+        },
+        {
+          "title": "Rs 138 crore! Travis Head offered record-breaking deal by PSL",
+          "url": "https://timesofindia.indiatimes.com/sports/cricket/news/rs-138-crore-travis-head-offered-record-breaking-deal-by-psl-franchise-multan-sultans/articleshow/136888191.cms",
+          "source": "Times of India",
+          "published_at": "2026-12-20T02:03:24.000Z",
+          "description": "Australia batter Travis Head has reportedly received an offer from Multan Sultans worth AUD 23.2 million. If accepted, the deal would run across three years, begin in 2028 and set a franchise cricket record. Broadcaster 7Cricket said the offer came from the team coached by former Australia captain…"
+        },
+        {
+          "title": "Travis Head offered record $15m deal by PSL’s Multan Sultans – reports",
+          "url": "https://www.aljazeera.com/sports/2026/12/20/travis-head-record-15-million-deal-pakistan-super-league-psl-multan-sultans",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "published_at": "2026-12-20T07:43:34.000Z",
+          "description": "Should Head agree to the reported offer, it would go down as the biggest deal in global franchise cricket history."
+        },
+        {
+          "title": "Travis Head Gets Rs 138 Crore Offer From PSL Franchise Multan Sultans, Deal To Start In 2028",
+          "url": "https://sports.ndtv.com/cricket/travis-head-gets-rs-138-crore-offer-from-psl-franchise-multan-sultans-deal-to-start-in-2028-12488611",
+          "source": "NDTV News Search Records Found 1000",
+          "published_at": "2026-12-20T02:08:15.000Z",
+          "description": "Amid reports linking him to a deal to play in the Pakistan Super League (PSL), Australia opener Travis Head opened up about his own franchise cricket plans."
+        },
+        {
+          "title": "PSL targets Travis Head with record Rs 69 crore deal: Report",
+          "url": "https://www.indiatoday.in/sports/cricket/story/travis-head-psl-offer-multan-sultans-biggest-franchise-deal-ipl-reports-3065128-2026-12-20",
+          "source": "India Today | Latest Stories",
+          "published_at": "2026-12-20T02:09:55.000Z",
+          "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/travis-head--ipl-193221690-16x9_1.jpg?VersionId=ERcTwG4VBtpqiSH3TWBtQVNYWklNo6wd",
+          "description": "PSL targets Travis Head with record Rs crore deal Report"
+        }
+      ],
+      "summary": "Pakistan Super League franchise Multan Sultans have reportedly offered Australian batter Travis Head a major multiyear deal, potentially beginning in 2028. Reports describe it as a record offer for franchise cricket."
+    },
+    {
+      "id": "topic_248a3b5555482a20",
+      "title": "Senate passes bills to tighten U.S. chip export controls",
+      "headline": "US Senate passes new chip export controls",
+      "label": [
+        "export",
+        "chip",
+        "senate",
+        "passes",
+        "nvidia",
+        "control"
+      ],
+      "category": "trending",
+      "section": "politics",
+      "theme": "theme_f822c29597b3bed2",
+      "entities": [
+        "US Senate",
+        "Nvidia",
+        "Senate",
+        "House",
+        "China"
+      ],
+      "article_count": 16,
+      "source_count": 14,
+      "articles": [
+        {
+          "title": "US Senate passes new chip export controls",
+          "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls",
+          "source": "TechCrunch",
+          "published_at": "2026-12-20T21:05:06.000Z",
+          "description": "The House could take up the bill on Monday."
+        },
+        {
+          "title": "US Senate passes chip export restrictions in wake of Nvidia scandal",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal",
+          "source": "News - South China Morning Post",
+          "published_at": "2026-12-20T17:31:13.000Z",
+          "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/21/a055ebe1-0f4c-41ac-a6bc-38405ef4f761_ed5fccce.jpg?itok=JqPZr4Gq&v=1797787790",
+          "description": "US senators on Sunday passed three bills aimed at tightening controls on chip exports in the wake of the Nvidia scandal, risking retaliation from China and a fresh flare-up in trade tensions between the two powers. The legislation has also raised concerns among Washington’s allies, some of which wo…"
+        },
+        {
+          "title": "U.S. Senate passes chip export restrictions in wake of Nvidia scandal",
+          "url": "https://www.thehindu.com/news/international/us-senate-passes-chip-export-restrictions-in-wake-of-nvidia-scandal/article71839013.ece",
+          "source": "The Hindu: Latest News today from India and the World, Breaking news, Top Headlines and Trending News Videos.",
+          "published_at": "2026-12-20T17:05:31.000Z",
+          "description": "If the House does not pass the three bills by then, the Senate will have to start from scratch when newly elected lawmakers take office in early January, following the November midterm elections"
+        },
+        {
+          "title": "US Senate passes bills to tighten chip exports after Nvidia scandal",
+          "url": "https://www.euronews.com/2026/12/20/us-senate-passes-bills-to-tighten-chip-exports-after-nvidia-scandal",
+          "source": "News | Euronews RSS",
+          "published_at": "2026-12-20T21:44:04.000Z",
+          "image": "https://images.euronews.com/articles/stories/09/98/67/21/696x392_cmsv2_83f63d86-e594-5f53-9a5e-298541b46def-9986721.jpg",
+          "description": "The proposed restrictions have exposed divisions in Washington, with lawmakers pushing for tighter controls despite President Donald Trump's support for Nvidia president Jensen Huang."
+        },
+        {
+          "title": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
+          "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+          "source": "US Top News and Analysis",
+          "published_at": "2026-12-20T17:39:54.000Z",
+          "description": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Senate Passes Chip Security Act to Tighten AI Chip Export Controls",
+          "url": "https://www.youtube.com/watch?v=39LCzNnrquw",
+          "video_id": "39LCzNnrquw",
+          "channel": "Bloomberg Television",
+          "published_at": "2026-12-20T16:32:28.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/39LCzNnrquw/hqdefault.jpg"
+        }
+      ],
+      "summary": "The U.S. Senate passed bills to tighten restrictions on chip exports following the Nvidia scandal. The measures now require House consideration."
+    },
+    {
+      "id": "topic_9b3372214b11d483",
+      "title": "Australian cricket chief backs Mitchell Marsh over IPL exit",
+      "headline": "'He's Exercising His Rights': ACA Chief Defends Mitchell Marsh's IPL Exit For PSL, Calls BCCI's Lifetime Ban Threat 'Over The Top'",
+      "label": [
+        "marsh",
+        "aca",
+        "ipl",
+        "mitchell",
+        "defends",
+        "lifetime"
+      ],
+      "category": "new",
+      "section": "sports",
+      "theme": "theme_977b6a8aa4d8b729",
+      "entities": [
+        "Exercising His Rights",
+        "ACA Chief Defends Mitchell",
+        "Marsh",
+        "IPL Exit For PSL",
+        "Calls BCCI"
+      ],
+      "article_count": 7,
+      "source_count": 6,
+      "articles": [
+        {
+          "title": "'He's Exercising His Rights': ACA Chief Defends Mitchell Marsh's IPL Exit For PSL, Calls BCCI's Lifetime Ban Threat 'Over The Top'",
+          "url": "https://www.freepressjournal.in/sports/hes-exercising-his-rights-aca-chief-defends-mitchell-marshs-ipl-exit-for-psl-calls-bccis-lifetime-ban-threat-over-the-top",
+          "source": "Free Press Journal",
+          "published_at": "2026-12-20T04:48:01.000Z",
+          "image": "https://media.assettype.com/freepressjournal/2026-12-20/p53iz5wi/mARSH.jpg"
+        },
+        {
+          "title": "'Lifetime ban seems over the top': ACA chief backs Mitchell Marsh's IPL exit",
+          "url": "https://sports.yahoo.com/cricket/articles/lifetime-ban-seems-over-top-105200931.html",
+          "published_at": "2026-12-20T10:52:00.000Z",
+          "description": "Mitchell Marsh decided to leave the IPL despite being retained by Lucknow Super Giants (LSG). A day later, he was announced as a player for PSL franchise Hyderabad Kingsmen on a big three-year deal."
+        },
+        {
+          "title": "ACA defends Marsh over IPL exit for PSL",
+          "url": "https://tribune.com.pk/story/2646533/aca-defends-marsh-over-ipl-exit-for-psl",
+          "source": "express tribune",
+          "published_at": "2026-12-20T06:30:50.000Z",
+          "description": "Paul Marsh says Australian all-rounder exercised his rights amid BCCI ban threat"
+        },
+        {
+          "title": "\"He's Exercising His Rights\": ACA Defends Mitchell Marsh Amid BCCI Lifetime Ban Threat",
+          "url": "https://sports.ndtv.com/cricket/hes-exercising-his-rights-aca-defends-mitchell-marsh-amid-bcci-lifetime-ban-threat-12489257",
+          "source": "NDTV News Search Records Found 1000",
+          "published_at": "2026-12-20T16:28:49.000Z",
+          "description": "ACA chief executive Paul Marsh has defended Mitchell Marsh's decision to walk away from the IPL for the Pakistan Super League, saying the Australia T20I captain was \"exercising his rights\""
+        },
+        {
+          "title": "Mitchell Marsh within his rights to quit IPL, lifetime ban ‘over the top’: ACA chief",
+          "url": "https://www.thehindu.com/sport/cricket/mitchell-marsh-within-his-rights-to-quit-ipl-lifetime-ban-over-the-top-aca-chief/article71837449.ece",
+          "source": "The Hindu: Latest News today from India and the World, Breaking news, Top Headlines and Trending News Videos.",
+          "published_at": "2026-12-20T04:37:11.000Z",
+          "description": "Marsh quit the IPL despite being retained by Lucknow Super Giants. A day later, he was unveiled by PSL franchise Hyderabad Kingsmen on a lucrative three-year deal"
+        }
+      ],
+      "summary": "Australian Cricketers’ Association chief Paul Marsh defended Mitchell Marsh’s decision to leave the IPL for the Pakistan Super League, saying he was exercising his rights. He called the reported threat of a lifetime ban by the BCCI excessive."
+    },
+    {
+      "id": "topic_b70610118fbab9b0",
+      "title": "India’s Parliament begins short winter session",
+      "headline": "Watch: Winter Session begins tomorrow: What’s on the agenda?",
+      "label": [
+        "session",
+        "winter",
+        "parliament",
+        "tomorrow",
+        "begins",
+        "meeting"
+      ],
+      "category": "new",
+      "section": "politics",
+      "theme": "theme_3d5a40ca826fcc95",
+      "entities": [
+        "Winter Session",
+        "Parliament Winter Session To",
+        "Begin Tomorrow",
+        "Opposition Flags",
+        "Issues"
+      ],
+      "article_count": 7,
+      "source_count": 6,
+      "articles": [
+        {
+          "title": "Watch: Winter Session begins tomorrow: What’s on the agenda?",
+          "url": "https://www.thehindu.com/videos/watch-winter-session-begins-tomorrow-whats-on-the-agenda/article71838993.ece",
+          "source": "The Hindu: Latest News today from India and the World, Breaking news, Top Headlines and Trending News Videos.",
+          "published_at": "2026-12-20T16:36:07.000Z",
+          "description": "Parliament’s Winter Session begins tomorrow, with the government listing six Bills for consideration, including amendments to the GST framework, banking governance reforms and the National Anti-Doping Act. The Opposition is expected to raise issues such as electoral roll revision, tribal rights, ba…"
+        },
+        {
+          "title": "Parliament Winter Session To Begin Tomorrow; Opposition Flags 50+ Issues",
+          "url": "https://www.freepressjournal.in/india/parliament-winter-session-to-begin-tomorrow-opposition-flags-50-issues",
+          "source": "Free Press Journal",
+          "published_at": "2026-12-20T12:10:57.000Z",
+          "image": "https://media.assettype.com/freepressjournal/2025-02-27/boeq615q/Parliament-session"
+        },
+        {
+          "title": "Centre to hold all-party meeting today ahead of Parliament's Winter Session",
+          "url": "https://timesofindia.indiatimes.com/india/centre-to-hold-all-party-meeting-on-sunday-ahead-of-parliaments-winter-session/articleshow/136889304.cms",
+          "source": "Times of India",
+          "published_at": "2026-12-20T04:33:00.000Z"
+        },
+        {
+          "title": "7 sittings, 6 Bills: Winter Session begins tomorrow amid row over short duration",
+          "url": "https://www.indiatoday.in/india/story/parliament-winter-session-six-bills-seven-sittings-opposition-row-short-duration-bjp-congress-nda-india-bloc-3065552-2026-12-20",
+          "source": "India Today | Latest Stories",
+          "published_at": "2026-12-20T17:58:00.000Z",
+          "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/lok-sabha-122103164-16x9_1.jpg?VersionId=AjSWPKoYibIFUK6KTMED7Kvrd9xTZeJz",
+          "description": "sittings Bills Winter Session begins tomorrow amid row over short duration"
+        },
+        {
+          "title": "Winter Session 2026: Parliament to meet for just 7 days, shortest in 20 years",
+          "url": "https://www.dnaindia.com/india/report-winter-session-2026-parliament-to-meet-for-just-7-days-shortest-in-20-years-3225791",
+          "source": "India News",
+          "published_at": "2026-12-20T15:41:45.000Z",
+          "description": "Parliament winter session starts Dec 21, shortest in 20 years with 7 sittings till Dec 30. Govt to bring 6 bills, Opposition seeks debate on SIR, tribal rights."
+        }
+      ],
+      "videos": [
+        {
+          "title": "Winter Session: Congress Seeks Special Discussion on Chhattisgarh Tribal Issue | WION News",
+          "url": "https://www.youtube.com/watch?v=gAQuC9A0548",
+          "video_id": "gAQuC9A0548",
+          "channel": "WION",
+          "published_at": "2026-12-20T13:08:31.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/gAQuC9A0548/hqdefault.jpg"
+        },
+        {
+          "title": "Parliament Set For Winter Session: Ministers, MPs Gather For All-Party Meeting | Breaking News",
+          "url": "https://www.youtube.com/watch?v=BTSTlKAu0Do",
+          "video_id": "BTSTlKAu0Do",
+          "channel": "ET Now",
+          "published_at": "2026-12-20T07:36:16.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/BTSTlKAu0Do/hqdefault.jpg"
+        },
+        {
+          "title": "Parliament's Winter Session To Begin Tomorrow, Government Seeks Opposition's Cooperation",
+          "url": "https://www.youtube.com/watch?v=XTDVemQqj1A",
+          "video_id": "XTDVemQqj1A",
+          "channel": "NDTV",
+          "published_at": "2026-12-20T07:05:08.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/XTDVemQqj1A/hqdefault.jpg"
+        }
+      ],
+      "summary": "India’s Parliament is set to hold a seven-sitting winter session, with the government listing six bills for consideration. Opposition parties have raised a range of issues for debate."
+    },
+    {
+      "id": "topic_e9b925ec50aeb600",
+      "title": "Houthi drone strikes gas facility in Jeddah, coalition says",
+      "headline": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
+      "label": [
+        "houthi",
+        "saudi",
+        "gas",
+        "drone",
+        "jeddah",
+        "company"
+      ],
+      "category": "new",
+      "section": "world",
+      "theme": "theme_83eb57fa1a127259",
+      "entities": [
+        "Saudi",
+        "Houthi",
+        "Jeddah",
+        "Reuters",
+        "Iran"
+      ],
+      "article_count": 6,
+      "source_count": 6,
+      "articles": [
+        {
+          "title": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
+          "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "published_at": "2026-12-20T09:24:33.000Z",
+          "description": "Khazeen gas company attacked hours after Houthis warned they would target Saudi Red Sea ports."
+        },
+        {
+          "title": "Saudi-led coalition says Houthi drone struck gas company in Jeddah",
+          "url": "https://news.google.com/rss/articles/cbmiuafbvv95cuxqwfn0v21fmg9ite55exq5mezgswgwu19erhfmt3dlvfdqswfezvlpmdbpt2dsynv4mfpgqmhacvpzmfe0x1fesxjwbg9kd1nrzlzlmlzrs0lushvwnnoxamnrdgita2j0akffmnb3whk4anbknkjcsgjydkriudbbvw5et0q2bkfpvvfevurmwtjpeergvuhlweqts3rntxdarkwxsmlgum1ozfjjwwh6zu5ostvzsxyz",
+          "source": "Top stories - Google News",
+          "published_at": "2026-12-20T08:14:52.000Z",
+          "description": "Saudi-led coalition says Houthi drone struck gas company in Jeddah Reuters Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says CNBC Houthis claim strikes on Saudi power stations, urge port evacuations Al Jazeera Yemen's Houthis threaten Saudi ports after Ras Isa operation Reuter…"
+        },
+        {
+          "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
+          "url": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
+          "source": "International: Top News And Analysis",
+          "published_at": "2026-12-20T13:26:34.000Z",
+          "description": "The coalition said the drone struck liquefied petroleum gas company Khazeen in the western Saudi Arabian port city of Jeddah."
+        },
+        {
+          "title": "Yemen's Houthis hit Saudi gas company with drone",
+          "url": "https://japantoday.com/category/world/yemen%27s-houthis-hit-saudi-gas-company-with-drone",
+          "source": "Japan Today",
+          "published_at": "2026-12-20T21:19:20.000Z",
+          "description": "Yemen's Houthis struck Khazeen Gas Co in Saudi Arabia's Red Sea city of Jeddah with a drone on Sunday, ‌as hostilities escalate between the kingdom and the Iran-aligned…"
+        },
+        {
+          "title": "Houthis launch drone attack on gas company in Saudi city of Jeddah",
+          "url": "https://tass.com/world/2238479",
+          "source": "TASS",
+          "published_at": "2026-12-20T11:43:49.000Z",
+          "description": "The competent authorities are working at the scene"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Saudi strikes kill 10 in Sanaa, Yemen's Houthis say",
+          "url": "https://www.youtube.com/watch?v=nnfLBk2EAyc",
+          "video_id": "nnfLBk2EAyc",
+          "channel": "euronews",
+          "published_at": "2026-12-20T08:35:52.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/nnfLBk2EAyc/hqdefault.jpg"
+        }
+      ],
+      "summary": "A Houthi drone struck Khazeen, a gas company in the Saudi Red Sea city of Jeddah, according to the Saudi-led coalition. The attack came amid escalating hostilities."
+    },
+    {
+      "id": "topic_57305b5349f1848d",
+      "title": "U.S. Senate bans sexual relationships between senators and staff",
+      "headline": "A new rule bans sexual relations between U.S. senators and staff",
+      "label": [
+        "sexual",
+        "bans",
+        "staff",
+        "relations",
+        "senators",
+        "rule"
+      ],
+      "category": "new",
+      "section": "politics",
+      "theme": "theme_87ef3d24699b83fd",
+      "entities": [
+        "US",
+        "Associated Press",
+        "US Senate"
+      ],
+      "article_count": 6,
+      "source_count": 6,
+      "articles": [
+        {
+          "title": "A new rule bans sexual relations between U.S. senators and staff",
+          "url": "https://www.thehindu.com/news/international/a-new-rule-bans-sexual-relations-between-us-senators-and-staff/article71837864.ece",
+          "source": "The Hindu: Latest News today from India and the World, Breaking news, Top Headlines and Trending News Videos.",
+          "published_at": "2026-12-20T10:34:00.000Z",
+          "description": "The resolution to change the standing rules of the Senate was approved on unanimous consent, without objection"
+        },
+        {
+          "title": "A new rule bans sexual relations between US senators and staff (Associated Press)",
+          "url": "https://www.memeorandum.com/261220/p62",
+          "source": "memeorandum",
+          "published_at": "2026-12-20T22:05:01.000Z",
+          "description": "Associated Press: A new rule bans sexual relations between US senators and staff — The Senate unanimously approved a rules change early Sunday that would prohibit sexual relations between senators and staff, the latest effort as Congress races to modernize its workplace policies in the aftermath of…"
+        },
+        {
+          "title": "US Senate bans sexual relations between members, staff",
+          "url": "https://www.perthnow.com.au/news/politics/us-senate-bans-sexual-relations-between-members-staff-c-23324993",
+          "source": "PerthNow",
+          "published_at": "2026-12-20T18:47:08.000Z",
+          "image": "https://images.perthnow.com.au/publication/C-23324993/e67c9069eb3094a746c4a168dad310dc59b9ae92-16x9-x0y0w1280h720.jpg",
+          "description": "The US Senate ‌has banned sexual ‌relations between members of the chamber and their staff after several misconduct scandals in Congress."
+        },
+        {
+          "title": "US Senate bans sexual relationships between senators and staff after scandals",
+          "url": "https://www.indiatoday.in/world/us-news/story/us-senate-bans-sexual-relationships-between-senators-and-staff-after-scandals-3065571-2026-12-21",
+          "source": "India Today | Latest Stories",
+          "published_at": "2026-12-20T19:41:20.000Z",
+          "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/senate-203940211-16x9_0.png?VersionId=GUnx1EK7jzUbqtb1_FOoddEDtLUZrKc7"
+        },
+        {
+          "title": "US Senate bans sexual relations between members and staff",
+          "url": "https://www.gmanetwork.com/news/topstories/world/1013241/us-senate-bans-sexual-relations-between-members-and-staff/story",
+          "source": "GMA News Online / News",
+          "published_at": "2026-12-20T18:26:38.000Z",
+          "description": "Democratic Senator Adam Schiff of California called the change a \"long-overdue step towards addressing sexual misconduct in Congress.\""
+        }
+      ],
+      "summary": "The U.S. Senate unanimously approved a rules change prohibiting sexual relationships between senators and their staff, following misconduct scandals in Congress."
+    },
+    {
+      "id": "topic_823582cd16a43e24",
+      "title": "Ipswich Town sacks manager Gary O’Neil",
+      "headline": "Gary O’Neil sacked by Ipswich Town",
+      "label": [
+        "neil",
+        "ipswich",
+        "sack",
+        "gary",
+        "town",
+        "brighton"
+      ],
+      "category": "new",
+      "section": "sports",
+      "theme": "theme_678d5211f4a99ff6",
+      "entities": [
+        "Gary",
+        "Neil",
+        "Ipswich Town",
+        "Ipswich",
+        "Brighton"
+      ],
+      "article_count": 8,
+      "source_count": 7,
+      "articles": [
+        {
+          "title": "Gary O’Neil sacked by Ipswich Town",
+          "url": "https://sports.yahoo.com/soccer/articles/gary-o-neil-sacked-ipswich-194557580.html",
+          "published_at": "2026-12-20T19:45:57.000Z",
+          "description": "Ipswich will spend Christmas in the relegation zone after a heavy defeat at Brighton extended the club’s winless run"
+        },
+        {
+          "title": "Gary O’Neil sacked by Ipswich following 4-0 Brighton defeat",
+          "url": "https://www.the42.ie/gary-o-neil-sacked-7265331-dec2026",
+          "source": "The 42",
+          "published_at": "2026-12-20T20:36:14.000Z",
+          "description": "Town were thumped 4-0 by Brighton on Sunday."
+        },
+        {
+          "title": "EPL: Ipswich Town sack manager Gary O’Neil after 4-0 defeat",
+          "url": "https://dailypost.ng/2026/12/20/epl-ipswich-town-sack-manager-gary-oneil-after-4-0-defeat",
+          "source": "Daily Post Nigeria",
+          "published_at": "2026-12-20T20:38:25.000Z",
+          "description": "Premier League club Ipswich Town have sacked their manager Gary O’Neil. O’Neil was sacked following Ipswich Town's 4-0 defeat to Brighton on Sunday. His sacking is coming after a 10-game winless run that left the club facing a Premier League relegation battle. Ipswich Town's defeat at Brighton was…"
+        },
+        {
+          "title": "Ipswich Town Pecat Gary O'Neil Usai Dibantai Brighton 0-4",
+          "url": "https://news.republika.co.id/berita/tqd6gg4730000/ipswich-town-pecat-gary-oneil-usai-dibantai-brighton-04",
+          "source": "Republika Online RSS Feed",
+          "published_at": "2026-12-20T22:00:16.000Z",
+          "image": "https://static.republika.co.id/uploads/images/detailnews/073934200-1797804016-1000101825jpg.jpg",
+          "description": "REPUBLIKA.CO.ID, JAKARTA, – Ipswich Town resmi memecat Gary O'Neil dari kursi pelatih. Keputusan ini diambil setelah timnya dihantam Brighton & Hove Albion dengan skor telak 0-4 dalam lanjutan pekan..."
+        },
+        {
+          "title": "Gary O’Neil sack surely on as sorry Ipswich are shown no mercy at Brighton",
+          "url": "https://www.football365.com/news/brighton-ipswich-premier-league-thrashing-oneil-sack",
+          "source": "Football features , opinion and analysis - Football365",
+          "published_at": "2026-12-20T16:05:15.000Z"
+        }
+      ],
+      "summary": "Ipswich Town dismissed manager Gary O’Neil after a 4-0 defeat to Brighton. The club had gone 10 games without a win."
+    },
+    {
+      "id": "topic_490f1fed37e6cc21",
+      "title": "Ukraine and Russia report attacks amid fighting around Crimea bridge",
+      "headline": "Ukraine launches fresh attack on Crimea bridge: Russia",
+      "label": [
+        "crimea",
+        "bridge",
+        "ukraine",
+        "attack",
+        "russia",
+        "missiles"
+      ],
+      "category": "trending",
+      "section": "world",
+      "theme": "theme_4e24219e4c35c77c",
+      "entities": [
+        "Ukraine",
+        "Crimea",
+        "Russia",
+        "Kyiv",
+        "Kerch Bridge"
+      ],
+      "article_count": 16,
+      "source_count": 14,
+      "articles": [
+        {
+          "title": "Ukraine launches fresh attack on Crimea bridge: Russia",
+          "url": "https://www.thehindu.com/news/international/ukraine-launches-fresh-attack-on-crimea-bridge-russia/article71837611.ece",
+          "source": "The Hindu: Latest News today from India and the World, Breaking news, Top Headlines and Trending News Videos.",
+          "published_at": "2026-12-20T07:29:19.000Z",
+          "description": "Ukraine fired more than 200 drones and missiles in the latest assault, Sergei Aksyonov, the Russian-installed head of Crimea, which Moscow annexed in 2014, said on the Max messaging platform"
+        },
+        {
+          "title": "Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles",
+          "url": "https://japantoday.com/category/world/russia-kills-4-in-ukraine-as-kyiv-attacks-crimea%27s-kerch-bridge-with-200-drones-and-missiles",
+          "source": "Japan Today",
+          "published_at": "2026-12-20T21:18:15.000Z",
+          "description": "Russian attacks killed several people in southeast Ukraine, officials said Sunday, as Kyiv struck Russia's landmark Kerch Bridge to occupied Crimea for the second time in three days…"
+        },
+        {
+          "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
+          "url": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "published_at": "2026-12-20T13:05:44.000Z",
+          "description": "Zelenskyy says Russia struck targets in seven regions overnight, including the railway in the southern city of Nikopol."
+        },
+        {
+          "title": "Ukraine attacks Crimea bridge with over 200 drones, missiles ahead of holiday truce",
+          "url": "https://www.indiatoday.in/world/story/ukraine-attacks-crimea-bridge-with-over-200-drones-missiles-ahead-of-holiday-truce-with-russia-3065565-2026-12-21",
+          "source": "India Today | Latest Stories",
+          "published_at": "2026-12-20T18:38:38.000Z",
+          "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/ukraine-203406265-16x9_0.png?VersionId=Bh8Mvv5TRJQfxQgH6uYTNmtF_xxK_PbB",
+          "description": "Ukraine attacks Crimea bridge with over drones missiles ahead of holiday truce"
+        },
+        {
+          "title": "Russia reports fresh attack on Crimea bridge ahead of holiday ceasefire",
+          "url": "https://www.investing.com/news/economy-news/russia-reports-fresh-attack-on-crimea-bridge-ahead-of-holiday-ceasefire-5096914",
+          "source": "All News",
+          "published_at": "2026-12-20T07:19:27.000Z"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Kyiv launches new attack on Crimea bridge • FRANCE 24 English",
+          "url": "https://www.youtube.com/watch?v=XY6-mww0TOc",
+          "video_id": "XY6-mww0TOc",
+          "channel": "FRANCE 24 English",
+          "published_at": "2026-12-20T18:47:27.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/XY6-mww0TOc/hqdefault.jpg"
+        },
+        {
+          "title": "Ukraine attacks Crimea bridge, traffic temporarily suspended",
+          "url": "https://www.youtube.com/shorts/ApOBK4epmCk",
+          "video_id": "ApOBK4epmCk",
+          "channel": "TRT World",
+          "published_at": "2026-12-20T08:20:39.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/ApOBK4epmCk/hqdefault.jpg"
+        },
+        {
+          "title": "Russia: Ukraine Attacks Crimea Bridge Again | Saudi Coalition Vows Response to Houthi Attack | WION",
+          "url": "https://www.youtube.com/watch?v=nR5fLzzhiWA",
+          "video_id": "nR5fLzzhiWA",
+          "channel": "WION",
+          "published_at": "2026-12-20T08:05:40.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/nR5fLzzhiWA/hqdefault.jpg"
+        }
+      ],
+      "summary": "Russia reported a fresh Ukrainian attack on the Kerch Bridge linking Russia and occupied Crimea, involving more than 200 drones and missiles, according to Russian officials. Russian attacks in Ukraine also killed people, with reports citing four deaths in Zaporizhzhia."
+    },
+    {
+      "id": "topic_faf9d35bb50896cb",
+      "title": "Winter solstice arrives, with sunlight illuminating Newgrange",
+      "headline": "When is the 2026 winter solstice, and what does it mean?",
+      "label": [
+        "solstice",
+        "winter",
+        "newgrange",
+        "mean",
+        "sunrise",
+        "astound"
+      ],
+      "category": "new",
+      "section": "science-health",
+      "theme": "theme_57b3ee771c53ea1c",
+      "entities": [
+        "Winter",
+        "Winter Solstice",
+        "Newgrange",
+        "Magic"
+      ],
+      "article_count": 4,
+      "source_count": 4,
+      "articles": [
+        {
+          "title": "When is the 2026 winter solstice, and what does it mean?",
+          "url": "https://www.bbc.co.uk/weather/articles/cqx2xegw9n0no",
+          "source": "BBC News",
+          "published_at": "2026-12-20T03:20:28.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/27e4/live/096cb580-ee36-11f1-9d3a-1beaa81e5006.jpg",
+          "description": "This year the winter solstice occurs on 21 December - but what does it mean?"
+        },
+        {
+          "title": "Winter solstice",
+          "url": "https://www.johndcook.com/blog/2026/12/20/winter-solstice",
+          "source": "John D. Cook",
+          "published_at": "2026-12-20T13:32:44.000Z",
+          "description": "The winter solstice this year occurs on December 21, 2026, at 20:50 UTC. That is, if you live in the northern hemisphere. If you live in the southern hemisphere, it will be the summer solstice. I’ll take the northern perspective in this post. What is the winter solstice? If you were taught that the…"
+        },
+        {
+          "title": "How to watch the Winter Solstice sunrise live from Newgrange",
+          "url": "https://www.irishexaminer.com/lifestyle/outdoors/arid-41758352.html",
+          "source": "IrishExaminer.com",
+          "published_at": "2026-12-20T18:49:00.000Z",
+          "description": "Everything you need to know about the astronomical phenomenon that takes place on the shortest day of the year"
+        },
+        {
+          "title": "WATCH: Magic of Newgrange at winter solstice never fails to astound",
+          "url": "https://www.irishcentral.com/roots/history/newgrange-winter-solstice",
+          "source": "IrishCentral.com - Top Stories",
+          "published_at": "2026-12-20T11:00:00.000Z",
+          "description": "For about 17 minutes after dawn on December 21, sunlight slips through a stone opening above the door of the County Meath mound and reaches the chamber inside."
+        }
+      ],
+      "summary": "The winter solstice falls on December 21 in 2026, the shortest day of the year in the Northern Hemisphere. At Ireland’s Newgrange passage tomb, sunlight enters the chamber around dawn on the solstice."
+    },
+    {
+      "id": "topic_a8c53931d3d9adb3",
+      "title": "Timothée Chalamet calls for AI safeguards on ‘SNL’",
+      "headline": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "label": [
+        "timothée",
+        "chalamet",
+        "guardrails",
+        "snl",
+        "ai",
+        "plea"
+      ],
+      "category": "trending",
+      "section": "culture",
+      "theme": "theme_9fe2ab5bd973e9d1",
+      "entities": [
+        "Timoth",
+        "Chalamet",
+        "SNL",
+        "AI",
+        "TechCrunch"
+      ],
+      "article_count": 11,
+      "source_count": 8,
+      "articles": [
+        {
+          "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+          "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails",
+          "source": "TechCrunch",
+          "published_at": "2026-12-20T17:26:34.000Z",
+          "description": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry."
+        },
+        {
+          "title": "Timothée Chalamet calls for AI guardrails while hosting ‘SNL’",
+          "url": "https://news.google.com/rss/articles/cbmingfbvv95cuxnuultzehqzm5yeldmz3n4vtlym3k0ufpyz2jaykwtq3jfm1y2auvxrdrjclppr2v2x1kybu56u0owsw9lsdcxa3vov2g1b0jmdenpnvhtywdmyjvsodhqngz4svoyztzqufhkddlyuuxythl0c3nnmvpev251uem3vuzxytzowenmykpxdjf1mhdhttrpr3p5mfddbfy0qq",
+          "source": "Top stories - Google News",
+          "published_at": "2026-12-20T07:59:00.000Z",
+          "description": "Timothée Chalamet calls for AI guardrails while hosting ‘SNL’ NBC News What To Watch Saturday: Timothée Chalamet Hosts SNL, New Hallmark Movie, And More TVLine Timothee Chalamet SNL Monologue: Michael B Jordan, Tina Fey, Jason Momoa Variety Where to Stream Timothée Chalamet’s 2026 ‘SNL’ Christmas E…"
+        },
+        {
+          "title": "Timothée Chalamet Drops F-Bomb on ‘SNL’ While Asking for AI Guardrails",
+          "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/timothee-chalamet-drops-f-bomb-snl-ai-guardrails-1235680235",
+          "source": "Rolling Stone",
+          "published_at": "2026-12-20T14:40:36.000Z",
+          "description": "\"Please put some guardrails on, if that's what the experts are saying, because we don't all want to fucking die,\" actor said in episode's closing moments"
+        },
+        {
+          "title": "Timothee Chalamet Closes SNL with Passionate Plea for AI Safety",
+          "url": "https://consequence.net/2026/12/timothee-chalamet-snl-ai-safety",
+          "source": "Consequence",
+          "published_at": "2026-12-20T06:33:07.000Z",
+          "image": "https://consequence.net/wp-content/uploads/2026/12/Timothee-Chamalet-SNL.jpeg?quality=80",
+          "description": "\"We don't all want to f*cking die, so please put something in.\" Timothee Chalamet Closes SNL with Passionate Plea for AI Safety Alex Young"
+        },
+        {
+          "title": "Timothée Chalamet drops F-bomb on 'Saturday Night Live' in unscripted plea for AI guardrails",
+          "url": "https://www.foxnews.com/entertainment/timothee-chalamet-drops-f-bomb-saturday-night-live-unscripted-plea-ai-guardrails",
+          "source": "Latest & Breaking News on Fox News",
+          "published_at": "2026-12-20T18:32:18.000Z",
+          "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/TC-1.jpg?ve=1&tl=1",
+          "description": "Timothée Chalamet went off-script during Saturday Night Live's goodnights, demanding AI guardrails before dropping an uncensored F-bomb live on air."
+        }
+      ],
+      "videos": [
+        {
+          "title": "Timothée Chalamet on AI guardrails: ‘We don’t all want to f***ing die’",
+          "url": "https://www.youtube.com/shorts/v_RKgAqhIzQ",
+          "video_id": "v_RKgAqhIzQ",
+          "channel": "CNN",
+          "published_at": "2026-12-20T16:23:50.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/v_RKgAqhIzQ/hqdefault.jpg"
+        },
+        {
+          "title": "Timothée Chalamet calls for AI guardrails during ‘SNL’",
+          "url": "https://www.youtube.com/shorts/tgFsXDHI250",
+          "video_id": "tgFsXDHI250",
+          "channel": "NBC News",
+          "published_at": "2026-12-20T13:49:24.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/tgFsXDHI250/hqdefault.jpg"
+        }
+      ],
+      "summary": "Timothée Chalamet closed his Saturday Night Live hosting appearance with an unscripted plea for the AI industry to adopt safeguards."
+    }
+  ]
+}
