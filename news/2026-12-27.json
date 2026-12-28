@@ -1,0 +1,961 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-28T00:03:39.803Z",
+  "overview": {
+    "points": [
+      {
+        "text": "A crowd crush at a Yaoundé stadium before a Tiakola concert killed at least 21 people and injured 31.",
+        "stories": [
+          1
+        ]
+      },
+      {
+        "text": "US lawmakers urged Trump not to use military force against Cuba, while Dominican Republic authorities seized about 70,000 gallons of diesel bound for the island.",
+        "stories": [
+          2,
+          5
+        ]
+      },
+      {
+        "text": "Israel launched airstrikes in Lebanon’s eastern Bekaa region, a Hezbollah stronghold, following the killing of a Hezbollah military commander.",
+        "stories": [
+          3
+        ]
+      },
+      {
+        "text": "Hackers using AI tools targeted settlement accounts at more than 50 Chinese payment firms, and at least one company lost several million yuan.",
+        "stories": [
+          6
+        ]
+      }
+    ]
+  },
+  "topics": [
+    {
+      "id": "topic_409a2f65dc8831ba",
+      "title": "Crowd Crush Before Tiakola Concert in Cameroon Kills at Least 21",
+      "headline": "At Least 21 Killed in Crush Before French Rapper’s Concert in Cameroon",
+      "label": [
+        "cameroon",
+        "rapper",
+        "french",
+        "least",
+        "concert",
+        "killed"
+      ],
+      "category": "new",
+      "section": "world",
+      "theme": "theme_321439116093435e",
+      "entities": [
+        "At Least",
+        "Killed",
+        "Crush Before French Rapper",
+        "Concert",
+        "Cameroon"
+      ],
+      "article_count": 28,
+      "source_count": 21,
+      "articles": [
+        {
+          "title": "At Least 21 Killed in Crush Before French Rapper’s Concert in Cameroon",
+          "url": "https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html",
+          "source": "NYT > World News",
+          "published_at": "2026-12-27T16:44:42.000Z",
+          "image": "https://static01.nyt.com/images/2026/12/27/multimedia/27int-cameroon-crush-bkjq/27int-cameroon-crush-bkjq-mediumSquareAt3X.jpg",
+          "description": "Fans were lining up to see the rapper Tiakola at a stadium in the capital, Yaoundé, when chaos broke out."
+        },
+        {
+          "title": "At least 21 killed in stampede ahead of French rapper Tiakola’s concert in Cameroon, authorities say",
+          "url": "https://www.theage.com.au/world/africa/at-least-21-killed-in-stampede-ahead-of-french-rapper-tiakolas-concert-in-cameroon-authorities-say-20261228-p61oxx.html",
+          "source": "The Age - Latest News",
+          "published_at": "2026-12-27T16:54:19.000Z",
+          "image": "https://static.ffx.io/images/$zoom_0.6104%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_311%2C$y_0/t_crop_custom/q_86%2Cf_auto/52ee890a9011e72b472f267121adc5322d140429",
+          "description": "The stampede happened late Saturday evening as thousands of fans headed for the Ngoa-Ekelle Military Stadium for the concert, part of Tiakola’s African tour to promote his latest album."
+        },
+        {
+          "title": "Stampede ahead of French rapper Tiakola's concert in Cameroon kills at least 21 people",
+          "url": "https://japantoday.com/category/world/several-killed-in-stampede-ahead-of-french-rapper-tiakola%27s-concert-in-cameroon",
+          "source": "Japan Today",
+          "published_at": "2026-12-27T21:10:29.000Z",
+          "description": "A stampede in Cameroon’s capital, Yaoundé, ahead of a concert by French rapper Tiakola left at least 21 people dead, authorities said Sunday. It was the second show…"
+        },
+        {
+          "title": "At least 21 killed in stadium crush before French rapper’s Cameroon show",
+          "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+          "source": "The Guardian",
+          "published_at": "2026-12-27T16:48:23.000Z",
+          "image": "https://i.guim.co.uk/img/media/a1a0ef587e5d6c37e99eb525b123a41093768d8f/158_0_1737_1390/master/1737.jpg?width=140&quality=85&auto=format&fit=max&s=49b2c939720415c1cbf4187efc2e7d96",
+          "description": "Thousands tried to pass through small entrances at venue for Tiakola concert At ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queued ‌for a concert ‌by the French-Congolese rapper Tiakola. Witnesses told Reuters the crush happened after tho…"
+        },
+        {
+          "title": "At least 21 killed in Cameroon crowd crush before French rapper’s show",
+          "url": "https://www.scmp.com/news/world/africa/article/3379464/least-21-killed-cameroon-crowd-crush-french-rappers-show",
+          "source": "News - South China Morning Post",
+          "published_at": "2026-12-27T15:52:04.000Z",
+          "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/27/351486f4-72d1-4870-8df4-86f6d4088c7c_eb55f1bd.jpg?itok=Y_cEWfE5&v=1798386718",
+          "description": "At least 21 people were crushed to death and 31 injured as crowds entered a stadium in Cameroon’s capital where a French rapper was set to perform, the office of the country’s prime minister said on Sunday. The 27-year-old artist Tiakola, who is on a regional tour to promote his new album, had not…"
+        }
+      ],
+      "videos": [
+        {
+          "title": "At least 21 killed in Cameroon concert crush | DW News",
+          "url": "https://www.youtube.com/shorts/5TQWr9wyHSE",
+          "video_id": "5TQWr9wyHSE",
+          "channel": "DW News",
+          "published_at": "2026-12-27T21:18:13.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/5TQWr9wyHSE/hqdefault.jpg"
+        },
+        {
+          "title": "At least 21 dead in crowd crush ahead of concert in Cameroon’s capital",
+          "url": "https://www.youtube.com/shorts/-NWFMkd99Tw",
+          "video_id": "-NWFMkd99Tw",
+          "channel": "TRT World",
+          "published_at": "2026-12-27T20:13:34.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/-NWFMkd99Tw/hqdefault.jpg"
+        },
+        {
+          "title": "Stampede kills concertgoers at french rapper Tiakola’s Cameroon show | AJ #shorts",
+          "url": "https://www.youtube.com/shorts/StIXn_oYUjQ",
+          "video_id": "StIXn_oYUjQ",
+          "channel": "Al Jazeera English",
+          "published_at": "2026-12-27T14:49:13.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/StIXn_oYUjQ/hqdefault.jpg"
+        }
+      ],
+      "summary": "At least 21 people died and 31 were injured in a crowd crush as fans gathered at a stadium in Yaoundé for a concert by French rapper Tiakola."
+    },
+    {
+      "id": "topic_65605660d140aec3",
+      "title": "US Lawmakers Warn Trump Against Military Action in Cuba",
+      "headline": "Why have US lawmakers warned Trump over attacking Cuba?",
+      "label": [
+        "lawmakers",
+        "warn",
+        "cuba",
+        "trump",
+        "attack",
+        "military"
+      ],
+      "category": "new",
+      "section": "politics",
+      "theme": "theme_26dc9b57dad37218",
+      "entities": [
+        "US",
+        "Trump",
+        "Cuba",
+        "Lawmakers",
+        "Lawmakers Warn Trump Against"
+      ],
+      "article_count": 18,
+      "source_count": 13,
+      "articles": [
+        {
+          "title": "Why have US lawmakers warned Trump over attacking Cuba?",
+          "url": "https://www.aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "published_at": "2026-12-27T12:13:07.000Z",
+          "description": "Trump's threat draws backlash as lawmakers warn of potential unconstitutional actions without Congress approval."
+        },
+        {
+          "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+          "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+          "source": "NPR Topics: World",
+          "published_at": "2026-12-27T21:12:10.000Z",
+          "description": "The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender. Relations between the U.S. and Cuba have deteriorated due to increased U.S. sanctions and severe energy restrictions that have limited Cuban oil imports."
+        },
+        {
+          "title": "Lawmakers Warn Trump Against Military Action in Cuba",
+          "url": "https://www.nytimes.com/2026/12/27/us/politics/congress-cuba-war.html",
+          "source": "NYT > U.S. > Politics",
+          "published_at": "2026-12-27T21:29:11.000Z",
+          "image": "https://static01.nyt.com/images/2026/12/27/multimedia/27dc-cong-cuba-qlwc/27dc-cong-cuba-qlwc-mediumSquareAt3X.jpg",
+          "description": "As the United States toils to find a way out of its war with Iran, Democrats and some Republicans say Cuba poses no immediate threat."
+        },
+        {
+          "title": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle",
+          "url": "https://www.nbcnews.com/world/cuba/lawmakers-warn-trump-military-action-cuba-warship-planes-florida-rcna616569",
+          "source": "NBC News World News",
+          "published_at": "2026-12-27T10:23:45.000Z",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261216-warship-cuba-ch-0722-7f1bf7.jpg",
+          "description": "Lawmakers have urged President Donald Trump not to launch military action against Cuba, amid a growing show of American military strength including a U.S. warship spotted off the island’s coast and a wave of military aircraft deployed to Florida."
+        },
+        {
+          "title": "US Lawmakers Warn Trump Against Cuba Attack",
+          "url": "https://www.riotimesonline.com/us-lawmakers-warn-trump-against-cuba-attack",
+          "source": "The Rio Times",
+          "published_at": "2026-12-27T04:03:05.000Z",
+          "description": "Senators Moran, Cassidy and Reed and Rep. Himes say no imminent Cuba threat has been shown and Congress must approve force. The post US Lawmakers Warn Trump Against Cuba Attack appeared first on The Rio Times."
+        }
+      ],
+      "videos": [
+        {
+          "title": "‘US pressure on Cuba is causing enormous mental health crisis’",
+          "url": "https://www.youtube.com/shorts/VIb6NJ7U_Zw",
+          "video_id": "VIb6NJ7U_Zw",
+          "channel": "Al Jazeera English",
+          "published_at": "2026-12-27T15:19:43.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/VIb6NJ7U_Zw/hqdefault.jpg"
+        },
+        {
+          "title": "US-Cuba Tensions: US Lawmakers Warns Trump Administration Against Military OPs | WION News",
+          "url": "https://www.youtube.com/watch?v=Ii1CLEcC4NY",
+          "video_id": "Ii1CLEcC4NY",
+          "channel": "WION",
+          "published_at": "2026-12-27T03:46:19.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/Ii1CLEcC4NY/hqdefault.jpg"
+        }
+      ],
+      "summary": "Lawmakers have urged President Donald Trump not to use military force against Cuba, saying no imminent threat has been shown and Congress must approve such action. The warnings come amid increased US military activity near the island."
+    },
+    {
+      "id": "topic_707cb1852cdb83d5",
+      "title": "Israel Strikes Hezbollah Stronghold in Eastern Lebanon",
+      "headline": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
+      "label": [
+        "eastern",
+        "wave",
+        "lebanon",
+        "launches",
+        "israel",
+        "strikes"
+      ],
+      "category": "new",
+      "section": "world",
+      "theme": "theme_ccb54c88dce8423c",
+      "entities": [
+        "Israel",
+        "Lebanon",
+        "Hezbollah",
+        "Reuters",
+        "Bekaa Valley"
+      ],
+      "article_count": 10,
+      "source_count": 10,
+      "articles": [
+        {
+          "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
+          "url": "https://japantoday.com/category/world/israel-launches-wave-of-strikes-on-eastern-lebanon-after-killing-hezbollah-military-commander3",
+          "source": "Japan Today",
+          "published_at": "2026-12-27T21:10:12.000Z",
+          "description": "Israel carried out a series of airstrikes on Sunday in Lebanon's eastern Bekaa region, a Hezbollah stronghold, security officials and witnesses told Reuters, a day after it killed…"
+        },
+        {
+          "title": "Israel launches wave of strikes on eastern Lebanon in escalating attacks on Hezbollah",
+          "url": "https://www.thehindu.com/news/international/israel-launches-wave-of-strikes-on-eastern-lebanon-in-escalating-attacks-on-hezbollah/article71862594.ece",
+          "source": "The Hindu: Latest News today from India and the World, Breaking news, Top Headlines and Trending News Videos.",
+          "published_at": "2026-12-27T15:44:46.000Z",
+          "description": "The strikes mark an escalation in Israeli military action ‌in Lebanon ⁠since Prime Minister Gadi Eisenkot took office earlier this month"
+        },
+        {
+          "title": "Israel launches wave of attacks on eastern Lebanon’s Bekaa Valley",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-launches-wave-of-attacks-on-eastern-lebanons-bekaa-valley",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "published_at": "2026-12-27T11:16:44.000Z",
+          "description": "Video captured the moment Israeli air strikes hit a building in the village of Nabi Chit in eastern Lebanon."
+        }
+      ],
+      "videos": [
+        {
+          "title": "Israel launches new strikes on Hezbollah targets in Lebanon despite ceasefire deal | DW News",
+          "url": "https://www.youtube.com/watch?v=9vrM4k8WF-c",
+          "video_id": "9vrM4k8WF-c",
+          "channel": "DW News",
+          "published_at": "2026-12-27T22:15:20.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/9vrM4k8WF-c/hqdefault.jpg"
+        },
+        {
+          "title": "Israel hits Eastern Lebanon village • FRANCE 24 English",
+          "url": "https://www.youtube.com/watch?v=u5g4iB2monU",
+          "video_id": "u5g4iB2monU",
+          "channel": "FRANCE 24 English",
+          "published_at": "2026-12-27T13:14:52.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/u5g4iB2monU/hqdefault.jpg"
+        },
+        {
+          "title": "Israel launches wave of attacks on eastern Lebanon’s Bekaa Valley",
+          "url": "https://www.youtube.com/shorts/Tq2_06CqhPg",
+          "video_id": "Tq2_06CqhPg",
+          "channel": "Al Jazeera English",
+          "published_at": "2026-12-27T11:16:15.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/Tq2_06CqhPg/hqdefault.jpg"
+        }
+      ],
+      "summary": "Israel carried out a wave of airstrikes in Lebanon’s eastern Bekaa region, a Hezbollah stronghold, following the killing of a Hezbollah military commander."
+    },
+    {
+      "id": "topic_277a2d75e87f9cdd",
+      "title": "João Pedro Scores Hat-Trick as Chelsea Beat Coventry",
+      "headline": "Joao Pedro scores hat-trick as Chelsea win at Coventry",
+      "label": [
+        "joao",
+        "pedro",
+        "trick",
+        "coventry",
+        "chelsea",
+        "alonso"
+      ],
+      "category": "new",
+      "section": "sports",
+      "theme": "theme_90f41ac3e570a1ad",
+      "entities": [
+        "Joao Pedro",
+        "Chelsea",
+        "Coventry",
+        "What Xabi Alonso",
+        "Xabi Alonso"
+      ],
+      "article_count": 19,
+      "source_count": 12,
+      "articles": [
+        {
+          "title": "Joao Pedro scores hat-trick as Chelsea win at Coventry",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cm5y1777qqrpo",
+          "source": "BBC Sport",
+          "published_at": "2026-12-27T21:32:14.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b0f6/live/e3bacd00-020c-11f2-857b-116d6e26972c.jpg",
+          "description": "Joao Pedro's hat-trick fires Chelsea to a deserved win at Coventry to close the gap on the Premier League's top four."
+        },
+        {
+          "title": "Joao Pedro makes history with hat-trick against Coventry",
+          "url": "https://sports.yahoo.com/soccer/articles/joao-pedro-makes-history-hat-164500076.html",
+          "published_at": "2026-12-27T16:45:00.000Z",
+          "description": "Chelsea returned to winning ways in the Premier League on Sunday after securing a 3-1 victory at Coventry City.Joao Pedro marked his return to the Blues’ starting line-up in style, scoring a hat-tri..."
+        },
+        {
+          "title": "What Xabi Alonso said after Joao Pedro’s hat-trick on injury return helped Chelsea beat Coventry",
+          "url": "https://www.legit.ng/sports/football/1748878-xabi-alonso-speaks-joao-pedros-hat-trick-injury-return-helps-chelsea-beat-coventry",
+          "source": "Legit.ng",
+          "published_at": "2026-12-27T17:12:34.000Z",
+          "description": "João Pedro scored a hat-trick on his Chelsea return against Coventry City as Xabi Alonso praised him as one of the world's best strikers and gave a knee update."
+        },
+        {
+          "title": "EPL: Xabi Alonso reveals Joao Pedro injury worry after hat-trick against Coventry",
+          "url": "https://dailypost.ng/2026/12/27/epl-xabi-alonso-reveals-joao-pedro-injury-worry-after-hat-trick-against-coventry",
+          "source": "Daily Post Nigeria",
+          "published_at": "2026-12-27T17:04:26.000Z",
+          "description": "Chelsea manager, Xabi Alonso, has said that Joao Pedro felt a little discomfort in his knee during the 3-1 win over Coventry City on Sunday. Pedro scored all the three goals as the Blues returned to winning ways in the Premier League. However, his day ended on a sour note, as he limped off during […"
+        },
+        {
+          "title": "João Pedro fires hat-trick as Chelsea sweep aside Coventry",
+          "url": "https://www.thejournal.ie/chelsea-coventry-2-7269746-dec2026",
+          "source": "TheJournal.ie",
+          "published_at": "2026-12-27T16:12:21.000Z",
+          "description": "The first of the Brazilian’s three goals came after just seven minutes."
+        }
+      ],
+      "summary": "João Pedro scored all three goals in Chelsea’s 3-1 win over Coventry City. The striker returned to the starting lineup, though Chelsea manager Xabi Alonso said he felt some knee discomfort."
+    },
+    {
+      "id": "topic_42e0b2a3eabc05da",
+      "title": "Dominican Republic Seizes Diesel Shipment Bound for Cuba",
+      "headline": "Dominican Republic seizes 70,000 gallons of diesel from ship headed to Cuba - AP News",
+      "label": [
+        "republic",
+        "dominican",
+        "seizes",
+        "diesel",
+        "cuba",
+        "bound"
+      ],
+      "category": "new",
+      "section": "world",
+      "theme": "theme_de3522b214008a6b",
+      "entities": [
+        "Dominican Republic",
+        "Cuba",
+        "AP News",
+        "WANE",
+        "Dominican Republic Seizes"
+      ],
+      "article_count": 10,
+      "source_count": 7,
+      "articles": [
+        {
+          "title": "Dominican Republic seizes 70,000 gallons of diesel from ship headed to Cuba",
+          "url": "https://news.google.com/rss/articles/cbminafbvv95cuxndjvotg85awdqt3vdd25za29mz3fczutvt2rfqjrhbfrxm1hnywu1r0rxvnrdvdfwcff5murisutbegz1v2peujnkrvluwwpgcvljazdzwnntqmfed3utau9gy1zdavk1mkfnvwhfd2r1svhnaxd2vniycepkz3dta3kwugf6alpnuzdaltb3vupgdwhlv29prkfluke",
+          "source": "Top stories - Google News",
+          "published_at": "2026-12-27T16:29:10.000Z",
+          "description": "Dominican Republic seizes 70,000 gallons of diesel from ship headed to Cuba AP NewsSee more headlines & perspectives on Google News"
+        },
+        {
+          "title": "Dominican Republic Seizes 70,000 Gallons of Diesel Bound for Cuba",
+          "url": "https://internewscast.com/news/us/dominican-republic-seizes-70000-gallons-of-diesel-bound-for-cuba",
+          "source": "Internewscast",
+          "published_at": "2026-12-27T21:20:24.000Z",
+          "description": "Internewscast Internewscast BOGOTA, Colombia — Dominican Republic authorities seized about 70,000 gallons of diesel… This Post: Dominican Republic Seizes 70,000 Gallons of Diesel Bound for Cuba first appeared on Internewscast"
+        },
+        {
+          "title": "Dominican Republic seizes diesel from Cuba-bound ship",
+          "url": "https://globalnation.inquirer.net/354003/dominican-republic-seizes-diesel-from-cuba-bound-ship",
+          "source": "INQUIRER.net",
+          "published_at": "2026-12-27T10:30:57.000Z",
+          "image": "https://globalnation.inquirer.net/files/2026/12/US-pressure-on-Cuba-has-grown-significantly-under-Trump-Image_-Julia-Demaree-Nikhinson_AP-Photo_picture-alliance-620x271.png",
+          "description": "BOGOTÁ, Colombia — Authorities in the Dominican Republic on Saturday seized 70,000 gallons of diesel from a ship headed to Cuba, as the Trump administration steps up a pressure campaign against the island’s communist government that has fueled speculation about a possible US military intervention.…"
+        },
+        {
+          "title": "Dominican Republic seizes 70,000 gallons of diesel from ship headed to Cuba (Associated Press)",
+          "url": "https://www.memeorandum.com/261226/p44",
+          "source": "memeorandum",
+          "published_at": "2026-12-27T02:05:00.000Z",
+          "description": "Associated Press: Dominican Republic seizes 70,000 gallons of diesel from ship headed to Cuba — BOGOTA, Colombia — Authorities in the Dominican Republic on Saturday seized 70,000 gallons of diesel from a ship headed to Cuba, as the Trump administration steps up a pressure campaign against the islan…"
+        },
+        {
+          "title": "Dominican Republic seizes Cuba-bound fuel shipment",
+          "url": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "published_at": "2026-12-27T00:00:02.000Z",
+          "description": "Dominican authorities confiscate diesel from Comoros-flagged vessel with help from two US government agencies."
+        }
+      ],
+      "summary": "Authorities in the Dominican Republic seized about 70,000 gallons of diesel from a ship headed to Cuba. The seizure involved assistance from two US government agencies, according to one report."
+    },
+    {
+      "id": "topic_e42a3a22902551a",
+      "title": "AI-Enabled Cyberattacks Target More Than 50 Chinese Payment Firms",
+      "headline": "AI-powered hack hits over 50 Chinese payment firms",
+      "label": [
+        "payment",
+        "firms",
+        "chinese",
+        "powered",
+        "ai",
+        "hack"
+      ],
+      "category": "new",
+      "section": "technology",
+      "theme": "theme_857a2723f645d759",
+      "entities": [
+        "AI",
+        "Chinese",
+        "Caixin",
+        "Reuters",
+        "Powered Cyberattacks Hit More"
+      ],
+      "article_count": 7,
+      "source_count": 7,
+      "articles": [
+        {
+          "title": "AI-powered hack hits over 50 Chinese payment firms",
+          "url": "https://www.thehindubusinessline.com/info-tech/ai-powered-hack-hits-over-50-chinese-payment-firms/article71861368.ece",
+          "source": "Business News Today: Latest Business News, Finance News",
+          "published_at": "2026-12-27T06:18:46.000Z",
+          "description": "Attackers altered code and ordered bank transfers; at least one ​company lost several million yuan"
+        },
+        {
+          "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
+          "url": "https://bworldonline.com/world/2026/12/27/803295/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports",
+          "source": "BusinessWorld Online",
+          "published_at": "2026-12-27T10:00:56.000Z",
+          "description": "BEIJING — Hackers using artificial intelligence (AI) breached settlement accounts at more than 50 third-party payment firms in…"
+        },
+        {
+          "title": "AI-Powered Cyberattacks Hit More Than 50 Chinese Payment Firms",
+          "url": "https://securityaffairs.com/206545/hacking/ai-powered-cyberattacks-hit-more-than-50-chinese-payment-firms.html",
+          "source": "Security Affairs",
+          "published_at": "2026-12-27T00:02:40.000Z",
+          "description": "AI-driven attacks hit over 50 Chinese payment firms, exploiting ERP and office systems to manipulate transfers and steal millions of yuan. More than 50 payment companies in China have been hit by AI-driven attacks. Some lost millions of yuan. Financial news outlet Caixin reported the attacks on Dec…"
+        },
+        {
+          "title": "More than 50 Chinese payment firms targeted by hackers using AI tools",
+          "url": "https://siliconangle.com/2026/12/27/more-than-50-chinese-payment-firms-targeted-by-hackers-using-ai-tools",
+          "source": "Security - SiliconANGLE",
+          "published_at": "2026-12-27T23:02:21.000Z",
+          "description": "Hackers using artificial intelligence tools have targeted settlement accounts linked to more than 50 third-party payment firms in China in a series of attacks that have seen at least one company lose several million yuan, according to a report Saturday from Chinese financial news outlet Caixin. The…"
+        }
+      ],
+      "summary": "Hackers using AI tools targeted settlement accounts at more than 50 third-party payment firms in China. At least one company lost several million yuan after attackers altered code and ordered transfers."
+    },
+    {
+      "id": "topic_b5f707f8c932645e",
+      "title": "Serbia Votes in Presidential Election Amid Factory Blast Probe",
+      "headline": "Serbia votes in presidential election in wake of deadly factory blasts",
+      "label": [
+        "factory",
+        "blasts",
+        "serbia",
+        "deadly",
+        "presidential",
+        "votes"
+      ],
+      "category": "new",
+      "section": "politics",
+      "theme": "theme_a49e9b096b8f7021",
+      "entities": [
+        "Serbia",
+        "AP News",
+        "NPR",
+        "Polls",
+        "CNN"
+      ],
+      "article_count": 10,
+      "source_count": 8,
+      "articles": [
+        {
+          "title": "Serbia votes in presidential election in wake of deadly factory blasts",
+          "url": "https://globalnation.inquirer.net/354000/serbia-votes-in-presidential-election-in-wake-of-deadly-factory-blasts",
+          "source": "INQUIRER.net",
+          "published_at": "2026-12-27T10:13:42.000Z",
+          "image": "https://globalnation.inquirer.net/files/2026/12/RadomirSaicic-27Dec2026-620x398.jpg",
+          "description": "BELGRADE, Serbia — Voting was underway in Serbia’s presidential election Sunday, which is expected to hand another victory to a student movement as authorities probe deadly blasts at an explosives factory that triggered speculation about possible Russian sabotage. Successive explosions on Dec. 12 a…"
+        },
+        {
+          "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
+          "url": "https://news.google.com/rss/articles/cbmipgfbvv95cuxos0tgejbunmvvt3jsmljjvxphcnbyemflyxhby2ffmthiwjffcuhbmi1kyjjhuvpct0k4n2uycddxbnncsg5kcjrjbemweffmmng0vknmelzux25ezgutd195bwtrvzcxse9hs3zzovbdmu1onfixn3hbtxfbulzzwkpam0tox0k5wdbprzdrruhzqvrjohdfbmjfdnndb3f6q0k1nzlr",
+          "source": "Top stories - Google News",
+          "published_at": "2026-12-27T06:03:00.000Z",
+          "description": "Serbia votes in presidential election in the wake of deadly factory blasts AP NewsSee more headlines & perspectives on Google News"
+        },
+        {
+          "title": "Serbia heads to presidential polls in shadow of deadly factory blasts",
+          "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "published_at": "2026-12-27T03:55:34.000Z",
+          "description": "Student-backed candidate leads Serbia’s presidential race after deadly factory blasts disrupted campaigning."
+        },
+        {
+          "title": "Serbia votes for president in shadow of factory blasts",
+          "url": "https://www.dw.com/en/serbia-votes-for-president-in-shadow-of-factory-blasts/a-80299723",
+          "source": "Deutsche Welle",
+          "published_at": "2026-12-27T09:46:00.000Z",
+          "description": "Radomir Saicic, a prominent figure in the student protest movement, is widely seen as the frontrunner for the presidency."
+        },
+        {
+          "title": "Polls open in Serbian presidential vote after deadly factory blasts overshadow campaign",
+          "url": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign",
+          "source": "France 24 - International breaking news, top stories and headlines",
+          "published_at": "2026-12-27T07:54:49.000Z",
+          "description": "Polls opened on Sunday in Serbia for a presidential election with a student-led movement seeking to cement its historic October electoral victory over the long-ruling nationalist party. The presidential race has seen little visible campaigning since the deadly blasts on December 12 in town of Baric…"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Serbian Presidential Election | Serbia Votes For New President After Aleksandar Vucic's Ouster",
+          "url": "https://www.youtube.com/watch?v=nXXVSPnWNx0",
+          "video_id": "nXXVSPnWNx0",
+          "channel": "NDTV",
+          "published_at": "2026-12-27T22:30:07.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/nXXVSPnWNx0/hqdefault.jpg"
+        },
+        {
+          "title": "Polls in Serbia close as vote wraps up • FRANCE 24 English",
+          "url": "https://www.youtube.com/watch?v=amJnrFAOBDE",
+          "video_id": "amJnrFAOBDE",
+          "channel": "FRANCE 24 English",
+          "published_at": "2026-12-27T19:13:31.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/amJnrFAOBDE/hqdefault.jpg"
+        },
+        {
+          "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
+          "url": "https://www.youtube.com/watch?v=ZUxTp5-UdKc",
+          "video_id": "ZUxTp5-UdKc",
+          "channel": "Associated Press",
+          "published_at": "2026-12-27T13:18:26.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/ZUxTp5-UdKc/hqdefault.jpg"
+        }
+      ],
+      "summary": "Serbians voted in a presidential election as authorities investigated deadly factory blasts. The election campaign was overshadowed by the blasts, and a student-backed candidate was reported to be leading."
+    },
+    {
+      "id": "topic_bd2ef6e1fe751ac9",
+      "title": "Police Respond to Reports of Gunfire at New Jersey Mall",
+      "headline": "Chaos at NJ’s American Dream Mall After Possible Shooting Report",
+      "label": [
+        "mall",
+        "american",
+        "dream",
+        "nj",
+        "shooting",
+        "chaos"
+      ],
+      "category": "new",
+      "section": "world",
+      "theme": "theme_26f5f587673d1e84",
+      "entities": [
+        "Chaos",
+        "NJ",
+        "American Dream Mall After",
+        "Possible Shooting Report",
+        "American Dream Mall"
+      ],
+      "article_count": 9,
+      "source_count": 5,
+      "articles": [
+        {
+          "title": "Chaos at NJ’s American Dream Mall After Possible Shooting Report",
+          "url": "https://internewscast.com/news/chaos-at-njs-american-dream-mall-after-possible-shooting-report",
+          "source": "Internewscast",
+          "published_at": "2026-12-27T06:38:29.000Z",
+          "description": "Internewscast Internewscast Gunfire erupted at New Jersey’s American Dream Mall the day after Christmas,… This Post: Chaos at NJ’s American Dream Mall After Possible Shooting Report first appeared on Internewscast"
+        },
+        {
+          "title": "Chaos erupts as possible shooting reported at American Dream Mall in NJ",
+          "url": "https://nypost.com/2026/12/26/us-news/chaos-erupts-as-possible-shooting-reported-at-american-dream-mall-in-nj",
+          "source": "US News – Latest Breaking Headlines, Photos & Videos | New York Post",
+          "published_at": "2026-12-27T02:42:15.000Z",
+          "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F153119643.jpg?w%3D1024",
+          "description": "Chaos ensued at American Dream Mall in New Jersey as police surrounded the area as reports surfaced of a possible shooting."
+        },
+        {
+          "title": "American Dream mall swarmed by police amid shooting reports - Yahoo",
+          "url": "https://news.google.com/rss/articles/cbmikgfbvv95cuxnenbdx0xvrnnymdvzmnbxrwxhzjzwsvllmgnub243cejldmzhsjhhuvprodrna0frskvpshhkvxp6z3prec01swm5wgrym1riry1my2xkofe3cgzqyudosji5wlpyls1naknllvy0qxduswzncfhutedcmzj0vdzcqmm3stlqynffyvrtnvztv1zwqq",
+          "source": "www.hongkongnews.net latest rss headlines",
+          "published_at": "2026-12-27T09:04:58.000Z"
+        },
+        {
+          "title": "Police hunt for 3 masked men after shots fired inside American Dream Mall",
+          "url": "https://timesofindia.indiatimes.com/world/us/new-jersey-shooting-police-hunt-for-3-masked-men-after-shots-fired-inside-american-dream-mall/articleshow/137083935.cms",
+          "source": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
+          "published_at": "2026-12-27T14:33:22.000Z"
+        },
+        {
+          "title": "‘Pure chaos’ at American Dream mall in NJ after gunfire sends Boxing Day shoppers fleeing",
+          "url": "https://news.google.com/rss/articles/cbmitwfbvv95cuxnwfpvaddcbfhsu0vmb3nacdj1ukdzalzzdnixelu5oglacjhzefzsefytsuttuzg4vs02lxzduzztwu9hn2jbchpkm2xadwrhzkpjegpiq1zkdum3m090d1njwfi5te5edlp1bgnwcutrblpcbhzesmdlwfd1mxrjrmzpetlws1n3vnvqcurwag1xqwu1nlvltgdwrtzqs1b6ys1wbg5hsjjiqzznzjhioxlgeulncek",
+          "source": "Top stories - Google News",
+          "published_at": "2026-12-27T16:06:00.000Z",
+          "description": "‘Pure chaos’ at American Dream mall in NJ after gunfire sends Boxing Day shoppers fleeing Gothamist American Dream Mall shooting in East Rutherford, NJ ABC7 New York One of nation’s largest malls gets a scare when gunfire sends visitors scurrying for cover AP News Manhunt underway following shootin…"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Shoppers TAKE COVER at American Dream Mall as shots ring out",
+          "url": "https://www.youtube.com/shorts/8sbdsSZCtlE",
+          "video_id": "8sbdsSZCtlE",
+          "channel": "Fox News",
+          "published_at": "2026-12-27T17:00:18.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/8sbdsSZCtlE/hqdefault.jpg"
+        },
+        {
+          "title": "Crowds flee gunfire inside N.J.’s American Dream Mall",
+          "url": "https://www.youtube.com/shorts/bpGWbmPmxUw",
+          "video_id": "bpGWbmPmxUw",
+          "channel": "NBC News",
+          "published_at": "2026-12-27T16:07:38.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/bpGWbmPmxUw/hqdefault.jpg"
+        },
+        {
+          "title": "Panic inside New Jersey shopping mall amid reports of active shooter | AJ #shorts",
+          "url": "https://www.youtube.com/shorts/onzZ7kw8Wgw",
+          "video_id": "onzZ7kw8Wgw",
+          "channel": "Al Jazeera English",
+          "published_at": "2026-12-27T06:02:07.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/onzZ7kw8Wgw/hqdefault.jpg"
+        }
+      ],
+      "summary": "Reports of shots fired at the American Dream Mall in New Jersey prompted a police response and sent shoppers fleeing. Police were reported to be searching for three masked men."
+    },
+    {
+      "id": "topic_7eca0747dfc63a2f",
+      "title": "Teddy Riner Holds First Presidential Campaign Rally in Guadeloupe",
+      "headline": "DIRECT. Présidentielle 2027 : Teddy Riner défend la légitimité de sa candidature au cours d'un premier meeting de campagne en Guadeloupe",
+      "label": [
+        "riner",
+        "teddy",
+        "guadeloupe",
+        "meeting",
+        "campagne",
+        "présidentielle"
+      ],
+      "category": "new",
+      "section": "politics",
+      "theme": "theme_dee321e69950f034",
+      "entities": [
+        "DIRECT",
+        "Pr",
+        "Teddy Riner",
+        "Guadeloupe",
+        "Je"
+      ],
+      "article_count": 7,
+      "source_count": 6,
+      "articles": [
+        {
+          "title": "DIRECT. Présidentielle 2027 : Teddy Riner défend la légitimité de sa candidature au cours d'un premier meeting de campagne en Guadeloupe",
+          "url": "https://www.ladepeche.fr/2026/12/27/direct-presidentielle-2027-teddy-riner-defend-la-legitimite-de-sa-candidature-au-cours-dun-premier-meeting-de-campagne-en-guadeloupe-13720915.php",
+          "source": "La Dépêche du Midi : actualités et info en direct de la région Occitanie et des environs - ladepeche.fr",
+          "published_at": "2026-12-27T06:24:12.000Z",
+          "image": "https://images.ladepeche.fr/api/v1/images/view/6b30a9b31313c3867e02022c/standard/image.jpg?v=1",
+          "description": "Suivez les derniers échos de la campagne de la présidentielle 2027, en direct toute la journée sur ladepeche.fr, ce dimanche 27 décembre 2026."
+        },
+        {
+          "title": "Présidentielle 2027 : Teddy Riner en Guadeloupe pour relancer sa campagne",
+          "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/27/presidentielle-2027-teddy-riner-en-guadeloupe-pour-relancer-sa-campagne_6825757_6205049.html",
+          "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "published_at": "2026-12-27T05:55:29.000Z",
+          "description": "Le candidat à l’Elysée a tenu son premier meeting de campagne dans son archipel natal, samedi soir, où il espère récolter de nombreux parrainages."
+        },
+        {
+          "title": "Présidentielle 2027 : en Guadeloupe, Teddy Riner a tenu son premier meeting et défendu sa candidature malgré les critiques",
+          "url": "https://www.ouest-france.fr/elections/presidentielle/leau-est-un-bien-public-letat-doit-prendre-ses-responsabilites-teddy-riner-a-tenu-son-premier-meeting-de-campagne-en-guadeloupe-81a1cc86-01df-11f2-a58a-82dd8596aa49",
+          "source": "Ouest France.fr - L'actualité en direct, en continu et en images",
+          "published_at": "2026-12-27T15:07:55.000Z",
+          "image": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNDg1ZDU3ZWZiZjNhZTY0NzU4M2U2MDc0NTBiZjVmNTM?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=2c1c68083eb643f5a652a59b5ffe5355f902a3fbedd6635adabe55cded99825c",
+          "description": "Le judoka, candidat à la présidence de la République, a tenu son premier meeting de campagne dans la nuit du 26 au 27 décembre 2026 (heure de Paris) devant environ 400 personnes, aux Abymes, en Guadeloupe. Il a fait de la crise de l’eau sa priorité pour les territoires ultramarins."
+        },
+        {
+          "title": "Teddy Riner, en meeting en Guadeloupe, se défend des critiques et revient sur « le monde il est méchant »",
+          "url": "https://www.nouvelobs.com/politique/20261227.obs316436/teddy-riner-en-meeting-en-guadeloupe-se-defend-des-critiques-et-revient-sur-le-monde-il-est-mechant.html",
+          "source": "Le Nouvel Obs",
+          "published_at": "2026-12-27T08:35:10.000Z",
+          "description": "Le judoka candidat à la présidentielle a tenu son premier meeting dans son île natale."
+        },
+        {
+          "title": "Teddy Riner a organisé son premier meeting de campagne, voici ce qu’il faut en retenir",
+          "url": "https://www.huffingtonpost.fr/politique/video/teddy-riner-a-organise-son-premier-meeting-de-campagne-voici-ce-qu-il-faut-en-retenir_378974.html",
+          "source": "Le HuffPost : actualités et infos décalées en continu, en France et dans le monde",
+          "published_at": "2026-12-27T06:50:30.000Z",
+          "description": "Alors que sa campagne présidentielle vire au cauchemar, le quintuple champion olympique est en déplacement aux Antilles."
+        }
+      ],
+      "summary": "French presidential candidate Teddy Riner held his first campaign rally in Guadeloupe, his home archipelago, and defended his candidacy amid criticism. Reports said about 400 people attended."
+    },
+    {
+      "id": "topic_96a3e8fca69b83eb",
+      "title": "Uday Saharan Sets Vijay Hazare Record With 18 Sixes",
+      "headline": "Uday Saharan smashes most sixes in an innings in Vijay Hazare Trophy",
+      "label": [
+        "vijay",
+        "hazare",
+        "trophy",
+        "uday",
+        "saharan",
+        "sixes"
+      ],
+      "category": "new",
+      "section": "sports",
+      "theme": "theme_68c9c9d163aeab2e",
+      "entities": [
+        "Uday Saharan",
+        "Vijay Hazare Trophy",
+        "Uday Saharan Smashes",
+        "Sixes As Punjab Crush",
+        "Goa In Vijay Hazare"
+      ],
+      "article_count": 10,
+      "source_count": 7,
+      "articles": [
+        {
+          "title": "Uday Saharan smashes most sixes in an innings in Vijay Hazare Trophy",
+          "url": "https://www.cricinfo.com/ci/content/story/1568549.html",
+          "source": "Cricket news from Cricinfo.com",
+          "published_at": "2026-12-27T15:39:42.000Z",
+          "description": "The Punjab captain hit 18 sixes in his 196 off 107 balls against Goa, breaking Sameer Rizvi's record from earlier in the tournament"
+        },
+        {
+          "title": "Uday Saharan Smashes 196 With 18 Sixes As Punjab Crush Goa In Vijay Hazare Trophy",
+          "url": "https://sports.ndtv.com/cricket/uday-saharan-smashes-196-with-18-sixes-as-punjab-crush-goa-in-vijay-hazare-trophy-12518449",
+          "source": "NDTV News Search Records Found 1000",
+          "published_at": "2026-12-27T15:17:39.000Z",
+          "description": "Exceptional performances from Uday Saharan, Nikin Jose, Prasidh Krishna, Aman Khan, and Lakshya Raichandani were among the highlights from the latest round of Vijay Hazare Trophy fixtures on Sunday."
+        },
+        {
+          "title": "Vijay Hazare Trophy: Hyderabad clinches a thriller in Super Over",
+          "url": "https://www.thehindu.com/sport/cricket/hyderabad-clinches-a-thriller-in-super-over/article71862276.ece",
+          "source": "The Hindu: Latest News today from India and the World, Breaking news, Top Headlines and Trending News Videos.",
+          "published_at": "2026-12-27T14:16:54.000Z",
+          "description": "Abhirath and Aman help the southern side draw level at 388 against Jharkhand; Gujarat, powered by Aarya’s ton, hands Mumbai its first loss"
+        },
+        {
+          "title": "New LSG recruit breaks Vijay Hazare Trophy record with whirlwind 196 off 107",
+          "url": "https://www.wisden.com/series/vijay-hazare-trophy-2026-27/cricket-news/lsg-recruit-uday-saharan-breaks-vijay-hazare-trophy-record-with-whirlwind-196-off-107",
+          "source": "Cricket News: Stories, Features, Interviews, Opinion, Reports | Wisden",
+          "published_at": "2026-12-27T11:10:00.000Z",
+          "image": "https://www.wisden.com/static-assets/waf-images/4e/fa/2e/0/SUi7byfTUx.png",
+          "description": "Uday Saharan smashed a stunning 196 off 107 balls against Goa in the Vijay Hazare Trophy at the Narendra Modi Stadium in Ahmedabad on Sunday, December 27."
+        },
+        {
+          "title": "LSG's ₹6.40 Cr Bet Explodes! Uday Saharan Smashes Record 18 Sixes In Vijay Hazare Trophy",
+          "url": "https://www.freepressjournal.in/sports/lsgs-640-cr-bet-explodes-uday-saharan-smashes-record-18-sixes-in-vijay-hazare-trophy",
+          "source": "Free Press Journal",
+          "published_at": "2026-12-27T09:30:29.000Z",
+          "image": "https://media.assettype.com/freepressjournal/2026-12-27/s1n8p14h/Uday-Saharan.jpg"
+        }
+      ],
+      "summary": "Punjab captain Uday Saharan hit a record 18 sixes while scoring 196 off 107 balls against Goa in the Vijay Hazare Trophy."
+    },
+    {
+      "id": "topic_1faa77f8b6a647f",
+      "title": "Trump Warns Chip Export Controls Could Prompt Chinese Attack on Taiwan",
+      "headline": "White House Warns Chip Bill Makes Chinese Attack on Taiwan ‘Inevitable’",
+      "label": [
+        "taiwan",
+        "inevitable",
+        "chinese",
+        "chip",
+        "bill",
+        "warns"
+      ],
+      "category": "new",
+      "section": "politics",
+      "theme": "theme_599ec8b2dba3500a",
+      "entities": [
+        "White House Warns Chip",
+        "Bill Makes Chinese Attack",
+        "Taiwan",
+        "Inevitable",
+        "Trump Warns Chinese Invasion"
+      ],
+      "article_count": 10,
+      "source_count": 8,
+      "articles": [
+        {
+          "title": "White House Warns Chip Bill Makes Chinese Attack on Taiwan ‘Inevitable’",
+          "url": "https://www.theinformation.com/briefings/white-house-warns-chip-bill-makes-chinese-attack-taiwan-inevitable",
+          "source": "The Information",
+          "published_at": "2026-12-27T20:42:41.000Z",
+          "description": "The White House is warning Republican lawmakers that the chip export-control bill Congress passed unanimously makes a Chinese attack on Taiwan “inevitable,” Axios reported Sunday. A text message sent on President Trump’s behalf over the holidays called for an emergency meeting with House and ..."
+        },
+        {
+          "title": "Trump Warns Chinese Invasion of Taiwan ‘Inevitable’ After Congress Passes Chip Bill",
+          "url": "https://news.google.com/rss/articles/cbmivwfbvv95cuxorejrnhrtrfutzljpoui0yuxttzfau1rurkgxqtmzvuhqrli3mjjzxzaxy2xqvdntoufwalzwowdvr2nrqm5zbmhwew5fnjzglthhywpud29cvwfmufnss21hsuvhnmq3cw1snue4s01valcyzzhnwudqzwxtamzyunjtwgfqmutrblfcoxjwcxjuv1zznlz4cfdxvewwv2nsttrqsgvyoezytu1zwk1vz2x4uloyovj4mfu4dvpqvq",
+          "source": "Top stories - Google News",
+          "published_at": "2026-12-27T22:25:00.000Z",
+          "description": "Trump Warns Chinese Invasion of Taiwan ‘Inevitable’ After Congress Passes Chip Bill WSJ Trump Says He Will Not Sign A.I. Chip Bill The New York Times Trump says he will let export-control bill become law without his signature CNBC Congress Unanimously Passes Sweeping China Chip Crackdown, Drawing E…"
+        },
+        {
+          "title": "Exclusive: White House warns chip bill makes Chinese attack on Taiwan \"inevitable\" (Alex Isenstadt/Axios)",
+          "url": "https://www.memeorandum.com/261227/p34",
+          "source": "memeorandum",
+          "published_at": "2026-12-27T19:35:00.000Z",
+          "description": "Alex Isenstadt / Axios: Exclusive: White House warns chip bill makes Chinese attack on Taiwan “inevitable” — The White House is warning Republican members of Congress that legislation restricting chip exports makes a Chinese attack on Taiwan “inevitable,” multiple people familiar with the message t…"
+        },
+        {
+          "title": "Trump Warns Chinese Invasion of Taiwan ‘Inevitable’",
+          "url": "https://politicalwire.com/2026/12/27/trump-warns-chinese-invasion-of-taiwan-inevitable",
+          "source": "Political Wire",
+          "published_at": "2026-12-27T21:57:00.000Z",
+          "description": "“President Trump told a small group of lawmakers that Taiwan isn’t a sovereign nation and warned that Congress’s new legislation restricting chip exports could make an eventual Chinese attack on the island ‘inevitable’ and potentially trigger World War III,” the Wall Street Journal reports. “On Sun…"
+        },
+        {
+          "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+          "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable",
+          "source": "TechCrunch",
+          "published_at": "2026-12-27T22:15:00.000Z",
+          "description": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\""
+        }
+      ],
+      "summary": "Reports say President Donald Trump warned Republican lawmakers that new chip export controls could make a Chinese attack on Taiwan inevitable. Congress passed the bill unanimously, and Trump reportedly said he would not sign it."
+    },
+    {
+      "id": "topic_aa9154b8dd6b252",
+      "title": "Japan Names AI Job-Loss Slang Its Word of the Year",
+      "headline": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "label": [
+        "word",
+        "year",
+        "job",
+        "japan",
+        "term",
+        "gyurareru"
+      ],
+      "category": "new",
+      "section": "culture",
+      "theme": "theme_e6a50f7ea1251ae8",
+      "entities": [
+        "Japan",
+        "AI",
+        "Word",
+        "Year Says About Us",
+        "Gyurareru"
+      ],
+      "article_count": 5,
+      "source_count": 5,
+      "articles": [
+        {
+          "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+          "url": "https://www.nippon.com/en/articles/-/58275",
+          "source": "Hacker News",
+          "published_at": "2026-12-27T09:16:39.000Z",
+          "description": "Comments"
+        },
+        {
+          "title": "What the Word of the Year Says About Us",
+          "url": "https://www.newyorker.com/magazine/2027/01/04/what-the-word-of-the-year-says-about-us",
+          "source": "Everything",
+          "published_at": "2026-12-27T11:00:00.000Z",
+          "description": "The real omnipresence of “agency”—Merriam-Webster’s pick for 2026—comes from our fear that soon nobody will have any."
+        },
+        {
+          "title": "Japan's term for losing your job to AI just got voted word of the year",
+          "url": "https://www.techradar.com/ai-platforms-assistants/japan-has-a-term-for-losing-your-job-to-ai-and-dictionary-editors-just-voted-it-word-of-the-year",
+          "source": "Latest from TechRadar",
+          "published_at": "2026-12-27T11:30:00.000Z",
+          "image": "https://cdn.mos.cms.futurecdn.net/xgrQYxiRwHvpBYeXdMZjo5-1920-80.jpg",
+          "description": "The term 'gyurareru' means to be replaced by AI at work, and it's something that's on the minds of many of us."
+        },
+        {
+          "title": "A slang term meaning AI took my job is word of the year in Japan",
+          "url": "https://mashable.com/tech/gyurareru-japan-word-of-the-year-2026",
+          "source": "Mashable",
+          "published_at": "2026-12-27T20:15:03.000Z",
+          "description": "Japan's word of the year is a slang term meaning \"losing my job to AI.\""
+        },
+        {
+          "title": "Japan’s word of the year is slang for someone who lost their job because of AI — ‘Gyurareru’ recognized by country’s largest dictionary, we hope no readers get gyurareru’d in 2027",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/japans-word-of-the-year-is-slang-for-someone-who-lost-their-job-because-of-ai-gyurareru-recognized-by-countrys-largest-dictionary-we-hope-no-readers-get-gyurarerud-in-2027",
+          "source": "Latest from Tom's Hardware",
+          "published_at": "2026-12-27T16:05:00.000Z",
+          "image": "https://cdn.mos.cms.futurecdn.net/BYYuYX8FEmhmgPjB48MMSZ-1920-80.jpg",
+          "description": "Japan’s word of the year 2026 is 'gyurareru,' internet slang that describes a person who has been made redundant by AI."
+        }
+      ],
+      "summary": "Japan’s word of the year is “gyurareru,” slang for being replaced by AI at work. The term was recognized by the country’s largest dictionary, according to reports."
+    },
+    {
+      "id": "topic_67ec19bd40f04998",
+      "title": "Amazon, Google and Infosys Lead H-1B Visa Approvals",
+      "headline": "Amazon, Google, Infosys get most H-1B visa approvals in FY 2026: report",
+      "label": [
+        "infosys",
+        "1b",
+        "approvals",
+        "amazon",
+        "google",
+        "visa"
+      ],
+      "category": "new",
+      "section": "business",
+      "theme": "theme_bb4005e26635b2ff",
+      "entities": [
+        "Amazon",
+        "Google",
+        "Infosys",
+        "FY",
+        "NFAP"
+      ],
+      "article_count": 4,
+      "source_count": 4,
+      "articles": [
+        {
+          "title": "Amazon, Google, Infosys get most H-1B visa approvals in FY 2026: report",
+          "url": "https://www.thehindu.com/news/international/amazon-google-infosys-get-most-h-1b-visa-approvals-in-fy-2026-report/article71861311.ece",
+          "source": "The Hindu: Latest News today from India and the World, Breaking news, Top Headlines and Trending News Videos.",
+          "published_at": "2026-12-27T04:56:10.000Z",
+          "description": "H-1B visas allow American employers to hire foreign workers for specialised jobs, including software engineering, scientific research and other positions requiring advanced expertise"
+        },
+        {
+          "title": "Amazon, Google, Infosys get most H-1B visa approvals in FY 2026: NFAP",
+          "url": "https://www.thehindubusinessline.com/info-tech/amazon-google-infosys-get-most-h-1b-visa-approvals-in-fy-2026-nfap/article71861298.ece",
+          "source": "Business News Today: Latest Business News, Finance News",
+          "published_at": "2026-12-27T04:43:02.000Z",
+          "description": "In fiscal year 2025, the denial rates for initial and continuing employment categories were 2.8% and 1.9%, respectively"
+        },
+        {
+          "title": "Amazon, Google, Infosys Got Most H-1B Visa Approvals In Fiscal Year 2026: Report",
+          "url": "https://www.ndtv.com/world-news/amazon-google-infosys-got-most-h-1b-visa-approvals-in-fiscal-year-2026-report-12516803",
+          "source": "NDTV News Search Records Found 1000",
+          "published_at": "2026-12-27T08:57:16.000Z",
+          "description": "H-1B visas allow American employers to hire foreign workers for specialised jobs, including software engineering, scientific research and other positions."
+        },
+        {
+          "title": "Amazon, Google, Infosys lead H-1B approvals; Microsoft sees sharp decline in 2026",
+          "url": "https://www.indiatoday.in/world/us-news/story/amazon-google-infosys-lead-h-1b-approvals-microsoft-and-meta-see-sharp-declines-in-fy-2026-3069727-2026-12-28",
+          "source": "India Today | Latest Stories",
+          "published_at": "2026-12-27T18:51:05.000Z",
+          "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/h-1b-visa-274733163-16x9_0.png?VersionId=3JRyDmz73cGSX_p1wFbA76qSx55vRPMl",
+          "description": "Amazon Google Infosys lead HB approvals Microsoft sees sharp decline in"
+        }
+      ],
+      "summary": "Reports on fiscal year 2026 H-1B visa approvals named Amazon, Google and Infosys among the companies receiving the most approvals. The visas allow US employers to hire foreign workers for specialized jobs."
+    }
+  ]
+}
