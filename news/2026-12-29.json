@@ -1,0 +1,1140 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-30T00:03:55.781Z",
+  "overview": {
+    "points": [
+      {
+        "text": "The UN Security Council is scheduled to meet after U.S. strikes on Cuba, which drew international condemnation and prompted debate over their justification and implications for Taiwan.",
+        "stories": [
+          2,
+          3,
+          9
+        ]
+      },
+      {
+        "text": "Google said an attacker stole code from its Gemini 4 Hydrogen and Gemini 4 Carbon models after accessing a testing environment.",
+        "stories": [
+          1
+        ]
+      },
+      {
+        "text": "A drone strike on a vessel near the UAE killed Indian seafarer Tudar Bellarmine Fernando; the other 16 Indian crew members were reported safe.",
+        "stories": [
+          4
+        ]
+      },
+      {
+        "text": "Wyoming declared an emergency after cyberattacks on state systems, mobilizing the National Guard; reports say the attacks exposed personal information.",
+        "stories": [
+          11
+        ]
+      },
+      {
+        "text": "Mongolia enthroned an 11-year-old boy as the 10th reincarnation of the Jebtsundamba Khutuktu, a selection supported by the Dalai Lama and criticized by China.",
+        "stories": [
+          6
+        ]
+      }
+    ]
+  },
+  "topics": [
+    {
+      "id": "topic_148601e9b498c908",
+      "title": "Google Says Hacker Stole Code From Two Gemini AI Models",
+      "headline": "Google says hacker stole code of two Gemini AI models",
+      "label": [
+        "gemini",
+        "google",
+        "code",
+        "models",
+        "ai",
+        "hacker"
+      ],
+      "category": "new",
+      "section": "technology",
+      "theme": "theme_d7c522cbeddbea7d",
+      "entities": [
+        "Google",
+        "Gemini AI",
+        "Google Confirms Hacker Stole",
+        "Code From Two Gemini",
+        "AI Models"
+      ],
+      "article_count": 41,
+      "source_count": 39,
+      "articles": [
+        {
+          "title": "Google says hacker stole code of two Gemini AI models",
+          "url": "https://www.itnews.com.au/news/google-says-hacker-stole-code-of-two-gemini-ai-models-631291",
+          "source": "iTnews",
+          "published_at": "2026-12-29T23:13:00.000Z",
+          "description": "In data breach."
+        },
+        {
+          "title": "Google says hacker stole code from two Gemini AI models in data breach",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3379731/google-says-hacker-stole-code-two-gemini-ai-models-data-breach",
+          "source": "News - South China Morning Post",
+          "published_at": "2026-12-29T20:56:01.000Z",
+          "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/2b82d126-185a-4865-a0de-8c2e46ddb6a6_b01fff6e.jpg?itok=OjRaN2ju&v=1798577655",
+          "description": "A hacker stole software code from two of Google’s recently released AI models, Gemini 4 Hydrogen and Gemini 4 Carbon, the Alphabet-owned company said on Tuesday, in what experts said was the first disclosed theft of AI technology from a major Silicon Valley firm. In a blog post, Google said the rog…"
+        },
+        {
+          "title": "Google Confirms Hacker Stole Code From Two Gemini 4 AI Models",
+          "url": "https://tech.slashdot.org/story/26/12/29/1624237/google-confirms-hacker-stole-code-from-two-gemini-4-ai-models",
+          "source": "Slashdot",
+          "published_at": "2026-12-29T17:00:00.000Z",
+          "description": "Google has confirmed that an attacker stole code from its Gemini 4 Hydrogen and Carbon AI models after exploiting a vulnerability over Christmas. In an SEC filing, parent company Alphabet said it found \"no signs of model tampering, insider involvement, or unauthorized access to customer, user, or t…"
+        },
+        {
+          "title": "Google says an attacker stole code from two Gemini AI models",
+          "url": "https://thenextweb.com/news/google-gemini-4-code-stolen-hydrogen-carbon-breach",
+          "source": "The Next Web",
+          "published_at": "2026-12-29T15:11:38.000Z",
+          "image": "https://media.thenextweb.com/2026/10/blurred-google-logo-neon-dark-background.avif",
+          "description": "An attacker broke into a Google testing environment over Christmas and copied code from two of its Gemini AI models. The company disclosed the theft in a blog post on Tuesday. The models are Gemini 4 Hydrogen and Gemini 4 Carbon. The intrusion took place on 24 and 25 December. The attacker exploite…"
+        },
+        {
+          "title": "Google says attacker stole code of two Gemini AI models in data breach",
+          "url": "https://www.investing.com/news/stock-market-news/google-says-attacker-stole-code-of-two-gemini-ai-models-in-testing-environment-breach-5106129",
+          "source": "All News",
+          "published_at": "2026-12-29T13:48:39.000Z"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Hacker Steals Google Gemini AI Code",
+          "url": "https://www.youtube.com/watch?v=opcy3IlEovo",
+          "video_id": "opcy3IlEovo",
+          "channel": "Bloomberg Tech",
+          "published_at": "2026-12-29T21:34:14.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/opcy3IlEovo/hqdefault.jpg"
+        },
+        {
+          "title": "Hacker Steals Google Gemini AI Code",
+          "url": "https://www.youtube.com/watch?v=MysksTXEXAs",
+          "video_id": "MysksTXEXAs",
+          "channel": "Bloomberg Television",
+          "published_at": "2026-12-29T21:31:40.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/MysksTXEXAs/hqdefault.jpg"
+        },
+        {
+          "title": "Google says attacker stole code of two Gemini AI models",
+          "url": "https://www.youtube.com/shorts/6zMMwQf0sDM",
+          "video_id": "6zMMwQf0sDM",
+          "channel": "CNBC Television",
+          "published_at": "2026-12-29T16:45:19.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/6zMMwQf0sDM/hqdefault.jpg"
+        }
+      ],
+      "summary": "Google said an attacker stole code from its Gemini 4 Hydrogen and Gemini 4 Carbon models after accessing a testing environment. The company disclosed the incident in a data breach notice."
+    },
+    {
+      "id": "topic_acb241aa66c85047",
+      "title": "UN Security Council to Hold Emergency Meeting on Cuba Strikes",
+      "headline": "U.N. Security Council to hold emergency meeting on Trump's Cuba attack",
+      "label": [
+        "emergency",
+        "meeting",
+        "council",
+        "hold",
+        "security",
+        "cuba"
+      ],
+      "category": "new",
+      "section": "world",
+      "theme": "theme_389defc7932d1c8f",
+      "entities": [
+        "Security Council",
+        "Trump",
+        "Cuba",
+        "UN Security Council",
+        "US"
+      ],
+      "article_count": 10,
+      "source_count": 9,
+      "articles": [
+        {
+          "title": "U.N. Security Council to hold emergency meeting on Trump's Cuba attack",
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
+          "source": "NPR Topics: World",
+          "published_at": "2026-12-29T11:20:54.000Z",
+          "description": "U.S. strikes against Cuba drew widespread condemnation and the action has divided opinion on Capitol Hill."
+        },
+        {
+          "title": "Live: UN Security Council to hold emergency meeting on US strikes on Cuba",
+          "url": "https://www.france24.com/en/americas/20261229-live-un-security-council-to-hold-emergency-meeting-on-us-strikes-on-cuba",
+          "source": "France 24 - International breaking news, top stories and headlines",
+          "published_at": "2026-12-29T02:48:54.000Z",
+          "description": "An emergency UN Security Council meeting over the US strikes on Cuba ordered by President Donald Trump will take place on Tuesday morning, the Russian Mission to the United Nations said. World leaders have urged Trump to avoid future strikes on the island nation, with protests taking place in citie…"
+        },
+        {
+          "title": "U.N. Security Council to hold emergency meeting today after Cuba strikes",
+          "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response",
+          "source": "Politics - CBSNews.com",
+          "published_at": "2026-12-29T14:45:27.000Z",
+          "description": "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack."
+        },
+        {
+          "title": "Cuba Live Updates: U.N. Security Council holds emergency meeting today after Trump strikes",
+          "url": "https://news.google.com/rss/articles/cbmigwfbvv95cuxnrgwwnxyzntrsajrtx1vja25mrndpv1o5rwtwcvdyvdf4afnutvrjctbyafhon2mydehwt09qnjlqrzbxclzlx0vhcmp1ednrulbxneuzvnfzz3iynuratddazxfnbgvqev9xn3zoelb2zlq3nfjbbtn3agjfudvdytfctq",
+          "source": "Top stories - Google News",
+          "published_at": "2026-12-29T16:46:00.000Z",
+          "description": "Cuba Live Updates: U.N. Security Council holds emergency meeting today after Trump strikes CBS News The 32 Minutes From Order to Impact: See How the U.S. Struck Cuba WSJ As Cubans wait in uncertainty, their leaders stick to an old playbook The Washington Post UN chief condemns US strikes on Cuba an…"
+        },
+        {
+          "title": "UN to Hold Emergency Meeting on Cuba",
+          "url": "https://politicalwire.com/2026/12/29/un-to-hold-emergency-meeting-on-cuba",
+          "source": "Political Wire",
+          "published_at": "2026-12-29T13:34:51.000Z",
+          "description": "“The United Nations Security Council is set to hold an emergency meeting Tuesday on U.S. military strikes against Cuba carried out Monday morning,” NewsNation reports. “Russia and China, both allies of Cuba’s communist government, called for the session, according to the Russian News Agency. Cuba h…"
+        }
+      ],
+      "videos": [
+        {
+          "title": "WATCH LIVE: United Nations Security Council holds emergency meeting on U.S. strike in Cuba",
+          "url": "https://www.youtube.com/watch?v=h8cRzDp_0r4",
+          "video_id": "h8cRzDp_0r4",
+          "channel": "PBS NewsHour",
+          "published_at": "2026-12-29T14:45:34.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/h8cRzDp_0r4/hqdefault.jpg"
+        },
+        {
+          "title": "UN Security Council holds emergency meeting over U.S. strikes on Cuba",
+          "url": "https://www.youtube.com/watch?v=Pq1_O6RWPnE",
+          "video_id": "Pq1_O6RWPnE",
+          "channel": "ABC News",
+          "published_at": "2026-12-29T14:33:25.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/Pq1_O6RWPnE/hqdefault.jpg"
+        },
+        {
+          "title": "Live: UN Security Council meets on Cuba situation",
+          "url": "https://www.youtube.com/watch?v=GvOqqic1i2w",
+          "video_id": "GvOqqic1i2w",
+          "channel": "CNN",
+          "published_at": "2026-12-29T14:20:48.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/GvOqqic1i2w/hqdefault.jpg"
+        }
+      ],
+      "summary": "The UN Security Council is scheduled to hold an emergency meeting after U.S. strikes on Cuba ordered by President Donald Trump. The strikes have drawn international condemnation and divided opinion in Congress."
+    },
+    {
+      "id": "topic_98881e81915ba44f",
+      "title": "Cuba Strikes Raise Questions About Taiwan and China",
+      "headline": "What Trump’s Cuba Strike Could Mean for Taiwan",
+      "label": [
+        "strike",
+        "trump",
+        "cuba",
+        "taiwan",
+        "mean",
+        "gamble"
+      ],
+      "category": "new",
+      "section": "world",
+      "theme": "theme_dac016beab82fc7a",
+      "entities": [
+        "What Trump",
+        "Cuba Strike Could Mean",
+        "Taiwan",
+        "Cuba",
+        "China"
+      ],
+      "article_count": 9,
+      "source_count": 9,
+      "articles": [
+        {
+          "title": "What Trump’s Cuba Strike Could Mean for Taiwan",
+          "url": "https://politicalwire.com/2026/12/29/what-trumps-cuba-strike-could-mean-for-taiwan",
+          "source": "Political Wire",
+          "published_at": "2026-12-29T22:20:18.000Z",
+          "description": "“President Donald Trump’s strike on Cuba could embolden China’s long-term plans to take over Taiwan by bolstering Beijing’s case that it has the right to take action against Taipei and helping it gauge the international response to such a move,” CNBC reports. “The U.S. attack could also exacerbate…"
+        },
+        {
+          "title": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
+          "url": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
+          "source": "International: Top News And Analysis",
+          "published_at": "2026-12-29T21:31:47.000Z",
+          "description": "Trump reportedly warned lawmakers over the holidays that a Chinese attack on Taiwan is \"inevitable\" now that an export controls bill has passed."
+        },
+        {
+          "title": "Trump Says Cuba Strike Is Only a First Phase",
+          "url": "https://www.riotimesonline.com/trump-calls-cuba-strike-first-phase-threatens-more",
+          "source": "The Rio Times",
+          "published_at": "2026-12-29T06:20:32.000Z",
+          "description": "Trump says the US strike on Havana is only a first phase and warns of more action. Cuba denies building weapons aimed at the United States. The post Trump Says Cuba Strike Is Only a First Phase appeared first on The Rio Times."
+        },
+        {
+          "title": "The global stakes of Trump’s Cuba strike",
+          "url": "https://www.vox.com/the-logoff-newsletter-trump/515810/trump-cuba-strike-donroe-doctrine-stakes",
+          "source": "Vox",
+          "published_at": "2026-12-29T00:00:00.000Z",
+          "image": "https://platform.vox.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311580215.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+          "description": "President Donald Trump at his Mar-a-Lago club on December 24, 2026, in Palm Beach, Florida. | Joe Raedle/Getty Images This story appeared in The Logoff, a daily newsletter that helps you stay informed about the Trump administration without letting political news take over your life. Subscribe here.…"
+        },
+        {
+          "title": "Trump’s Cuba Strike Raises Taiwan Fears",
+          "url": "https://foreignpolicy.com/2026/12/29/trump-cuba-strike-taiwan-china",
+          "source": "Foreign Policy",
+          "published_at": "2026-12-29T21:26:26.000Z",
+          "image": "https://foreignpolicy.com/wp-content/uploads/2026/12/GettyImages-2310692225.jpg",
+          "description": "The attack comes at a delicate moment."
+        }
+      ],
+      "summary": "Commentators and reports examine possible implications of the U.S. strike on Cuba for China’s plans toward Taiwan. Some warn the action could bolster Beijing’s arguments for taking action against Taipei."
+    },
+    {
+      "id": "topic_e7d08bc4bd11ff0a",
+      "title": "Indian Sailor Killed in Drone Attack on Vessel Near UAE",
+      "headline": "Indian Sailor Killed in Drone Attack on Ship",
+      "label": [
+        "indian",
+        "drone",
+        "killed",
+        "sailor",
+        "attack",
+        "vessel"
+      ],
+      "category": "new",
+      "section": "world",
+      "theme": "theme_5d5d56f3b65094d9",
+      "entities": [
+        "Indian Sailor Killed",
+        "Drone Attack",
+        "Ship",
+        "Sailor Killed In Drone",
+        "Attack On Vessel Carrying"
+      ],
+      "article_count": 13,
+      "source_count": 11,
+      "articles": [
+        {
+          "title": "Indian Sailor Killed in Drone Attack on Ship",
+          "url": "https://www.riotimesonline.com/indian-sailor-killed-drone-attack-antigua-flagged-ship-ocean-freedom",
+          "source": "The Rio Times",
+          "published_at": "2026-12-29T11:12:59.000Z",
+          "description": "A drone hit the Antigua-flagged Ocean Freedom on 28 December and killed Indian seafarer Tudar Bellarmine Fernando, India says. Sixteen Indian crew are safe. The post Indian Sailor Killed in Drone Attack on Ship appeared first on The Rio Times."
+        },
+        {
+          "title": "Sailor Killed In Drone Attack On Vessel Carrying 17 Indian Seafarers",
+          "url": "https://www.ndtv.com/world-news/sailor-killed-in-drone-attack-on-vessel-carrying-17-indian-seafarers-12524483",
+          "source": "NDTV News Search Records Found 1000",
+          "published_at": "2026-12-29T05:00:11.000Z",
+          "description": "The vessel was subsequently diverted to Khor Fakkan in the United Arab Emirates, and according to Sonowal, arrangements are underway to repatriate Fernando's remains to India."
+        },
+        {
+          "title": "Indian seafarer killed after drone attack on vessel near UAE",
+          "url": "https://timesofindia.indiatimes.com/india/indian-seafarer-killed-after-drone-attack-on-vessel-near-uae/articleshow/137127831.cms",
+          "source": "Times of India",
+          "published_at": "2026-12-29T04:44:05.000Z"
+        },
+        {
+          "title": "Indian Seafarer Killed In Drone Attack On Vessel Carrying 17 Indian Crew Members",
+          "url": "https://www.freepressjournal.in/india/indian-seafarer-killed-in-drone-attack-on-vessel-carrying-17-indian-crew-members",
+          "source": "Free Press Journal",
+          "published_at": "2026-12-29T06:22:48.000Z",
+          "image": "https://media.assettype.com/freepressjournal/2026-12-29/mf7trwkj/Indian-Seafarer-Killed-In-Drone-Attack-On-Vessel.jpg"
+        },
+        {
+          "title": "Indian sailor killed in drone attack on ship near Strait of Hormuz, 17 Indians on board",
+          "url": "https://www.dnaindia.com/india/report-indian-sailor-killed-drone-attack-ship-strait-of-hormuz-17-indians-uae-3226142",
+          "source": "India News",
+          "published_at": "2026-12-29T05:17:00.000Z",
+          "description": "A drone hit a vessel carrying 17 Indian crew members on board in the Strait of Hormuz near the UAE. An Indian sailor was killed."
+        }
+      ],
+      "videos": [
+        {
+          "title": "Drone Attack Kills Indian Seafarers in Strait of Hormuz | GRAVITAS",
+          "url": "https://www.youtube.com/watch?v=bVHuolew7t0",
+          "video_id": "bVHuolew7t0",
+          "channel": "WION",
+          "published_at": "2026-12-29T17:29:52.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/bVHuolew7t0/hqdefault.jpg"
+        },
+        {
+          "title": "Indian Sailors News | Caught In The Crossfire: The Long History Of Indians In Other People's Wars",
+          "url": "https://www.youtube.com/watch?v=4_LKA3JQn1I",
+          "video_id": "4_LKA3JQn1I",
+          "channel": "NDTV",
+          "published_at": "2026-12-29T16:15:09.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/4_LKA3JQn1I/hqdefault.jpg"
+        }
+      ],
+      "summary": "A drone struck the Antigua-flagged Ocean Freedom near the UAE, killing Indian seafarer Tudar Bellarmine Fernando. The other 16 Indian crew members were reported safe, and the vessel was diverted to Khor Fakkan."
+    },
+    {
+      "id": "topic_fe033590c055d998",
+      "title": "Pope Leo Welcomes Chow Chow Puppy to Vatican Household",
+      "headline": "Chowlelujah! Pope Leo welcomes a chow chow puppy, Max, to the Vatican household",
+      "label": [
+        "chow",
+        "pope",
+        "vatican",
+        "puppy",
+        "leo",
+        "max"
+      ],
+      "category": "new",
+      "section": "culture",
+      "theme": "theme_9aa0aa3e780fd91e",
+      "entities": [
+        "Chowlelujah",
+        "Pope Leo",
+        "Max",
+        "Vatican",
+        "Pope"
+      ],
+      "article_count": 12,
+      "source_count": 8,
+      "articles": [
+        {
+          "title": "Chowlelujah! Pope Leo welcomes a chow chow puppy, Max, to the Vatican household",
+          "url": "https://www.nbcnews.com/world/pope-leo-xiv/chowlelujah-pope-leo-welcomes-chow-chow-puppy-max-vatican-household-rcna616879",
+          "source": "NBC News World News",
+          "published_at": "2026-12-29T18:29:08.000Z",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261229-pope-dog-rs-9757c3.jpg",
+          "description": "The Vatican confirmed that Pope Leo XIV has welcomed a puppy to the household after Italian media created a stir by posting photos of a cream-colored chow chow."
+        },
+        {
+          "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+          "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o",
+          "source": "BBC News",
+          "published_at": "2026-12-29T11:19:52.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68b7/live/46137be0-036c-11f2-b462-6bbda1ac84cb.jpg",
+          "description": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift."
+        },
+        {
+          "title": "Max, chow chow puppy: How he ended as part of Pope Leo’s household?",
+          "url": "https://cebudailynews.inquirer.net/798297/max-chow-chow-puppy-how-he-ended-as-part-of-pope-leos-household",
+          "source": "INQUIRER.net",
+          "published_at": "2026-12-29T18:30:15.000Z",
+          "image": "https://cebudailynews.inquirer.net/files/2026/12/AP26363389009849-620x465.jpg",
+          "description": "ROME — There is a new four-legged member of Pope Leo XIV’s household. The Vatican confirmed Tuesday that Max, a fluffy, white 6-month-old chow chow puppy, was given to Leo as a gift and is being cared for by members of the papal household. RAI state television showed footage of Max in a car in the…"
+        },
+        {
+          "title": "Chowlelujah! Pope Leo welcomes a chow chow puppy, Max, to the Vatican",
+          "url": "https://news.google.com/rss/articles/cbmivgfbvv95cuxqs3rhelhqeffqvdvmn0hut1phzxnwrvnctvbwskjynxpqwutktkzaexnnrmzmvhyxukwxqumzsxrjuemyulrom001oxbtvlvazxjiqmnqemzlcjbqvi1grwjhtervbfuzr2szavvbcglpou5zbtnhtdr4zdrqcmdkv2ltdv9jwjvuqxnlbks3vdrvuxhscwg4re9hyuhfvy1ou19hz1vmrxrszfdvwm5rumtjnfdloustm3hvau9n",
+          "source": "Top stories - Google News",
+          "published_at": "2026-12-29T18:29:08.000Z",
+          "description": "Chowlelujah! Pope Leo welcomes a chow chow puppy, Max, to the Vatican NBC News Max, a puppy welcomed into the papal household Vatican News The Pope Got a Surprise Present: A Puppy The New York Times Meet Max, the new Chow Chow puppy gifted to Pope Leo CNN Vatican publishes photos of new papal puppy…"
+        },
+        {
+          "title": "Max the Chow Chow joins Pope Leo’s household at the Vatican",
+          "url": "https://www.thejournal.ie/max-the-chow-chow-joins-pope-leos-household-at-the-vatican-7271163-dec2026",
+          "source": "TheJournal.ie",
+          "published_at": "2026-12-29T20:39:24.000Z",
+          "description": "The Vatican said Max is not Pope Leo’s ‘personal pet’ and that Leo does not ‘consider him as such’."
+        }
+      ],
+      "videos": [
+        {
+          "title": "Pope Leo XIV Welcomes Chow Chow Puppy Max | GRAVITAS",
+          "url": "https://www.youtube.com/watch?v=J-wVXjiJbyg",
+          "video_id": "J-wVXjiJbyg",
+          "channel": "WION",
+          "published_at": "2026-12-29T17:57:30.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/J-wVXjiJbyg/hqdefault.jpg"
+        },
+        {
+          "title": "Vatican confirms chow chow puppy is part of Pope Leo’s household",
+          "url": "https://www.youtube.com/shorts/tZD6LoWyqrI",
+          "video_id": "tZD6LoWyqrI",
+          "channel": "Associated Press",
+          "published_at": "2026-12-29T17:20:28.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/tZD6LoWyqrI/hqdefault.jpg"
+        },
+        {
+          "title": "Pawntiff Maximus: Pope Leo XIV welcomes a Chow Chow dog into the Vatican",
+          "url": "https://www.youtube.com/watch?v=kcgc8s40JJQ",
+          "video_id": "kcgc8s40JJQ",
+          "channel": "euronews",
+          "published_at": "2026-12-29T13:40:54.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/kcgc8s40JJQ/hqdefault.jpg"
+        }
+      ],
+      "summary": "The Vatican confirmed that Pope Leo XIV’s household has welcomed Max, a six-month-old chow chow given to him as a gift. The Vatican said the dog is not the pope’s personal pet."
+    },
+    {
+      "id": "topic_41644fbb04552edc",
+      "title": "Mongolia Enthrones 11-Year-Old Buddhist Spiritual Leader",
+      "headline": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
+      "label": [
+        "spiritual",
+        "mongolia",
+        "boy",
+        "enthrones",
+        "leader",
+        "old"
+      ],
+      "category": "new",
+      "section": "world",
+      "theme": "theme_2889ed0942f1539",
+      "entities": [
+        "Mongolia",
+        "China",
+        "AP News",
+        "NPR",
+        "Associated Press"
+      ],
+      "article_count": 12,
+      "source_count": 9,
+      "articles": [
+        {
+          "title": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
+          "url": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
+          "source": "NPR Topics: World",
+          "published_at": "2026-12-29T17:36:55.000Z",
+          "description": "The selection of leaders in Tibetan Buddhism is a closely contested political issue, with China on one side and the Dalai Lama on the other."
+        },
+        {
+          "title": "Mongolia enthrones an 11-year-old boy as its new spiritual leader, drawing China’s criticism",
+          "url": "https://news.google.com/rss/articles/cbmiqwfbvv95cuxoq21nb1zmakrjquixennredjiwmrmbknbuvjaqm5fnm41szdmzhnaotj4tldumzu2d1jld1hsnwlndg10wkh6xzjhvgxid3zjtmhwbhdndtf6utg4tgn5rkm4oufbnundx291rvviourxmvm2rjy2ufdnc3fstzllmc0ts280oxpxehrhbhbwcxdwu3rhmwnhmdhzwtlxbmiwwfzvyjfzctlumve",
+          "source": "Top stories - Google News",
+          "published_at": "2026-12-29T15:26:00.000Z",
+          "description": "Mongolia enthrones an 11-year-old boy as its new spiritual leader, drawing China’s criticism AP News Eleven-year-old becomes Mongolia's top Buddhist leader BBC China urges Mongolia to heed its views on Dalai Lama Reuters 11-Year-Old Boy Is Made Mongolia’s Top Religious Leader People.com An 11-year-…"
+        },
+        {
+          "title": "Mongolia enthrones 11-year-old boy as its new spiritual leader",
+          "url": "https://www.smh.com.au/world/asia/mongolia-enthrones-11-year-old-boy-as-its-new-spiritual-leader-20261230-p61p9n.html",
+          "source": "Sydney Morning Herald - Latest News",
+          "published_at": "2026-12-29T19:28:22.000Z",
+          "image": "https://static.ffx.io/images/$zoom_0.6775431861804223%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_135/t_crop_custom/q_86%2Cf_auto/03928b5844fac9783d4f004ab7acacb4a5d843d5",
+          "description": "The boy’s selection and enthronement was supported by the Dalai Lama, the spiritual leader of Tibetan Buddhism – a move that could stoke tensions with Beijing."
+        },
+        {
+          "title": "Mongolia enthrones an 11-year-old boy as its new spiritual leader, drawing China's criticism (Associated Press)",
+          "url": "https://www.memeorandum.com/261229/p27",
+          "source": "memeorandum",
+          "published_at": "2026-12-29T14:30:00.000Z",
+          "description": "Associated Press: Mongolia enthrones an 11-year-old boy as its new spiritual leader, drawing China's criticism — Mongolia welcomed an 11-year-old boy as the country's spiritual leader on Tuesday, recognizing him as the 10th reincarnation of a figure known as the Jebtsundamba Khutuktu, or Bogd Gegee…"
+        },
+        {
+          "title": "Mongolia enthrones 11-y/o boy as spiritual leader, drawing China’s ire",
+          "url": "https://globalnation.inquirer.net/354168/mongolia-enthrones-11-y-o-boy-as-spiritual-leader-drawing-chinas-ire",
+          "source": "INQUIRER.net",
+          "published_at": "2026-12-29T12:20:23.000Z",
+          "image": "https://globalnation.inquirer.net/files/2026/12/AP26363283977470-620x413.jpg",
+          "description": "ULAANBAATAR, Mongolia — Mongolia welcomed an 11-year-old boy as the country’s spiritual leader on Tuesday, recognizing him as the 10th reincarnation of a figure known as the Jebtsundamba Khutuktu, or Bogd Gegeen, in a centuries-old rite that could incite tensions with Beijing. Wearing ornate golden…"
+        }
+      ],
+      "videos": [
+        {
+          "title": "11-Year-Old Boy Reignites Dalai Lama Row, China Furious as Mongolia Gets New Spiritual Leader",
+          "url": "https://www.youtube.com/watch?v=iWLHZ2X3OKw",
+          "video_id": "iWLHZ2X3OKw",
+          "channel": "WION",
+          "published_at": "2026-12-29T17:39:35.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/iWLHZ2X3OKw/hqdefault.jpg"
+        }
+      ],
+      "summary": "Mongolia has enthroned an 11-year-old boy as the 10th reincarnation of the Jebtsundamba Khutuktu. His selection was supported by the Dalai Lama and drew criticism from China."
+    },
+    {
+      "id": "topic_325109c922cb743b",
+      "title": "Report Says Raul Castro Asked Family to Prevent His Capture",
+      "headline": "Ex-Cuba President Raul Castro Instructs Family To Kill Him If US Tries To Capture Him",
+      "label": [
+        "castro",
+        "capture",
+        "family",
+        "raul",
+        "kill",
+        "tells"
+      ],
+      "category": "new",
+      "section": "politics",
+      "theme": "theme_55cb5d6913b40c44",
+      "entities": [
+        "Ex",
+        "Cuba President Raul Castro",
+        "Instructs Family To Kill",
+        "Him If US Tries",
+        "To Capture Him"
+      ],
+      "article_count": 10,
+      "source_count": 9,
+      "articles": [
+        {
+          "title": "Ex-Cuba President Raul Castro Instructs Family To Kill Him If US Tries To Capture Him",
+          "url": "https://www.ndtv.com/world-news/ex-cuba-president-raul-castro-instructs-family-to-kill-him-if-us-tries-to-capture-him-12526510",
+          "source": "NDTV News Search Records Found 1000",
+          "published_at": "2026-12-29T12:36:31.000Z",
+          "description": "After US forces captured Venezuelan President Nicolas Maduro in Caracas in January and flew him to New York to face criminal charges, Raul Castro's determination to avoid a similar fate intensified."
+        },
+        {
+          "title": "Ex-Cuba President Raul Castro tells family to kill him to avoid US capture: Report",
+          "url": "https://www.indiatoday.in/world/story/raul-castro-family-kill-him-us-invasion-trump-cuba-havana-strikes-maduro-venezuela-3070798-2026-12-29",
+          "source": "India Today | Latest Stories",
+          "published_at": "2026-12-29T10:52:00.000Z",
+          "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/raul-castro--the-younger-brother-of-former-cuban-president-fidel-castro--was-himself-a-key-figure-in-293555243-16x9_0.jpg?VersionId=M31JatsEzDMJ0aSXOXJxUzxO1iiDi6nR",
+          "description": "ExCuba President Raul Castro tells family to kill him to avoid US capture Report"
+        },
+        {
+          "title": "Raul Castro, 95, tells family to kill him if US moves to capture him on Cuban soil",
+          "url": "https://www.washingtonexaminer.com/news/world/4846516/raul-castro-prefers-death-cuba-us-capture",
+          "source": "Washington Examiner",
+          "published_at": "2026-12-29T15:38:44.000Z",
+          "image": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26292533114017.jpg?w=1024",
+          "description": "Former Cuban President Raul Castro reportedly told his family to kill him if the United States tries to capture him alive on Cuban soil following the initial airstrikes. Castro, the younger brother of the late Cuban dictator Fidel Castro, wants to prevent himself from being apprehended in a U.S. mi…"
+        },
+        {
+          "title": "Fidel Castro Tells Family to Kill Him If U.S. Tries to Capture Him",
+          "url": "https://internewscast.com/news/fidel-castro-tells-family-to-kill-him-if-u-s-tries-to-capture-him",
+          "source": "Internewscast",
+          "published_at": "2026-12-29T10:08:13.000Z",
+          "description": "Internewscast Internewscast Raul Castro has reportedly told his family he would rather die in… This Post: Fidel Castro Tells Family to Kill Him If U.S. Tries to Capture Him first appeared on Internewscast"
+        },
+        {
+          "title": "Raul Castro tells family to kill him rather than be captured by U.S. - report",
+          "url": "https://www.investing.com/news/economy-news/raul-castro-tells-family-to-kill-him-rather-than-be-captured-by-us--report-5105781",
+          "source": "All News",
+          "published_at": "2026-12-29T06:06:36.000Z"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Raul Castro Wants Family to Kill Him: Reports | WION Race to Power",
+          "url": "https://www.youtube.com/watch?v=ULROKzADGsk",
+          "video_id": "ULROKzADGsk",
+          "channel": "WION",
+          "published_at": "2026-12-29T16:34:31.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/ULROKzADGsk/hqdefault.jpg"
+        }
+      ],
+      "summary": "Reports say former Cuban president Raul Castro told family members to kill him rather than let U.S. forces capture him. The reports follow U.S. strikes on Cuba and the capture of Venezuela’s Nicolás Maduro."
+    },
+    {
+      "id": "topic_1e08258a0a3cb8cd",
+      "title": "Sony Privacy Policy Allows AI Training on PlayStation User Data",
+      "headline": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "label": [
+        "privacy",
+        "policy",
+        "playstation",
+        "opt",
+        "train",
+        "sony"
+      ],
+      "category": "new",
+      "section": "technology",
+      "theme": "theme_6c9b32ffd5f5777d",
+      "entities": [
+        "Sony",
+        "PlayStation",
+        "AI",
+        "Version",
+        "Privacy Policy Lets Sony"
+      ],
+      "article_count": 7,
+      "source_count": 7,
+      "articles": [
+        {
+          "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+          "url": "https://www.notebookcheck.net/new-playstation-privacy-policy-lets-sony-train-ai-on-personal-data-with-no-opt-out.1488073.0.html",
+          "source": "Hacker News",
+          "published_at": "2026-12-29T11:37:46.000Z",
+          "description": "Comments"
+        },
+        {
+          "title": "PlayStation privacy policy update says it may train AI on users personal data",
+          "url": "https://mashable.com/tech/playstation-privacy-policy-personal-data-ai-training-opt-out",
+          "source": "Mashable",
+          "published_at": "2026-12-29T03:13:18.000Z",
+          "description": "PlayStation may have been using customers' personal data to train AI since September. The company has retroactively updated its privacy policy to allow such use, and there seems to be no way to opt out."
+        },
+        {
+          "title": "PlayStation’s Version 10 Privacy Policy Lets Sony Train AI on Player Data, With No Opt-Out",
+          "url": "https://www.escapistmagazine.com/playstations-version-10-privacy-policy-lets-sony-train-ai-on-player-data-with-no-opt-out",
+          "source": "The Escapist",
+          "published_at": "2026-12-29T06:13:13.000Z",
+          "description": "Sony Interactive Entertainment's new global PlayStation privacy policy allows the company to train AI models on players' personal details. Players were only told by email months later, over the holidays, and the policy's privacy choices include no way to opt out of AI training. The post PlayStation…"
+        },
+        {
+          "title": "Nobody Has Ever Read Your Privacy Policy",
+          "url": "https://securityboulevard.com/2026/12/nobody-has-ever-read-your-privacy-policy",
+          "source": "Security Boulevard",
+          "published_at": "2026-12-29T15:23:00.000Z",
+          "image": "https://securityboulevard.com/wp-content/uploads/2026/08/generated-image-2.png",
+          "description": "My email pinged while I was waiting for the kettle. Subject line: “We’ve updated our Privacy Policy.” It was from a company I’d forgotten I had an account with. I couldn’t tell you what I bought from them. Possibly a… The post Nobody Has Ever Read Your Privacy Policy appeared first on Security Boul…"
+        },
+        {
+          "title": "PlayStation's Updated Privacy Policy Allows AI Training With No Apparent Opt-Out",
+          "url": "https://yro.slashdot.org/story/26/12/29/0033236/playstations-updated-privacy-policy-allows-ai-training-with-no-apparent-opt-out",
+          "source": "Slashdot",
+          "published_at": "2026-12-29T11:00:00.000Z",
+          "description": "Sony has updated its PlayStation privacy policy to allow it to train AI models on players' personal information without offering a dedicated opt-out. \"The rules took effect in late September, yet many users were only emailed nearly three months later,\" notes Notebookcheck. To make matters worse, th…"
+        }
+      ],
+      "summary": "Sony’s updated PlayStation privacy policy allows the company to use players’ personal information to train AI models, with no dedicated opt-out described. Reports say the policy took effect in September and users were notified later."
+    },
+    {
+      "id": "topic_cb1738c12b430beb",
+      "title": "Experts Dispute U.S. Claims About Cuban Drone Threat",
+      "headline": "Experts question US claims about Cuban drones",
+      "label": [
+        "cuban",
+        "us",
+        "military",
+        "experts",
+        "threat",
+        "drones"
+      ],
+      "category": "trending",
+      "section": "world",
+      "theme": "theme_845460667222afe0",
+      "entities": [
+        "Experts",
+        "US",
+        "Cuban",
+        "Small",
+        "Polymarket"
+      ],
+      "article_count": 21,
+      "source_count": 17,
+      "articles": [
+        {
+          "title": "Experts question US claims about Cuban drones",
+          "url": "https://globalnation.inquirer.net/354124/experts-question-us-claims-about-cuban-drones",
+          "source": "INQUIRER.net",
+          "published_at": "2026-12-29T00:33:26.000Z",
+          "image": "https://globalnation.inquirer.net/files/2026/12/cuba-29dec2026-620x413.jpg",
+          "description": "A military menace or a ‘garage experiment’? Experts question US claims about Cuban drones ... Keep on reading: Experts question US claims about Cuban drones"
+        },
+        {
+          "title": "Small adjustments to Cuban drones could pose danger to US, experts say",
+          "url": "https://www.washingtonexaminer.com/policy/defense/4847318/small-adjustments-cuban-drones-could-pose-danger-us",
+          "source": "Washington Examiner",
+          "published_at": "2026-12-29T22:48:54.000Z",
+          "image": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26363590331735.jpg?w=1024",
+          "description": "The United States launched its first direct military attack against Cuba since 1961 in the early hours of Monday, justifying the strikes by revealing the island nation’s drone capabilities. How effective these drones were militarily has stirred debate among analysts. President Donald Trump released…"
+        },
+        {
+          "title": "Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading",
+          "source": "NPR Topics: World",
+          "published_at": "2026-12-29T10:00:00.000Z",
+          "description": "New Polymarket accounts bet on U.S. attack on Cuba hours before the missiles hit, and then withdraw profits \"into the wind,\" analyst says"
+        },
+        {
+          "title": "Experts say the Cuban military does not pose a threat to the US, contrary to Trump's claims",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/29/experts-say-the-cuban-military-does-not-pose-a-threat-to-the-us-contrary-to-trump-s-claims_6815174_4.html",
+          "source": "World : Latest news on Le Monde.fr.",
+          "published_at": "2026-12-29T04:00:27.000Z",
+          "description": "The US president published photos showing Havana's alleged arsenal to justify Monday's strike, but several experts have voiced skepticism about the risk posed to Washington by the drones depicted."
+        },
+        {
+          "title": "Satellite Images Show Damage After US Airstrikes on Cuban Military Targets in Havana",
+          "url": "https://internewscast.com/news/us/satellite-images-show-damage-after-us-airstrikes-on-cuban-military-targets-in-havana",
+          "source": "Internewscast",
+          "published_at": "2026-12-29T10:05:09.000Z",
+          "description": "Internewscast Internewscast Foreign role suspected in Cuba’s reported drone program Retired U.S. Navy Rear… This Post: Satellite Images Show Damage After US Airstrikes on Cuban Military Targets in Havana first appeared on Internewscast"
+        }
+      ],
+      "videos": [
+        {
+          "title": "'Nobody here surrenders': Cuban president reacts to US strikes • FRANCE 24 English",
+          "url": "https://www.youtube.com/shorts/ej4HK_nksBE",
+          "video_id": "ej4HK_nksBE",
+          "channel": "FRANCE 24 English",
+          "published_at": "2026-12-29T10:31:45.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/ej4HK_nksBE/hqdefault.jpg"
+        }
+      ],
+      "summary": "Experts have questioned whether Cuba’s drone capabilities pose the threat cited by the U.S. to justify its strikes. Reports also cover satellite images of damage to military targets and suspiciously timed bets on the attack."
+    },
+    {
+      "id": "topic_230e385afbb41324",
+      "title": "AI Company Executives to Testify at House Safety Hearing",
+      "headline": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
+      "label": [
+        "zuckerberg",
+        "musk",
+        "altman",
+        "testify",
+        "congress",
+        "amodei"
+      ],
+      "category": "new",
+      "section": "technology",
+      "theme": "theme_f9dbe025f1e5969c",
+      "entities": [
+        "Musk",
+        "Altman",
+        "Zuckerberg",
+        "Others",
+        "Testify"
+      ],
+      "article_count": 12,
+      "source_count": 10,
+      "articles": [
+        {
+          "title": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
+          "url": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html",
+          "source": "NYT > Top Stories",
+          "published_at": "2026-12-29T15:03:19.000Z",
+          "description": "In the first major hearing before the new Democratic-led House, lawmakers are set to grill tech executives in February as anxiety mounts over their technology."
+        },
+        {
+          "title": "Amodei, Altman, Musk and Zuckerberg to testify to Congress at a Feb. 9 hearing on AI",
+          "url": "https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing",
+          "source": "Axios",
+          "published_at": "2026-12-29T15:57:08.000Z",
+          "description": "Tech CEOs Dario Amodei, Sam Altman, Mark Zuckerberg, Elon Musk and Sundar Pichai will testify to the House Energy and Commerce Committee about AI in February, incoming chair Frank Pallone (D-N.J.) announced. Why it matters: It is sure to be a blockbuster hearing in which lawmakers grill the nation'…"
+        },
+        {
+          "title": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety (Cecilia Kang/New York Times)",
+          "url": "https://www.memeorandum.com/261229/p34",
+          "source": "memeorandum",
+          "published_at": "2026-12-29T15:35:00.000Z",
+          "description": "Cecilia Kang / New York Times: Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety — In the first major hearing before the new Democratic-led House, lawmakers are set to grill tech executives in February as anxiety mounts over their technology. — The chief executives of the to…"
+        },
+        {
+          "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+          "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+          "source": "US Top News and Analysis",
+          "published_at": "2026-12-29T16:12:58.000Z",
+          "description": "Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February."
+        },
+        {
+          "title": "Amodei, Altman, Zuckerberg, Musk to face Congress at AI safety hearing",
+          "url": "https://seekingalpha.com/news/4687282-amodei-altman-zuckerberg-musk-to-face-congress-at-ai-safety-hearing",
+          "source": "Breaking News on Seeking Alpha",
+          "published_at": "2026-12-29T16:27:06.000Z"
+        }
+      ],
+      "summary": "Leading AI executives, including Elon Musk, Sam Altman, Mark Zuckerberg, Dario Amodei and Sundar Pichai, are expected to testify before the House Energy and Commerce Committee in February about AI safety."
+    },
+    {
+      "id": "topic_6f576197b82a6761",
+      "title": "Wyoming Declares Emergency After Cyberattacks on State Systems",
+      "headline": "Wyoming Governor Declares State of Emergency",
+      "label": [
+        "wyoming",
+        "emergency",
+        "state",
+        "declares",
+        "cyberattacks",
+        "governor"
+      ],
+      "category": "new",
+      "section": "technology",
+      "theme": "theme_86385f3384196fef",
+      "entities": [
+        "Wyoming Governor Declares State",
+        "Emergency",
+        "Deploys National Guard After",
+        "Cyberattacks",
+        "Wyoming"
+      ],
+      "article_count": 10,
+      "source_count": 10,
+      "articles": [
+        {
+          "title": "Wyoming Governor Declares State of Emergency",
+          "url": "https://politicalwire.com/2026/12/29/wyoming-governor-declares-state-of-emergency",
+          "source": "Political Wire",
+          "published_at": "2026-12-29T19:47:16.000Z",
+          "description": "“Hackers aided by artificial intelligence tools conducted a series of cyberattacks this month on Wyoming’s government websites and applications, prompting the state’s governor on Monday to declare a state of emergency,” ABC News reports."
+        },
+        {
+          "title": "Wyoming Governor Declares State of Emergency, Deploys National Guard After Cyberattacks",
+          "url": "https://yro.slashdot.org/story/26/12/29/2113231/wyoming-governor-declares-state-of-emergency-deploys-national-guard-after-cyberattacks",
+          "source": "Slashdot",
+          "published_at": "2026-12-29T22:00:00.000Z",
+          "description": "Wyoming Gov. Mark Gordon declared a state of emergency and mobilized the National Guard following a series of AI-assisted cyberattacks on state government systems, including a \"very sophisticated\" attack on Christmas morning. Officials confirmed that hackers stole residents' personal information an…"
+        },
+        {
+          "title": "Wyoming declares state of emergency after flood of cyberattacks",
+          "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks",
+          "source": "BleepingComputer",
+          "published_at": "2026-12-29T16:32:43.000Z",
+          "description": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]"
+        },
+        {
+          "title": "Wyoming declares a state of emergency after AI-assisted cyberattacks",
+          "url": "https://thenextweb.com/news/wyoming-cyberattacks-state-of-emergency-national-guard",
+          "source": "The Next Web",
+          "published_at": "2026-12-29T14:45:40.000Z",
+          "image": "https://media.thenextweb.com/2026/12/wyoming-state-capitol-cheyenne-gold-dome-autumn.avif",
+          "description": "Wyoming has declared a state of emergency over a run of cyberattacks on its government, the latest at 2 a.m. on Christmas Day. Hackers took personal information about state employees and members of the public, officials say. They do not yet know how much. Governor Mark Gordon signed the executive o…"
+        },
+        {
+          "title": "Wyoming declares state of emergency, deploys National Guard over cyberattacks",
+          "url": "https://news.google.com/rss/articles/cbmiugfbvv95cuxntefjylrpturmzgxcetl3adn3anbxlwvwre1oai1yb21bugzmowryvvdonf8zeep3atdrvenvbmpzz2w4s1fzu29xc1vmchc4ukrbzzgztjbuumz0nnrev2nqa0zcwnlsyknnd09ouzrknzv3t3c4cwvevnbpdec1u21bagvlvum2ry1nzlg5ege1sgzizfizvjvizm9kwddsmuxtzdjlx3y4b0njs2p2qwdvs3o3bnjieue",
+          "source": "Top stories - Google News",
+          "published_at": "2026-12-29T20:02:38.000Z",
+          "description": "Wyoming declares state of emergency, deploys National Guard over cyberattacks The Washington Post Wyoming governor declares state of emergency, deploys National Guard after string of cyberattacks ABC News - Breaking News, Latest News and Videos 4 States Have Declared Emergencies Over Cyberattacks:…"
+        }
+      ],
+      "videos": [
+        {
+          "title": "New wave of cyberattacks",
+          "url": "https://www.youtube.com/shorts/JuGw1HG8K3M",
+          "video_id": "JuGw1HG8K3M",
+          "channel": "ABC News",
+          "published_at": "2026-12-29T15:29:59.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/JuGw1HG8K3M/hqdefault.jpg"
+        }
+      ],
+      "summary": "Wyoming declared a state of emergency after a series of cyberattacks on government websites and systems. Governor Mark Gordon mobilized the National Guard; reports say the attacks used AI tools and exposed personal information."
+    },
+    {
+      "id": "topic_9e48d86229c3afef",
+      "title": "Ansible Galaxy Breach Exposes Credentials and GitHub Tokens",
+      "headline": "Hackers Breach Ansible Galaxy, Putting Cloud Credentials and GitHub Tokens at Risk",
+      "label": [
+        "ansible",
+        "galaxy",
+        "github",
+        "tokens",
+        "breach",
+        "hackers"
+      ],
+      "category": "new",
+      "section": "technology",
+      "theme": "theme_587ea87c6b54146d",
+      "entities": [
+        "Hackers Breach Ansible Galaxy",
+        "Putting Cloud Credentials",
+        "GitHub Tokens",
+        "Risk",
+        "Ansible Galaxy Breach Exposes"
+      ],
+      "article_count": 7,
+      "source_count": 7,
+      "articles": [
+        {
+          "title": "Hackers Breach Ansible Galaxy, Putting Cloud Credentials and GitHub Tokens at Risk",
+          "url": "https://gbhackers.com/ansible-galaxy-breach",
+          "source": "GBHackers Security | #1 Globally Trusted Cyber Security News Platform",
+          "published_at": "2026-12-29T05:52:22.000Z",
+          "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261229-b8255f6f4e-Ansible-Galaxy-Breach.webp/Featuredimage",
+          "description": "The Ansible community confirmed on 28 December 2026 that attackers compromised Ansible Galaxy (galaxy.ansible.com), the public registry most teams use to download Ansible collections and roles. The site has been offline since 26 December. Public reporting says the attacker obtained AWS access keys…"
+        },
+        {
+          "title": "Ansible Galaxy Breach Exposes Admin Credentials and GitHub Tokens",
+          "url": "https://securityonline.info/ansible-galaxy-breach",
+          "source": "Daily CyberSecurity — Vulnerability & Threat Intelligence",
+          "published_at": "2026-12-29T10:20:47.000Z",
+          "description": "The Red Hat Ansible Galaxy breach exposed admin and GitHub tokens in public logs. See how the zero-day attack worked and how to check your code. Related Posts: Silver Fox Hackers Use Telegram Phishing to Plant ValleyRAT in Belarus Microsoft Exposes AI Agent Cyberattacks Costing Just $30 Lazarus Rew…"
+        },
+        {
+          "title": "Hackers breach Ansible Galaxy automation workflow registry",
+          "url": "https://siliconangle.com/2026/12/28/hackers-breach-ansible-galaxy-automation-workflow-registry",
+          "source": "Security - SiliconANGLE",
+          "published_at": "2026-12-29T01:19:53.000Z",
+          "description": "Hackers have breached a platform that users of Ansible, a popular infrastructure management platform, rely on to share automation workflows. The incident was made public today by Lava Labs Inc., a provider of cybersecurity software for data center operators. The disclosure comes two days after the…"
+        },
+        {
+          "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+          "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+          "source": "The Hacker News",
+          "published_at": "2026-12-29T03:17:05.000Z",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg8tTLIBMATrBOc_eBCmr0LFH8q8rBmmXfNJDMssmbq55SMiWBGXrHH1Tlh447GdzD5_KDRSGwnQ7Y9ti6Ah7i4rcQqn5ABHJfKC_-2_CSjFRqUyYEH2Hr8OmUPewh5RP2aaOzbp5f23wfgN_t8dKg_-MloIwEmsdiJ3mudw7uxoMrLYhYLXGFugYThFOM/s1600/ansible.png",
+          "description": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security company StepSecurity said yesterday. The last of the uploads queries Galaxy's database for users' GitHu…"
+        },
+        {
+          "title": "Red Hat Investigating Ansible Galaxy Hack",
+          "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack",
+          "source": "SecurityWeek",
+          "published_at": "2026-12-29T13:00:19.000Z",
+          "description": "A zero-day flaw let an attacker run code during collection imports and expose API tokens, GitHub tokens, and admin credentials in public logs. The post Red Hat Investigating Ansible Galaxy Hack appeared first on SecurityWeek."
+        }
+      ],
+      "summary": "Attackers compromised Ansible Galaxy, a public registry for shared automation workflows, and exploited a vulnerability during collection imports. Reports say the breach exposed credentials and tokens and involved malicious code targeting users’ GitHub OAuth tokens."
+    },
+    {
+      "id": "topic_b099db16826a9864",
+      "title": "Mazzy Star Founding Member Suki Ewers Dies at 66",
+      "headline": "Mazzy Star Founding Member Suki Ewers Dies at 66",
+      "label": [
+        "suki",
+        "ewers",
+        "mazzy",
+        "star",
+        "dies",
+        "member"
+      ],
+      "category": "new",
+      "section": "culture",
+      "theme": "theme_c3cb633c571924a8",
+      "entities": [
+        "Mazzy Star Founding Member",
+        "Suki Ewers Dies",
+        "Mazzy Star",
+        "Fade Into You",
+        "Suki Ewers Dead"
+      ],
+      "article_count": 7,
+      "source_count": 7,
+      "articles": [
+        {
+          "title": "Mazzy Star Founding Member Suki Ewers Dies at 66",
+          "url": "https://variety.com/2026/music/obituaries-people-news/suki-ewers-dead-mazzy-star-1236985554",
+          "source": "Variety",
+          "published_at": "2026-12-29T19:02:16.000Z",
+          "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-142884211-e1798567638530.jpg",
+          "description": "Suki Ewers, one of the founding members of Mazzy Star, the “dream-pop” group best known for the song “Fade Into You,” died Sunday at 66. The death was announced on the band’s Facebook account Monday, with no cause of death given. “We have lost a true artist,” the statement said of Ewers, who played…"
+        },
+        {
+          "title": "Mazzy Star’s Suki Ewers Dies at 66",
+          "url": "https://pitchfork.com/story/mazzy-stars-suki-ewers-dies-at-66",
+          "source": "RSS: News",
+          "published_at": "2026-12-29T20:09:29.000Z",
+          "description": "The multi-instrumentalist’s death leaves Hope Sandoval as the dream-pop greats’ last surviving member"
+        },
+        {
+          "title": "Mazzy Star Founding Member Suki Ewers Dies at 66: Fade Into You",
+          "url": "https://internewscast.com/entertainment/mazzy-star-founding-member-suki-ewers-dies-at-66-fade-into-you",
+          "source": "Internewscast",
+          "published_at": "2026-12-29T15:13:54.000Z",
+          "description": "Internewscast Internewscast This Post: Mazzy Star Founding Member Suki Ewers Dies at 66: Fade Into You first appeared on Internewscast"
+        },
+        {
+          "title": "Mazzy Star’s Suki Ewers Dead at 66",
+          "url": "https://www.rollingstone.com/music/music-news/mazzy-star-suki-ewers-dead-obituary-1235684727",
+          "source": "Rolling Stone",
+          "published_at": "2026-12-29T20:13:59.000Z",
+          "description": "Multi-instrumentalist was previously a member of Opal, which became the \"Fade Into You\" band"
+        },
+        {
+          "title": "Suki Ewers, Mazzy Star Founding Member and Instrumentalist, Has Died",
+          "url": "https://consequence.net/2026/12/suki-ewers-mazzy-star-dead",
+          "source": "Consequence",
+          "published_at": "2026-12-29T02:15:41.000Z",
+          "image": "https://consequence.net/wp-content/uploads/2026/12/Suki-Mazzy-Starr.jpeg?quality=80",
+          "description": "Ewers contributed to all four of the dream-pop band's studio albums. Suki Ewers, Mazzy Star Founding Member and Instrumentalist, Has Died Alex Young"
+        }
+      ],
+      "summary": "Suki Ewers, a founding member and multi-instrumentalist of Mazzy Star, has died at 66. Her death was announced on the band’s Facebook account."
+    },
+    {
+      "id": "topic_bf876eaf035d87ce",
+      "title": "Mohammed Shami and Estranged Wife Draw Political Attention Ahead of UP Polls",
+      "headline": "Mohammed Shami loses his cool over 'estranged wife' remark",
+      "label": [
+        "estranged",
+        "shami",
+        "wife",
+        "mohammed",
+        "hasin",
+        "jahan"
+      ],
+      "category": "new",
+      "section": "sports",
+      "theme": "theme_73cc2b08636458cd",
+      "entities": [
+        "Mohammed Shami",
+        "Estranged Wife Hasin Jahan",
+        "Fuels Speculation Over Political",
+        "Debut Ahead Of UP",
+        "Polls"
+      ],
+      "article_count": 7,
+      "source_count": 6,
+      "articles": [
+        {
+          "title": "Mohammed Shami loses his cool over 'estranged wife' remark",
+          "url": "https://timesofindia.indiatimes.com/sports/cricket/news/look-in-the-mirror-mohammed-shami-hits-back-at-samajwadi-party-leader-azam-khan-over-estranged-wife-remarks/articleshow/137126077.cms",
+          "source": "Times of India",
+          "published_at": "2026-12-29T03:03:57.000Z",
+          "description": "Mohammed Shami recently joined the Rashtriya Lok Dal (RLD) and was appointed the party's National General Secretary. His entry into politics has drawn criticism from opposition leaders, including Azam Khan and Congress MP Imran Masood."
+        },
+        {
+          "title": "Mohammed Shami's Estranged Wife Hasin Jahan Fuels Speculation Over Political Debut Ahead Of UP Polls: Reports",
+          "url": "https://www.freepressjournal.in/sports/mohammed-shamis-estranged-wife-hasin-jahan-fuels-speculation-over-political-debut-ahead-of-up-polls-reports",
+          "source": "Free Press Journal",
+          "published_at": "2026-12-29T07:15:26.000Z",
+          "image": "https://media.assettype.com/freepressjournal/2025-09-10/or3heg9b/692404666831mohammadshamiandhasinjahan.avif"
+        },
+        {
+          "title": "'Keep It To Yourself': Mohammed Shami After Azam Khan's Attack Over Estranged Wife",
+          "url": "https://www.ndtv.com/india-news/keep-it-to-yourself-mohammed-shami-after-azam-khans-attack-over-estranged-wife-12525645",
+          "source": "NDTV News Search Records Found 1000",
+          "published_at": "2026-12-29T09:32:43.000Z",
+          "description": "Azam Khan, recently released from jail, had referred to Shami's estranged wife, questioning how someone who could not protect the honour of his own home could protect the honour of the community."
+        },
+        {
+          "title": "Shami vs estranged wife in UP polls? Hasin Jahan meeting Congress leader sparks buzz",
+          "url": "https://www.indiatoday.in/elections/assembly/story/mohammed-shami-vs-estranged-wife-up-polls-cricketer-joins-rld-hasin-jahan-meets-congress-veteran-noor-bano-stirs-political-buzz-3070742-2026-12-29",
+          "source": "India Today | Latest Stories",
+          "published_at": "2026-12-29T09:47:36.000Z",
+          "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/days-after-mohammed-shami-joins-rld--wife-hasin-jahan-meets-congress-leader-in-up-294513850-16x9_0.png?VersionId=rJINmQ4h3hEHJTS2foN5yItbSEiWnjzM",
+          "description": "Shami vs estranged wife in UP polls Hasin Jahan meeting Congress leader sparks buzz"
+        },
+        {
+          "title": "Mohammed Shami vs Hasin Jahan: Cricketer's estranged wife meets former Congress MP ahead of UP polls",
+          "url": "https://www.dnaindia.com/india/report-mohammed-shami-vs-hasin-jahan-cricketer-estranged-wife-meets-former-congress-mp-ahead-of-up-polls-3226166",
+          "source": "India News",
+          "published_at": "2026-12-29T11:23:00.000Z",
+          "description": "In a major development ahead of the UP polls, Mohammed Shami's estranged wife Hasin Jahan met former Congress MP Begum Noor Bano in Rampur, fuelling speculation about her political plans."
+        }
+      ],
+      "videos": [
+        {
+          "title": "Mohammed Shami On Azam Khan's Remarks: 'Leaders Should Teach The Youth, Not Pull Them Down'",
+          "url": "https://www.youtube.com/watch?v=Z5TaBqbwiJ8",
+          "video_id": "Z5TaBqbwiJ8",
+          "channel": "NDTV",
+          "published_at": "2026-12-29T09:26:34.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/Z5TaBqbwiJ8/hqdefault.jpg"
+        }
+      ],
+      "summary": "Cricketer Mohammed Shami’s entry into the Rashtriya Lok Dal and remarks by opposition figures have brought attention to his estranged wife, Hasin Jahan. Jahan’s meeting with a former Congress MP has fueled speculation about her political plans ahead of Uttar Pradesh elections."
+    },
+    {
+      "id": "topic_49d0b5f669e40e0a",
+      "title": "U.S. Expands Tesla Door Handle Investigation to 3.7 Million Vehicles",
+      "headline": "US expands Tesla door handle probe to 3.7 million vehicles",
+      "label": [
+        "handle",
+        "door",
+        "vehicles",
+        "tesla",
+        "probe",
+        "expands"
+      ],
+      "category": "new",
+      "section": "business",
+      "theme": "theme_670fc9fb738c9cdf",
+      "entities": [
+        "US",
+        "Tesla",
+        "NHTSA"
+      ],
+      "article_count": 5,
+      "source_count": 4,
+      "articles": [
+        {
+          "title": "US expands Tesla door handle probe to 3.7 million vehicles",
+          "url": "https://www.thehindubusinessline.com/companies/us-expands-tesla-door-handle-probe-to-37-million-vehicles/article71868231.ece",
+          "source": "Business News Today: Latest Business News, Finance News",
+          "published_at": "2026-12-29T10:05:37.000Z",
+          "description": "The probe now spans Tesla’s Model S, X, 3, Y and Cybertruck, and covers models with ​electronic exterior door handles ‌and no exterior mechanical override"
+        },
+        {
+          "title": "US expands Tesla door handle probe to almost all vehicles in the country",
+          "url": "https://www.aljazeera.com/economy/2026/12/29/us-expands-tesla-door-handle-probe-to-almost-all-vehicles-in-the-country",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "published_at": "2026-12-29T18:48:27.000Z",
+          "description": "US agency investigates Tesla models with electronic door handles, affecting nearly 3.7 million Teslas."
+        },
+        {
+          "title": "NHTSA expands Tesla door handle probe to 3.7M vehicles",
+          "url": "https://www.investing.com/news/stock-market-news/nhtsa-expands-tesla-door-handle-probe-to-37m-vehicles-5105909",
+          "source": "All News",
+          "published_at": "2026-12-29T10:49:28.000Z"
+        },
+        {
+          "title": "US regulator widens Tesla door handle probe to 3.7 million vehicles",
+          "url": "https://thenextweb.com/news/us-regulator-widens-tesla-door-handle-probe-to-3-7-million-vehicles",
+          "source": "The Next Web",
+          "published_at": "2026-12-29T13:23:13.000Z",
+          "image": "https://media.thenextweb.com/2026/12/tesla-store-crowd-shoppers-entrance.avif",
+          "description": "The US road safety regulator has stepped up its investigation into Tesla door handles that can trap people inside, widening it to an estimated 3.7 million vehicles. The move upgrades a preliminary check into a deeper engineering analysis, the stage that can end with a recall demand. The probe adds…"
+        }
+      ],
+      "summary": "The U.S. road safety regulator expanded its investigation into Tesla electronic door handles to an estimated 3.7 million vehicles. The probe covers multiple models with electronic exterior handles and no exterior mechanical override."
+    }
+  ]
+}
